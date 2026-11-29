@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-11-28T03:55:02Z",
- "date": "2026-11-28",
+ "at": "2026-11-29T03:55:59Z",
+ "date": "2026-11-29",
  "index": {
   "artists": [
    "Amir dadon",
@@ -333,245 +333,196 @@
    }
   ]
  },
- "level": "Comfortable with open and barre chords in many keys, including flat keys, slash chords and a capo; ready for small steps up in technique.",
+ "level": "Comfortable with open and barre chords, capo and Drop D; ready for songs that add new chord shapes and riffs.",
  "suggestions": [
   {
-   "title": "אהבתיה",
-   "artist": "שלמה ארצי",
-   "style": "Israeli rock ballad",
+   "title": "סוף עונת התפוזים",
+   "artist": "תמוז",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "A",
+    "D",
+    "G",
+    "C",
+    "C#",
+    "B",
+    "D/F#",
+    "Am",
+    "Em",
+    "Dm",
+    "F"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A classic Israeli rock anthem in the Berry Sakharof spirit; practises quick moves between open chords and a few barre shapes."
+  },
+  {
+   "title": "שיר המכולת",
+   "artist": "כוורת",
+   "style": "Israeli pop-rock",
+   "difficulty": 3,
+   "chords": [
+    "Em",
+    "D",
+    "Am",
+    "Cadd9",
+    "F",
+    "B",
+    "Bb",
+    "Cmaj7",
+    "E4",
+    "Bm",
+    "E"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A fun sing-along with colourful chords like Cadd9 and Cmaj7 that build on shapes you already use."
+  },
+  {
+   "title": "אני ואתה",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli classic",
+   "difficulty": 2,
+   "chords": [
+    "Em",
+    "C",
+    "D",
+    "A",
+    "B7",
+    "G",
+    "E",
+    "Abm",
+    "F#m"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy, much-loved campfire song for a relaxed session; B7 and a short barre passage keep it interesting."
+  },
+  {
+   "title": "מחכים למשיח",
+   "artist": "שלום חנוך",
+   "style": "Israeli rock",
    "difficulty": 4,
    "chords": [
-    "G",
-    "D/F#",
-    "Em7",
     "Bm",
-    "Cadd9",
-    "Am",
-    "D6",
+    "G",
+    "F#",
+    "A",
     "D",
-    "Am7",
-    "B7",
-    "Am/F#",
+    "Bm7",
+    "Cm",
+    "Ab",
+    "Cm7",
+    "Bb",
+    "Eb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up: a driving rock song with a key change that stretches your barre chords."
+  },
+  {
+   "title": "ניסים",
+   "artist": "עברי לידר",
+   "style": "Israeli pop",
+   "difficulty": 4,
+   "chords": [
+    "Bb9",
+    "Fm",
+    "C7",
+    "Ddim",
+    "C#",
+    "Bbm",
+    "Gm",
+    "B",
+    "Bb",
     "C"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A sing-along classic with a walking bass line and a key change, a nice step up from the songs you already play."
+   "why": "More Ivri Lider for your folder; new colours like Bb9 and C7sus4 alongside the diminished chord you know."
   },
   {
-   "title": "צליל מכוון",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
-   "difficulty": 4,
-   "chords": [
-    "Bdim",
-    "Am",
-    "Fmaj7",
-    "Cmaj7",
-    "G",
-    "Dm7",
-    "A",
-    "Em",
-    "E",
-    "Dmaj7",
-    "C#m7",
-    "Bm7"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Gentle and pretty, with major-seventh and half-diminished shapes that add new colours to your chord vocabulary."
-  },
-  {
-   "title": "רכבת לילה לקהיר",
-   "artist": "משינה",
+   "title": "רוצי שמוליק",
+   "artist": "אריאל זילבר",
    "style": "Israeli rock",
-   "difficulty": 3,
+   "difficulty": 1,
    "chords": [
     "A",
-    "Bb",
-    "Gm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Driving rock strumming over just a few chords, so you can focus on rhythm and energy."
-  },
-  {
-   "title": "ממעמקים",
-   "artist": "הפרוייקט של עידן רייכל",
-   "style": "Israeli pop",
-   "difficulty": 4,
-   "chords": [
-    "G#m",
-    "E",
-    "C#m7",
-    "G#m/F#",
-    "F#",
-    "D#m7",
-    "D#m",
-    "B",
-    "Emaj7",
-    "A#4",
-    "D#4"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Fits the sharp-key barre chords you already know and adds suspended shapes for a soulful sound."
-  },
-  {
-   "title": "מכה אפורה",
-   "artist": "מוניקה סקס",
-   "style": "Israeli rock",
-   "difficulty": 2,
-   "chords": [
-    "D",
     "Bm",
-    "A",
-    "G",
-    "A/F#",
-    "Em",
-    "D4",
-    "F#m",
-    "D/A"
+    "E",
+    "F#m"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A relaxed pick with familiar chords, good for tight strumming and clean changes."
+   "why": "An easy four-chord party song for warming up and working on a steady, lively strum."
   },
   {
-   "title": "אבות ובנים",
-   "artist": "אביתר בנאי",
-   "style": "Israeli singer-songwriter",
-   "difficulty": 5,
-   "chords": [
-    "C6",
-    "F/F#",
-    "F",
-    "D",
-    "C",
-    "Am/D",
-    "F#dim",
-    "G",
-    "Am",
-    "Em",
-    "Dm",
-    "C#5"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A challenge from an artist you already play, full of passing and diminished chords to stretch your hands."
-  },
-  {
-   "title": "Wish You Were Here",
-   "artist": "Pink Floyd",
-   "style": "Classic rock",
-   "difficulty": 3,
-   "chords": [
-    "Em7",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An iconic acoustic song whose intro riff teaches you to mix single-note lines with strummed chords."
-  },
-  {
-   "title": "Talkin' 'bout a Revolution",
-   "artist": "Tracy Chapman",
-   "style": "Folk",
+   "title": "Don't Look Back in Anger",
+   "artist": "Oasis",
+   "style": "Britpop",
    "difficulty": 2,
    "chords": [
-    "G6",
-    "Cadd9",
-    "Em",
-    "D"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "From an artist already in your folder: easy shapes with a fast, steady picking pattern to build stamina."
-  },
-  {
-   "title": "Road Trippin'",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Acoustic rock",
-   "difficulty": 3,
-   "chords": [
-    "Em",
     "C",
-    "Cm",
-    "B",
+    "F",
+    "G",
     "Am",
+    "E7",
     "A"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A calm acoustic RHCP song that brings fingerpicking and a major-to-minor chord move into your playing."
+   "why": "Another Oasis sing-along to go with Wonderwall; practises the F chord and smooth C-to-F changes."
   },
   {
-   "title": "Knockin' on Heaven's Door",
-   "artist": "Bob Dylan",
-   "style": "Folk rock",
-   "difficulty": 1,
+   "title": "Come as You Are",
+   "artist": "Nirvana",
+   "style": "Grunge",
+   "difficulty": 2,
    "chords": [
-    "G",
-    "D",
-    "Am7",
-    "C"
+    "F#m",
+    "E"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy campfire favourite to relax with and practise singing while you strum."
+   "why": "Built on one famous single-note riff, a good way to practise picking single strings instead of only strumming."
+  },
+  {
+   "title": "Times Like These",
+   "artist": "Foo Fighters",
+   "style": "Alternative rock",
+   "difficulty": 3,
+   "chords": [
+    "D",
+    "Am7",
+    "C",
+    "Em7",
+    "Dsus2"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Fits next to My Hero; the shifting time feel and sus chords are a nice rhythm challenge."
+  },
+  {
+   "title": "Under the Bridge",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Alternative rock",
+   "difficulty": 5,
+   "chords": [
+    "D",
+    "F#",
+    "E",
+    "B",
+    "C#m",
+    "G#m",
+    "A"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A dream-level step up from My Friends: barre chords plus Frusciante-style embellishments to learn slowly."
   }
  ],
  "history": [
-  {
-   "title": "סוף הדרך",
-   "artist": "רוקפור",
-   "date": "2026-11-09"
-  },
-  {
-   "title": "גיבורי על",
-   "artist": "התקווה 6",
-   "date": "2026-11-09"
-  },
-  {
-   "title": "לבחור נכון",
-   "artist": "אמיר דדון",
-   "date": "2026-11-09"
-  },
-  {
-   "title": "עיר של קיץ",
-   "artist": "ברי סחרוף",
-   "date": "2026-11-09"
-  },
-  {
-   "title": "שער הרחמים",
-   "artist": "מאיר בנאי",
-   "date": "2026-11-09"
-  },
-  {
-   "title": "בתי קפה",
-   "artist": "עברי לידר",
-   "date": "2026-11-09"
-  },
-  {
-   "title": "Elderly Woman Behind the Counter in a Small Town",
-   "artist": "Pearl Jam",
-   "date": "2026-11-09"
-  },
-  {
-   "title": "Taylor",
-   "artist": "Jack Johnson",
-   "date": "2026-11-09"
-  },
-  {
-   "title": "Give Me One Reason",
-   "artist": "Tracy Chapman",
-   "date": "2026-11-09"
-  },
-  {
-   "title": "The Man Who Sold the World",
-   "artist": "Nirvana",
-   "date": "2026-11-09"
-  },
   {
    "title": "גשם",
    "artist": "מאיר בנאי",
@@ -1521,6 +1472,56 @@
    "title": "Knockin' on Heaven's Door",
    "artist": "Bob Dylan",
    "date": "2026-11-28"
+  },
+  {
+   "title": "סוף עונת התפוזים",
+   "artist": "תמוז",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "שיר המכולת",
+   "artist": "כוורת",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "אני ואתה",
+   "artist": "אריק איינשטיין",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "מחכים למשיח",
+   "artist": "שלום חנוך",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "ניסים",
+   "artist": "עברי לידר",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "רוצי שמוליק",
+   "artist": "אריאל זילבר",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Don't Look Back in Anger",
+   "artist": "Oasis",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Come as You Are",
+   "artist": "Nirvana",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Times Like These",
+   "artist": "Foo Fighters",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Under the Bridge",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-11-29"
   }
  ],
  "sheets": [
@@ -1567,7 +1568,6 @@
    "tuning": "Standard",
    "chords": [
     "Cm",
-    "C",
     "C#"
    ],
    "level": 2,
@@ -1667,9 +1667,10 @@
     "F#m",
     "Em",
     "F#",
-    "G"
+    "G",
+    "D"
    ],
-   "level": 3,
+   "level": 4,
    "url": "https://drive.google.com/file/d/1TbgU-G24LGO90f_YEF9TPSPlTmho6S1j/view?usp=drivesdk",
    "at": "2026-10-11T19:18:19.408Z"
   },
@@ -1686,9 +1687,11 @@
     "Eb",
     "Bb",
     "Cm",
-    "Ddim"
+    "Ddim",
+    "F",
+    "C"
    ],
-   "level": 4,
+   "level": 5,
    "url": "https://drive.google.com/file/d/1rwPD9wwiBODy4WaYqw_v68wYcDOy33dY/view?usp=drivesdk",
    "at": "2026-10-10T17:10:42.560Z"
   },
@@ -1758,9 +1761,11 @@
     "Cadd9",
     "Em7",
     "E",
-    "G"
+    "G",
+    "D4",
+    "G/F#"
    ],
-   "level": 1,
+   "level": 2,
    "url": "https://drive.google.com/file/d/1WgZAJoKlyNQUEercjC1oJKFuZ5fmpmBE/view?usp=drivesdk",
    "at": "2026-10-11T04:04:56.240Z"
   },
@@ -1777,7 +1782,8 @@
     "E",
     "Bm",
     "F#m7",
-    "F#m6"
+    "F#m6",
+    "D"
    ],
    "level": 5,
    "url": "https://drive.google.com/file/d/1JOz0FO5SivbXJE-pV2dHhRyAZkLCo8B5/view?usp=drivesdk",
@@ -1812,7 +1818,9 @@
     "Eb",
     "F#m",
     "A",
-    "G"
+    "G",
+    "C",
+    "D"
    ],
    "level": 4,
    "url": "https://drive.google.com/file/d/1TuybECPy7Brr2hQ8MMMrlfRl4C2H1NmW/view?usp=drivesdk",
@@ -1829,9 +1837,10 @@
     "Dm",
     "Bb",
     "Bb/A",
-    "Gm"
+    "Gm",
+    "C"
    ],
-   "level": 4,
+   "level": 5,
    "url": "https://drive.google.com/file/d/1Azz9ExdfuXSQa3NPZJg8KOejHC7rYqo9/view?usp=drivesdk",
    "at": "2026-10-11T04:46:28.822Z"
   },
@@ -1883,31 +1892,14 @@
     "Asus2/B",
     "A/B",
     "F#add9/B",
-    "G",
-    "C"
+    "G"
    ],
-   "level": 5,
+   "level": 4,
    "url": "https://drive.google.com/file/d/1kDL1NzsL3tJFG52HShs1fyOnvugyRjlA/view?usp=drivesdk",
    "at": "2026-10-07T10:16:18.945Z"
   }
  ],
  "jokes": [
-  {
-   "text": "Your pick has been on the coffee table so long it applied for residency, {n}. Put it back to work.",
-   "date": "2026-10-20"
-  },
-  {
-   "text": "Tom Morello makes his guitar sound like a DJ. You can start by making yours sound like a guitar, {n}.",
-   "date": "2026-10-20"
-  },
-  {
-   "text": "The F chord is not a wall, {n}. It's a door that buzzes. Push a little harder.",
-   "date": "2026-10-20"
-  },
-  {
-   "text": "Your string winder is bored, {n}. Change one string today and give it something to talk about.",
-   "date": "2026-10-20"
-  },
   {
    "text": "Bon Jovi was livin' on a prayer. You're livin' on one chord change a minute, {n}. Let's double it.",
    "date": "2026-10-22"
@@ -2211,7 +2203,23 @@
   {
    "text": "Rami Kleinstein can play piano and guitar in the same show. You only need to play one of them tonight, {n}.",
    "date": "2026-11-27"
+  },
+  {
+   "text": "Your tuner can hear a string go flat from across the room, {n}. Lately it mostly hears silence. Give it something to listen to.",
+   "date": "2026-11-29"
+  },
+  {
+   "text": "Jimmy Page played his guitar with a violin bow. You can start with something simpler tonight, {n}: a pick and five minutes.",
+   "date": "2026-11-29"
+  },
+  {
+   "text": "Your chord sheet has been folded so many times it's taking up origami, {n}. Unfold it and play the first line.",
+   "date": "2026-11-29"
+  },
+  {
+   "text": "Teapacks turned a funny story into a hit. Tonight your story can be \"learned one new chord\", {n}.",
+   "date": "2026-11-29"
   }
  ],
- "jokesDate": "2026-11-27"
+ "jokesDate": "2026-11-29"
 }
