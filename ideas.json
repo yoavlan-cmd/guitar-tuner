@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-11-29T03:55:59Z",
- "date": "2026-11-29",
+ "at": "2026-11-30T03:56:30Z",
+ "date": "2026-11-30",
  "index": {
   "artists": [
    "Amir dadon",
@@ -333,246 +333,173 @@
    }
   ]
  },
- "level": "Comfortable with open and barre chords, capo and Drop D; ready for songs that add new chord shapes and riffs.",
+ "level": "Comfortable with open and barre chords, capo and Drop D; ready for songs that add new chord colours and riffs.",
  "suggestions": [
   {
-   "title": "סוף עונת התפוזים",
-   "artist": "תמוז",
+   "title": "ארץ חדשה",
+   "artist": "שלמה ארצי",
+   "style": "Israeli rock",
+   "difficulty": 2,
+   "chords": [
+    "G",
+    "Cadd9",
+    "Dadd9",
+    "Em7",
+    "B7",
+    "C",
+    "Em",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A sing-along classic on open chords; the add9 shapes and B7 add colour you already half know from Wonderwall."
+  },
+  {
+   "title": "אין מקום אחר",
+   "artist": "משינה",
    "style": "Israeli rock",
    "difficulty": 3,
    "chords": [
+    "C#m",
     "A",
-    "D",
-    "G",
-    "C",
-    "C#",
     "B",
-    "D/F#",
-    "Am",
-    "Em",
+    "E",
+    "Abm",
+    "Ab",
+    "F#m"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Barre-chord rock in E like your Eviatar Banai sheets; good practice moving C#m and Abm shapes."
+  },
+  {
+   "title": "אהובתי",
+   "artist": "משינה",
+   "style": "Israeli rock",
+   "difficulty": 2,
+   "chords": [
     "Dm",
+    "F",
+    "Bb",
+    "A",
+    "C",
+    "Am"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Same family of chords as Ad Matai, plus a suspended A4/7 to learn."
+  },
+  {
+   "title": "דרך",
+   "artist": "מוש בן ארי",
+   "style": "Israeli folk-reggae",
+   "difficulty": 2,
+   "chords": [
+    "A9",
+    "G",
+    "F",
+    "D9"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Only four chords and a relaxed groove in the Hatikva 6 spirit; new are the open A9 and D9 colours."
+  },
+  {
+   "title": "יוצא לאור",
+   "artist": "אהוד בנאי",
+   "style": "Israeli rock",
+   "difficulty": 1,
+   "chords": [
+    "G",
+    "Em",
+    "Am",
+    "F",
+    "C",
+    "G/B"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy, warm song from the Banai family to play straight through; G/B is the only twist."
+  },
+  {
+   "title": "מה שיהיה יהיה",
+   "artist": "התקווה 6",
+   "style": "Israeli reggae-pop",
+   "difficulty": 2,
+   "chords": [
+    "F",
+    "C",
+    "Dm",
+    "Bb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "From a band already in your folder; four chords and a chance to work on an upbeat reggae strum."
+  },
+  {
+   "title": "Smells Like Teen Spirit",
+   "artist": "Nirvana",
+   "style": "Grunge",
+   "difficulty": 3,
+   "chords": [
+    "F",
+    "Bb",
+    "Ab",
+    "C#",
+    "C5",
+    "F#",
+    "F5",
+    "Bb5",
+    "Ab5",
+    "Db5"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Fills your Nirvana folder; a step up in moving power chords fast with muted scratches in between."
+  },
+  {
+   "title": "Walk",
+   "artist": "Foo Fighters",
+   "style": "Alternative rock",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "After My Hero, another Foo Fighters anthem that builds from a clean riff to big driving chords."
+  },
+  {
+   "title": "The Zephyr Song",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Alternative rock",
+   "difficulty": 3,
+   "chords": [
+    "Am7",
+    "G7",
+    "Em",
     "F"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A classic Israeli rock anthem in the Berry Sakharof spirit; practises quick moves between open chords and a few barre shapes."
+   "why": "A sunny RHCP song after My Friends; new are the seventh-chord colours and a funky strumming feel."
   },
   {
-   "title": "שיר המכולת",
-   "artist": "כוורת",
-   "style": "Israeli pop-rock",
-   "difficulty": 3,
+   "title": "If I Had Eyes",
+   "artist": "Jack Johnson",
+   "style": "Acoustic",
+   "difficulty": 2,
    "chords": [
+    "D",
+    "A",
+    "G",
     "Em",
-    "D",
-    "Am",
-    "Cadd9",
-    "F",
-    "B",
-    "Bb",
-    "Cmaj7",
-    "E4",
-    "Bm",
-    "E"
+    "A7"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A fun sing-along with colourful chords like Cadd9 and Cmaj7 that build on shapes you already use."
-  },
-  {
-   "title": "אני ואתה",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
-   "difficulty": 2,
-   "chords": [
-    "Em",
-    "C",
-    "D",
-    "A",
-    "B7",
-    "G",
-    "E",
-    "Abm",
-    "F#m"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy, much-loved campfire song for a relaxed session; B7 and a short barre passage keep it interesting."
-  },
-  {
-   "title": "מחכים למשיח",
-   "artist": "שלום חנוך",
-   "style": "Israeli rock",
-   "difficulty": 4,
-   "chords": [
-    "Bm",
-    "G",
-    "F#",
-    "A",
-    "D",
-    "Bm7",
-    "Cm",
-    "Ab",
-    "Cm7",
-    "Bb",
-    "Eb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up: a driving rock song with a key change that stretches your barre chords."
-  },
-  {
-   "title": "ניסים",
-   "artist": "עברי לידר",
-   "style": "Israeli pop",
-   "difficulty": 4,
-   "chords": [
-    "Bb9",
-    "Fm",
-    "C7",
-    "Ddim",
-    "C#",
-    "Bbm",
-    "Gm",
-    "B",
-    "Bb",
-    "C"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Ivri Lider for your folder; new colours like Bb9 and C7sus4 alongside the diminished chord you know."
-  },
-  {
-   "title": "רוצי שמוליק",
-   "artist": "אריאל זילבר",
-   "style": "Israeli rock",
-   "difficulty": 1,
-   "chords": [
-    "A",
-    "Bm",
-    "E",
-    "F#m"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy four-chord party song for warming up and working on a steady, lively strum."
-  },
-  {
-   "title": "Don't Look Back in Anger",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 2,
-   "chords": [
-    "C",
-    "F",
-    "G",
-    "Am",
-    "E7",
-    "A"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Another Oasis sing-along to go with Wonderwall; practises the F chord and smooth C-to-F changes."
-  },
-  {
-   "title": "Come as You Are",
-   "artist": "Nirvana",
-   "style": "Grunge",
-   "difficulty": 2,
-   "chords": [
-    "F#m",
-    "E"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Built on one famous single-note riff, a good way to practise picking single strings instead of only strumming."
-  },
-  {
-   "title": "Times Like These",
-   "artist": "Foo Fighters",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [
-    "D",
-    "Am7",
-    "C",
-    "Em7",
-    "Dsus2"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Fits next to My Hero; the shifting time feel and sus chords are a nice rhythm challenge."
-  },
-  {
-   "title": "Under the Bridge",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alternative rock",
-   "difficulty": 5,
-   "chords": [
-    "D",
-    "F#",
-    "E",
-    "B",
-    "C#m",
-    "G#m",
-    "A"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A dream-level step up from My Friends: barre chords plus Frusciante-style embellishments to learn slowly."
+   "why": "Breezy Jack Johnson like Better Together, with a light syncopated strum to master."
   }
  ],
  "history": [
-  {
-   "title": "גשם",
-   "artist": "מאיר בנאי",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "ישראלי קומפלט",
-   "artist": "התקווה 6",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "עפיפונים",
-   "artist": "אמיר דדון",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "חורף",
-   "artist": "עברי לידר",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "עמוק בקצפת",
-   "artist": "ברי סחרוף",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "על הרכבת",
-   "artist": "טונה",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "Songbird",
-   "artist": "Oasis",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "Heart-Shaped Box",
-   "artist": "Nirvana",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "Constellations",
-   "artist": "Jack Johnson",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "Aurora",
-   "artist": "Foo Fighters",
-   "date": "2026-11-10"
-  },
   {
    "title": "Everlong",
    "artist": "Foo Fighters",
@@ -1522,6 +1449,56 @@
    "title": "Under the Bridge",
    "artist": "Red Hot Chili Peppers",
    "date": "2026-11-29"
+  },
+  {
+   "title": "ארץ חדשה",
+   "artist": "שלמה ארצי",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "אין מקום אחר",
+   "artist": "משינה",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "אהובתי",
+   "artist": "משינה",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "דרך",
+   "artist": "מוש בן ארי",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "יוצא לאור",
+   "artist": "אהוד בנאי",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "מה שיהיה יהיה",
+   "artist": "התקווה 6",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Smells Like Teen Spirit",
+   "artist": "Nirvana",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Walk",
+   "artist": "Foo Fighters",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "The Zephyr Song",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "If I Had Eyes",
+   "artist": "Jack Johnson",
+   "date": "2026-11-30"
   }
  ],
  "sheets": [
