@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-11-30T03:56:30Z",
- "date": "2026-11-30",
+ "at": "2026-12-01T03:54:14Z",
+ "date": "2026-12-01",
  "index": {
   "artists": [
    "Amir dadon",
@@ -333,223 +333,183 @@
    }
   ]
  },
- "level": "Comfortable with open and barre chords, capo and Drop D; ready for songs that add new chord colours and riffs.",
+ "level": "Comfortable with open and barre chords, capo and Drop D; ready for songs that add new chord colours and smoother changes.",
  "suggestions": [
   {
-   "title": "ארץ חדשה",
-   "artist": "שלמה ארצי",
-   "style": "Israeli rock",
-   "difficulty": 2,
-   "chords": [
-    "G",
-    "Cadd9",
-    "Dadd9",
-    "Em7",
-    "B7",
-    "C",
-    "Em",
-    "D"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A sing-along classic on open chords; the add9 shapes and B7 add colour you already half know from Wonderwall."
-  },
-  {
-   "title": "אין מקום אחר",
-   "artist": "משינה",
-   "style": "Israeli rock",
+   "title": "זמן להתעורר",
+   "artist": "הדג נחש",
+   "style": "Israeli hip-hop/rock",
    "difficulty": 3,
    "chords": [
-    "C#m",
-    "A",
-    "B",
-    "E",
-    "Abm",
-    "Ab",
-    "F#m"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Barre-chord rock in E like your Eviatar Banai sheets; good practice moving C#m and Abm shapes."
-  },
-  {
-   "title": "אהובתי",
-   "artist": "משינה",
-   "style": "Israeli rock",
-   "difficulty": 2,
-   "chords": [
-    "Dm",
-    "F",
-    "Bb",
-    "A",
-    "C",
-    "Am"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Same family of chords as Ad Matai, plus a suspended A4/7 to learn."
-  },
-  {
-   "title": "דרך",
-   "artist": "מוש בן ארי",
-   "style": "Israeli folk-reggae",
-   "difficulty": 2,
-   "chords": [
-    "A9",
-    "G",
-    "F",
-    "D9"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Only four chords and a relaxed groove in the Hatikva 6 spirit; new are the open A9 and D9 colours."
-  },
-  {
-   "title": "יוצא לאור",
-   "artist": "אהוד בנאי",
-   "style": "Israeli rock",
-   "difficulty": 1,
-   "chords": [
-    "G",
-    "Em",
+    "Am/G",
     "Am",
-    "F",
     "C",
-    "G/B"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy, warm song from the Banai family to play straight through; G/B is the only twist."
-  },
-  {
-   "title": "מה שיהיה יהיה",
-   "artist": "התקווה 6",
-   "style": "Israeli reggae-pop",
-   "difficulty": 2,
-   "chords": [
-    "F",
-    "C",
+    "Fmaj7",
     "Dm",
-    "Bb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "From a band already in your folder; four chords and a chance to work on an upbeat reggae strum."
-  },
-  {
-   "title": "Smells Like Teen Spirit",
-   "artist": "Nirvana",
-   "style": "Grunge",
-   "difficulty": 3,
-   "chords": [
-    "F",
-    "Bb",
-    "Ab",
-    "C#",
-    "C5",
-    "F#",
+    "Bm7b5",
     "F5",
-    "Bb5",
-    "Ab5",
-    "Db5"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Fills your Nirvana folder; a step up in moving power chords fast with muted scratches in between."
-  },
-  {
-   "title": "Walk",
-   "artist": "Foo Fighters",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "After My Hero, another Foo Fighters anthem that builds from a clean riff to big driving chords."
-  },
-  {
-   "title": "The Zephyr Song",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [
-    "Am7",
-    "G7",
-    "Em",
+    "E5",
+    "D5",
+    "C5",
+    "Bb",
     "F"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A sunny RHCP song after My Friends; new are the seventh-chord colours and a funky strumming feel."
+   "why": "Groove-driven like Hatikva 6 and Tuna; power chords and a Bm7b5 are new colours."
   },
   {
-   "title": "If I Had Eyes",
-   "artist": "Jack Johnson",
-   "style": "Acoustic",
+   "title": "שירת הסטיקר",
+   "artist": "הדג נחש",
+   "style": "Israeli hip-hop",
    "difficulty": 2,
    "chords": [
-    "D",
-    "A",
-    "G",
-    "Em",
-    "A7"
+    "Cm",
+    "Fm",
+    "Fm/D"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Breezy Jack Johnson like Better Together, with a light syncopated strum to master."
-  }
- ],
- "history": [
-  {
-   "title": "Everlong",
-   "artist": "Foo Fighters",
-   "date": "2026-11-11"
+   "why": "Two barre chords on a loop: a great workout for a tight, funky strum."
   },
   {
-   "title": "Fast Car",
-   "artist": "Tracy Chapman",
-   "date": "2026-11-11"
-  },
-  {
-   "title": "High and Dry",
-   "artist": "Radiohead",
-   "date": "2026-11-11"
-  },
-  {
-   "title": "Upside Down",
-   "artist": "Jack Johnson",
-   "date": "2026-11-11"
-  },
-  {
-   "title": "Yellow Ledbetter",
-   "artist": "Pearl Jam",
-   "date": "2026-11-11"
-  },
-  {
-   "title": "אהבתיה",
-   "artist": "שלמה ארצי",
-   "date": "2026-11-11"
+   "title": "יש לי סיכוי",
+   "artist": "אביתר בנאי",
+   "style": "Israeli rock",
+   "difficulty": 2,
+   "chords": [
+    "Em",
+    "F",
+    "Dm",
+    "Am",
+    "Am/G",
+    "Fmaj7",
+    "G"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More Eviatar Banai on chords you know, with a walking Am/G bass line."
   },
   {
    "title": "לילה",
-   "artist": "אביב גפן",
-   "date": "2026-11-11"
+   "artist": "שלום חנוך",
+   "style": "Israeli classic",
+   "difficulty": 4,
+   "chords": [
+    "Cmaj7",
+    "Em",
+    "G7",
+    "C",
+    "Dm",
+    "F",
+    "C7",
+    "Am",
+    "E7",
+    "Bdim",
+    "Am6",
+    "D7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up: rich jazzy colours like diminished and sixth chords."
   },
   {
-   "title": "עד האהבה",
-   "artist": "אביתר בנאי",
-   "date": "2026-11-11"
+   "title": "החיים שממול",
+   "artist": "ברי סחרוף",
+   "style": "Israeli rock",
+   "difficulty": 2,
+   "chords": [
+    "G",
+    "G/C",
+    "C",
+    "Gm",
+    "A",
+    "Em",
+    "D",
+    "Bm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Berry Sakharof again, with a Gm twist inside a bright G-major song."
   },
   {
-   "title": "סאלאם",
-   "artist": "שבע",
-   "date": "2026-11-11"
+   "title": "Wake Me Up When September Ends",
+   "artist": "Green Day",
+   "style": "Punk ballad",
+   "difficulty": 2,
+   "chords": [
+    "G",
+    "G/F#",
+    "Em",
+    "D",
+    "C",
+    "Cm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "After Good Riddance, a fingerpicked Green Day ballad; the G to Cm move is new."
   },
   {
-   "title": "הכל עוד לפני",
-   "artist": "התקווה 6",
-   "date": "2026-11-11"
+   "title": "Otherside",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Alt rock",
+   "difficulty": 2,
+   "chords": [
+    "Am",
+    "F",
+    "C",
+    "G"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy RHCP loop next to My Friends; focus on the clean picked riff."
   },
+  {
+   "title": "Daughter",
+   "artist": "Pearl Jam",
+   "style": "Grunge/acoustic",
+   "difficulty": 3,
+   "chords": [
+    "G",
+    "G4"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Strummed rhythm with a sus colour and muted accents; a fun rhythm challenge."
+  },
+  {
+   "title": "Little by Little",
+   "artist": "Oasis",
+   "style": "Britpop",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "D",
+    "C/B",
+    "D/F#",
+    "G",
+    "G/F#"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More Oasis after Wonderwall; slash chords with moving bass notes."
+  },
+  {
+   "title": "Bubble Toes",
+   "artist": "Jack Johnson",
+   "style": "Acoustic pop",
+   "difficulty": 1,
+   "chords": [
+    "G",
+    "C",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A relaxed three-chord Jack Johnson tune for a light percussive strum."
+  }
+ ],
+ "history": [
   {
    "title": "Come as You Are",
    "artist": "Nirvana",
@@ -1499,6 +1459,56 @@
    "title": "If I Had Eyes",
    "artist": "Jack Johnson",
    "date": "2026-11-30"
+  },
+  {
+   "title": "זמן להתעורר",
+   "artist": "הדג נחש",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "שירת הסטיקר",
+   "artist": "הדג נחש",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "יש לי סיכוי",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "לילה",
+   "artist": "שלום חנוך",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "החיים שממול",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Wake Me Up When September Ends",
+   "artist": "Green Day",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Otherside",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Daughter",
+   "artist": "Pearl Jam",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Little by Little",
+   "artist": "Oasis",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Bubble Toes",
+   "artist": "Jack Johnson",
+   "date": "2026-12-01"
   }
  ],
  "sheets": [
@@ -1517,9 +1527,9 @@
     "Ebm",
     "Ab"
    ],
-   "level": 5,
    "url": "https://drive.google.com/file/d/1biqsTL-JDiEaQVW06qQ6a9gqCqADd92Y/view?usp=drivesdk",
-   "at": "2026-10-12T04:23:56.176Z"
+   "at": "2026-10-12T04:23:56.176Z",
+   "level": 5
   },
   {
    "title": "מאיר בנאי אצלך בעולם",
@@ -1534,9 +1544,9 @@
     "C",
     "D"
    ],
-   "level": 1,
    "url": "https://drive.google.com/file/d/1vmMOGvuiJ9fexMKcrFatbvk28wownaaa/view?usp=drivesdk",
-   "at": "2026-10-10T23:07:35.424Z"
+   "at": "2026-10-10T23:07:35.424Z",
+   "level": 1
   },
   {
    "title": "יא",
@@ -1547,9 +1557,9 @@
     "Cm",
     "C#"
    ],
-   "level": 2,
    "url": "https://drive.google.com/file/d/1rh1e1TyMDkgIQKCny2Q8CyTR2ypOa5zH/view?usp=drivesdk",
-   "at": "2026-10-12T05:44:13.178Z"
+   "at": "2026-10-12T05:44:13.178Z",
+   "level": 2
   },
   {
    "title": "Good Riddance (Time Of Your Life)",
@@ -1563,9 +1573,9 @@
     "G",
     "Cadd9"
    ],
-   "level": 1,
    "url": "https://drive.google.com/file/d/1sKjivxVQgmyv-R3Th6Gl3x-WtvU1uOl_/view?usp=drivesdk",
-   "at": "2026-10-12T05:50:07.510Z"
+   "at": "2026-10-12T05:50:07.510Z",
+   "level": 1
   },
   {
    "title": "חלל",
@@ -1580,9 +1590,9 @@
     "F#",
     "Ebm"
    ],
-   "level": 4,
    "url": "https://drive.google.com/file/d/1JaLI2mf_SBhvXDG9E0pUVOUuLSTCzjXd/view?usp=drivesdk",
-   "at": "2026-10-12T04:21:21.095Z"
+   "at": "2026-10-12T04:21:21.095Z",
+   "level": 4
   },
   {
    "title": "אור גדול",
@@ -1597,9 +1607,9 @@
     "Bb4",
     "Fm7"
    ],
-   "level": 5,
    "url": "https://drive.google.com/file/d/1IjqfkEzcjXAvqaywd9xf0PLzVi_Ag85Z/view?usp=drivesdk",
-   "at": "2026-10-12T04:13:33.006Z"
+   "at": "2026-10-12T04:13:33.006Z",
+   "level": 5
   },
   {
    "title": "Bascet Case",
@@ -1614,9 +1624,9 @@
     "Ab",
     "Dbm"
    ],
-   "level": 5,
    "url": "https://drive.google.com/file/d/1Wc7mPYWHruA3RVF81umZ8ECVdVwcJs8t/view?usp=drivesdk",
-   "at": "2026-10-11T20:57:06.788Z"
+   "at": "2026-10-11T20:57:06.788Z",
+   "level": 5
   },
   {
    "title": "סהרה",
@@ -1629,9 +1639,9 @@
     "Abm",
     "B"
    ],
-   "level": 4,
    "url": "https://drive.google.com/file/d/1bC51ZLJcqvxpRkXFYwyb2dpEkJzJmWyN/view?usp=drivesdk",
-   "at": "2026-10-11T19:20:34.742Z"
+   "at": "2026-10-11T19:20:34.742Z",
+   "level": 4
   },
   {
    "title": "קשה בכדור הארץ",
@@ -1647,9 +1657,9 @@
     "G",
     "D"
    ],
-   "level": 4,
    "url": "https://drive.google.com/file/d/1TbgU-G24LGO90f_YEF9TPSPlTmho6S1j/view?usp=drivesdk",
-   "at": "2026-10-11T19:18:19.408Z"
+   "at": "2026-10-11T19:18:19.408Z",
+   "level": 4
   },
   {
    "title": "ביום שמש יפה",
@@ -1668,9 +1678,9 @@
     "F",
     "C"
    ],
-   "level": 5,
    "url": "https://drive.google.com/file/d/1rwPD9wwiBODy4WaYqw_v68wYcDOy33dY/view?usp=drivesdk",
-   "at": "2026-10-10T17:10:42.560Z"
+   "at": "2026-10-10T17:10:42.560Z",
+   "level": 5
   },
   {
    "title": "בין קודש לחול",
@@ -1686,9 +1696,9 @@
     "Cm",
     "Bb"
    ],
-   "level": 5,
    "url": "https://drive.google.com/file/d/1MQQqWq21c91bgCZ_Mos-G5baLouBrbh9/view?usp=drivesdk",
-   "at": "2026-10-11T11:24:33.896Z"
+   "at": "2026-10-11T11:24:33.896Z",
+   "level": 5
   },
   {
    "title": "חם על הירח",
@@ -1708,9 +1718,9 @@
     "Ebdim",
     "B7"
    ],
-   "level": 4,
    "url": "https://drive.google.com/file/d/1Xq_REk5NiRcZVXqAo0OU-ndsnahLdJ65/view?usp=drivesdk",
-   "at": "2026-10-11T08:59:26.641Z"
+   "at": "2026-10-11T08:59:26.641Z",
+   "level": 4
   },
   {
    "title": "עד מתי",
@@ -1725,9 +1735,9 @@
     "Am",
     "C"
    ],
-   "level": 3,
    "url": "https://drive.google.com/file/d/1nnNKUBsfatJKz1OpGMlm_pxuZJ9v6kqC/view?usp=drivesdk",
-   "at": "2026-10-11T04:39:56.376Z"
+   "at": "2026-10-11T04:39:56.376Z",
+   "level": 3
   },
   {
    "title": "Wanderwall",
@@ -1742,9 +1752,9 @@
     "D4",
     "G/F#"
    ],
-   "level": 2,
    "url": "https://drive.google.com/file/d/1WgZAJoKlyNQUEercjC1oJKFuZ5fmpmBE/view?usp=drivesdk",
-   "at": "2026-10-11T04:04:56.240Z"
+   "at": "2026-10-11T04:04:56.240Z",
+   "level": 2
   },
   {
    "title": "תחרות כלבים",
@@ -1762,9 +1772,9 @@
     "F#m6",
     "D"
    ],
-   "level": 5,
    "url": "https://drive.google.com/file/d/1JOz0FO5SivbXJE-pV2dHhRyAZkLCo8B5/view?usp=drivesdk",
-   "at": "2026-10-11T03:48:41.071Z"
+   "at": "2026-10-11T03:48:41.071Z",
+   "level": 5
   },
   {
    "title": "צבעים",
@@ -1779,9 +1789,9 @@
     "Dm",
     "C"
    ],
-   "level": 2,
    "url": "https://drive.google.com/file/d/1hSlqJwHZYC9t8H46a--z1r5D1lO4_o0t/view?usp=drivesdk",
-   "at": "2026-10-10T22:31:59.230Z"
+   "at": "2026-10-10T22:31:59.230Z",
+   "level": 2
   },
   {
    "title": "הכעס",
@@ -1799,9 +1809,9 @@
     "C",
     "D"
    ],
-   "level": 4,
    "url": "https://drive.google.com/file/d/1TuybECPy7Brr2hQ8MMMrlfRl4C2H1NmW/view?usp=drivesdk",
-   "at": "2026-10-10T19:13:35.115Z"
+   "at": "2026-10-10T19:13:35.115Z",
+   "level": 4
   },
   {
    "title": "Better Together",
@@ -1817,9 +1827,9 @@
     "Gm",
     "C"
    ],
-   "level": 5,
    "url": "https://drive.google.com/file/d/1Azz9ExdfuXSQa3NPZJg8KOejHC7rYqo9/view?usp=drivesdk",
-   "at": "2026-10-11T04:46:28.822Z"
+   "at": "2026-10-11T04:46:28.822Z",
+   "level": 5
   },
   {
    "title": "במקום-טסט שיר",
@@ -1832,9 +1842,9 @@
     "C#m",
     "A"
    ],
-   "level": 2,
    "url": "https://drive.google.com/file/d/1DcjnxDe4VVwXvxCPqEJJmZkrFJHzVdDl/view?usp=drivesdk",
-   "at": "2026-10-16T22:12:44.867Z"
+   "at": "2026-10-16T22:12:44.867Z",
+   "level": 2
   },
   {
    "title": "במקום בו אני גר",
@@ -1847,9 +1857,9 @@
     "C#m",
     "A"
    ],
-   "level": 2,
    "url": "https://drive.google.com/file/d/1MMtYWJS6IZU88MTRETAmsziOWpefkDox/view?usp=drivesdk",
-   "at": "2026-10-11T20:50:16.168Z"
+   "at": "2026-10-11T20:50:16.168Z",
+   "level": 2
   },
   {
    "title": "My friends",
@@ -1871,28 +1881,12 @@
     "F#add9/B",
     "G"
    ],
-   "level": 4,
    "url": "https://drive.google.com/file/d/1kDL1NzsL3tJFG52HShs1fyOnvugyRjlA/view?usp=drivesdk",
-   "at": "2026-10-07T10:16:18.945Z"
+   "at": "2026-10-07T10:16:18.945Z",
+   "level": 4
   }
  ],
  "jokes": [
-  {
-   "text": "Bon Jovi was livin' on a prayer. You're livin' on one chord change a minute, {n}. Let's double it.",
-   "date": "2026-10-22"
-  },
-  {
-   "text": "Dave Grohl went from the drum stool to the front of the stage. You only need to get from the couch to the guitar, {n}.",
-   "date": "2026-10-22"
-  },
-  {
-   "text": "The dust on your guitar is thick enough for a slide solo, {n}. Wipe it off with a song instead.",
-   "date": "2026-10-22"
-  },
-  {
-   "text": "Strumming tip of the day, {n}: down, down, up, up, down, up. Scrolling is not part of the pattern.",
-   "date": "2026-10-22"
-  },
   {
    "text": "Tracy Chapman got a fast car. You got a whole new folder of her songs. Time to start the engine, {n}.",
    "date": "2026-10-24"
@@ -2196,7 +2190,23 @@
   {
    "text": "Teapacks turned a funny story into a hit. Tonight your story can be \"learned one new chord\", {n}.",
    "date": "2026-11-29"
+  },
+  {
+   "text": "Your capo has been clamped on the same fret since last week, {n}. Set it free and see what the other frets sound like.",
+   "date": "2026-12-01"
+  },
+  {
+   "text": "Your metronome has been ticking alone for days, {n}. It isn't a clock. Play along with it for ten minutes.",
+   "date": "2026-12-01"
+  },
+  {
+   "text": "Johnny Cash dressed in black every night. Your fretboard only asks for a few fingers on it tonight, {n}.",
+   "date": "2026-12-01"
+  },
+  {
+   "text": "Shalom Hanoch filled a whole night with a handful of chords. You can fill ten minutes with one song tonight, {n}.",
+   "date": "2026-12-01"
   }
  ],
- "jokesDate": "2026-11-29"
+ "jokesDate": "2026-12-01"
 }
