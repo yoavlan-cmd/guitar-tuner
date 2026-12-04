@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-03T03:54:33Z",
- "date": "2026-12-03",
+ "at": "2026-12-04T03:54:59Z",
+ "date": "2026-12-04",
  "index": {
   "artists": [
    "Amir dadon",
@@ -333,237 +333,188 @@
    }
   ]
  },
- "level": "Comfortable intermediate player: barre chords in flat keys, slash chords, capo and Drop D are all in your sheets.",
+ "level": "Comfortable intermediate player: barre chords in flat keys, slash chords, capo and Drop D all show up in your sheets.",
  "suggestions": [
   {
-   "title": "נתתי לה חיי",
-   "artist": "כוורת",
-   "style": "Israeli rock classic",
+   "title": "ירח",
+   "artist": "שלמה ארצי",
+   "style": "Israeli ballad",
    "difficulty": 3,
    "chords": [
-    "F",
+    "D6/F#",
+    "B/G",
+    "B7",
     "Am",
     "Em",
     "G",
-    "D7",
-    "Dm",
+    "Am/G",
     "C",
-    "B7",
-    "D",
-    "Bm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A Kaveret sing-along full of open and barre chords you know, with a B7 to polish."
-  },
-  {
-   "title": "סע לאט",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli folk-rock",
-   "difficulty": 4,
-   "chords": [
-    "G9",
-    "C",
-    "C/B",
-    "Am",
-    "G",
-    "F",
-    "C7",
-    "F/G",
-    "Bb",
-    "Dm",
-    "C#",
-    "C/Bb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up: a walking bass line of slash chords (C/B, C/Bb, C/A) under a gentle classic."
-  },
-  {
-   "title": "בין הצלילים",
-   "artist": "מוש בן ארי",
-   "style": "Israeli world-pop",
-   "difficulty": 3,
-   "chords": [
-    "F#m",
-    "Bm",
-    "D",
-    "E",
-    "Dmaj7",
-    "A"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Warm groove in A with F#m and Bm barres, close to the songs you play now."
-  },
-  {
-   "title": "אט אט",
-   "artist": "התקווה 6",
-   "style": "Israeli pop-reggae",
-   "difficulty": 2,
-   "chords": [
-    "C#m",
-    "A",
-    "Abm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy three-chord song from a band you already play: focus on the reggae offbeat strum."
-  },
-  {
-   "title": "בואי הביתה",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "E",
-    "E/B",
-    "E/C",
-    "G",
-    "F#",
-    "C",
-    "B"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Berry Sakharof, with a moving bass under the E chord as the new trick."
-  },
-  {
-   "title": "סאלאם",
-   "artist": "שבע",
-   "style": "Israeli world-folk",
-   "difficulty": 1,
-   "chords": [
-    "C",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A relaxed two-chord campfire song: easy chords, all the work is in the rhythm."
-  },
-  {
-   "title": "When I Come Around",
-   "artist": "Green Day",
-   "style": "Punk rock",
-   "difficulty": 2,
-   "chords": [
-    "G5",
-    "D5",
-    "E5",
-    "C5",
-    "A5"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Green Day with a simple power-chord loop; a good song to tighten your palm muting."
-  },
-  {
-   "title": "Banana Pancakes",
-   "artist": "Jack Johnson",
-   "style": "Acoustic pop",
-   "difficulty": 3,
-   "chords": [
-    "G7",
-    "D7",
-    "D9",
     "Am7",
-    "C7",
-    "D",
-    "Bm",
-    "Em"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Fits your Jack Johnson folder and adds bluesy 7th and 9th chords with a light swing."
-  },
-  {
-   "title": "Cast No Shadow",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 3,
-   "chords": [
-    "Asus4",
-    "G",
     "Em7",
-    "Dsus4",
-    "A7sus4"
+    "Am/F#"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Another Oasis ballad built on ringing sus chords, a natural next step after Wonderwall."
+   "why": "A gentle classic in Em with bass-walk slash chords like Am/G and Am/F#."
   },
   {
-   "title": "Learn to Fly",
-   "artist": "Foo Fighters",
-   "style": "Alternative rock",
+   "title": "המגפיים של ברוך",
+   "artist": "כוורת",
+   "style": "Israeli rock classic",
    "difficulty": 4,
    "chords": [
-    "Bsus",
-    "F#m11",
-    "E",
-    "Bsus2",
-    "G",
-    "Asus",
-    "A",
+    "Gm",
+    "Cm",
+    "Eb7",
+    "D7",
+    "F",
     "D",
-    "B5"
+    "Eb",
+    "Ab",
+    "Bb",
+    "Dm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A step up for your Foo Fighters folder: open-string sus shapes and quick changes."
-  }
- ],
- "history": [
-  {
-   "title": "ואולי עכשיו",
-   "artist": "משינה",
-   "date": "2026-11-14"
+   "why": "A fun Kaveret story song in Gm that keeps your flat-key barre chords busy."
   },
   {
-   "title": "הוריקן",
-   "artist": "התקווה 6",
-   "date": "2026-11-14"
+   "title": "עכשיו מעונן",
+   "artist": "אביב גפן",
+   "style": "Israeli rock ballad",
+   "difficulty": 3,
+   "chords": [
+    "Am",
+    "Em7",
+    "Fmaj7",
+    "G",
+    "Am/Bb",
+    "E",
+    "E4/B",
+    "Bb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Moody open chords with a Fmaj7 and a sus4 colour to work on."
+  },
+  {
+   "title": "מילים יפות מאלה",
+   "artist": "הפרוייקט של עידן רייכל",
+   "style": "Israeli pop ballad",
+   "difficulty": 5,
+   "chords": [
+    "D#m7b5",
+    "F#m",
+    "D",
+    "Bm",
+    "A",
+    "C#7",
+    "G#m7b5",
+    "Ebm7b5",
+    "E"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up: half-diminished m7b5 shapes inside a familiar F#m ballad."
   },
   {
    "title": "נגד הרוח",
    "artist": "אמיר דדון",
-   "date": "2026-11-14"
+   "style": "Israeli pop rock",
+   "difficulty": 3,
+   "chords": [
+    "D",
+    "A",
+    "D/A",
+    "A/C#",
+    "E",
+    "F#m",
+    "B/Eb",
+    "D/C#"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More Amir Dadon, in a friendly D key with descending bass slash chords."
   },
   {
-   "title": "יש לי סיכוי",
-   "artist": "אביתר בנאי",
-   "date": "2026-11-14"
+   "title": "אם אפגוש את אלוהים",
+   "artist": "התקווה 6",
+   "style": "Israeli reggae pop",
+   "difficulty": 3,
+   "chords": [
+    "Fm",
+    "Bbm",
+    "C",
+    "Fm/G",
+    "Abm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Few chords but all barre shapes, with an upbeat reggae strum to lock in."
   },
   {
-   "title": "כולם יודעים",
-   "artist": "אהוד בנאי",
-   "date": "2026-11-14"
+   "title": "She's Electric",
+   "artist": "Oasis",
+   "style": "Britpop",
+   "difficulty": 3,
+   "chords": [
+    "E",
+    "G#",
+    "C#m",
+    "A",
+    "C",
+    "D",
+    "Amaj7",
+    "E7",
+    "B"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Cheerful Oasis singalong that adds a G# major barre and an Amaj7."
   },
   {
-   "title": "Boulevard of Broken Dreams",
-   "artist": "Green Day",
-   "date": "2026-11-14"
-  },
-  {
-   "title": "Californication",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-11-14"
-  },
-  {
-   "title": "Creep",
+   "title": "High and Dry",
    "artist": "Radiohead",
-   "date": "2026-11-14"
+   "style": "Alt rock ballad",
+   "difficulty": 2,
+   "chords": [
+    "B/F#",
+    "A",
+    "E"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy-going three-chord strum with one open-position slash shape."
   },
   {
-   "title": "Good People",
-   "artist": "Jack Johnson",
-   "date": "2026-11-14"
+   "title": "Something in the Way",
+   "artist": "Nirvana",
+   "style": "Grunge",
+   "difficulty": 1,
+   "chords": [
+    "F#",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Drop D (half step down)",
+   "why": "An easy, quiet Nirvana song for the empty folder, played in a dropped tuning."
   },
   {
-   "title": "Long Road to Ruin",
-   "artist": "Foo Fighters",
-   "date": "2026-11-14"
-  },
+   "title": "Elderly Woman Behind the Counter in a Small Town",
+   "artist": "Pearl Jam",
+   "style": "Acoustic rock",
+   "difficulty": 2,
+   "chords": [
+    "D",
+    "Cadd9",
+    "G"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Open-chord Pearl Jam strummer with a Cadd9 you already know, good for steady rhythm."
+  }
+ ],
+ "history": [
   {
    "title": "כל יום כמו נס",
    "artist": "אמיר דדון",
@@ -1513,6 +1464,56 @@
    "title": "Learn to Fly",
    "artist": "Foo Fighters",
    "date": "2026-12-03"
+  },
+  {
+   "title": "ירח",
+   "artist": "שלמה ארצי",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "המגפיים של ברוך",
+   "artist": "כוורת",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "עכשיו מעונן",
+   "artist": "אביב גפן",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "מילים יפות מאלה",
+   "artist": "הפרוייקט של עידן רייכל",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "נגד הרוח",
+   "artist": "אמיר דדון",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "אם אפגוש את אלוהים",
+   "artist": "התקווה 6",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "She's Electric",
+   "artist": "Oasis",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "High and Dry",
+   "artist": "Radiohead",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Something in the Way",
+   "artist": "Nirvana",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Elderly Woman Behind the Counter in a Small Town",
+   "artist": "Pearl Jam",
+   "date": "2026-12-04"
   }
  ],
  "sheets": [
