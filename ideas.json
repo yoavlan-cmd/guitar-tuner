@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-04T03:54:59Z",
- "date": "2026-12-04",
+ "at": "2026-12-05T03:54:04Z",
+ "date": "2026-12-05",
  "index": {
   "artists": [
    "Amir dadon",
@@ -31,16 +31,7 @@
    {
     "a": "Amir dadon",
     "t": "שאריות של החיים",
-    "ch": [
-     "Db",
-     "Bbm",
-     "Fm",
-     "Fm/Eb",
-     "Db/C",
-     "Gb",
-     "Ebm",
-     "Ab"
-    ]
+    "ch": []
    },
    {
     "a": "Amir dadon",
@@ -85,10 +76,9 @@
     "ch": [
      "Em",
      "Cmaj7",
-     "Bm",
+     "C",
      "D",
-     "Dm",
-     "C"
+     "Bm"
     ]
    },
    {
@@ -129,23 +119,18 @@
    {
     "a": "Jimbo J",
     "t": "במקום בו אני גר",
-    "ch": [
-     "F#m",
-     "E",
-     "C#m",
-     "A"
-    ]
+    "ch": []
    },
    {
     "a": "Eviatar Banai",
     "t": "מאיר בנאי אצלך בעולם",
     "ch": [
+     "C",
      "Am",
      "Em",
+     "D",
      "Em7",
-     "Cadd9",
-     "C",
-     "D"
+     "Cadd9"
     ]
    },
    {
@@ -154,10 +139,10 @@
     "ch": [
      "Dm",
      "F",
+     "C",
      "Gm",
      "Bb",
-     "Am",
-     "C"
+     "Am"
     ]
    },
    {
@@ -167,12 +152,10 @@
      "F#m",
      "C#m",
      "G#m",
+     "D",
      "A",
      "E",
-     "Bm",
-     "F#m7",
-     "F#m6",
-     "D"
+     "Bm"
     ]
    },
    {
@@ -189,8 +172,8 @@
     "ch": [
      "Bbm",
      "Ebm",
-     "Abm",
-     "B"
+     "B",
+     "Abm"
     ]
    },
    {
@@ -198,24 +181,17 @@
     "t": "קשה בכדור הארץ",
     "ch": [
      "Bm",
-     "A",
-     "F#m",
-     "Em",
-     "F#",
      "G",
-     "D"
+     "A",
+     "D",
+     "F#m",
+     "Em"
     ]
    },
    {
     "a": "Green Day",
     "t": "Good Riddance",
-    "ch": [
-     "G",
-     "Cadd9",
-     "D",
-     "C",
-     "Em"
-    ]
+    "ch": []
    },
    {
     "a": "Green Day",
@@ -236,10 +212,10 @@
      "F",
      "F/E",
      "Dm",
+     "C",
      "Bb",
      "Bb/A",
-     "Gm",
-     "C"
+     "Gm"
     ]
    },
    {
@@ -251,24 +227,24 @@
      "F#",
      "Cmaj7",
      "Am7",
-     "C",
      "E",
-     "Dm",
      "Am",
+     "Dm",
      "Ebdim",
-     "B7"
+     "B7",
+     "C"
     ]
    },
    {
     "a": "Oasis",
     "t": "Wanderwall",
     "ch": [
-     "Cadd9",
      "Em7",
-     "E",
      "G",
+     "Cadd9",
      "D4",
-     "G/F#"
+     "G/F#",
+     "E"
     ],
     "capo": 2
    },
@@ -276,15 +252,15 @@
     "a": "Rockfour",
     "t": "הכעס",
     "ch": [
-     "Dm",
-     "Bb",
-     "Am",
-     "Eb",
-     "F#m",
-     "A",
      "G",
+     "Am",
+     "Bb",
+     "Dm",
+     "Eb",
      "C",
-     "D"
+     "F#m",
+     "D",
+     "A"
     ]
    },
    {
@@ -294,18 +270,18 @@
      "Dsus2",
      "Dm7",
      "Dm7/F",
+     "D",
      "G/B",
+     "C",
+     "G",
      "G/F",
      "Asus2",
      "F#add9",
      "A",
-     "D",
      "Asus2/B",
      "A/B",
-     "F#add9/B",
-     "G",
-     "C",
-     "D/F#"
+     "D/F#",
+     "F"
     ],
     "tuning": "Drop D"
    },
@@ -315,14 +291,14 @@
     "ch": [
      "G/B",
      "Am",
+     "F",
+     "C",
      "Dm7",
      "Dm",
      "Eb",
      "Bb",
      "Cm",
-     "Ddim",
-     "F",
-     "C"
+     "Ddim"
     ],
     "capo": 1
    },
@@ -333,238 +309,180 @@
    }
   ]
  },
- "level": "Comfortable intermediate player: barre chords in flat keys, slash chords, capo and Drop D all show up in your sheets.",
+ "level": "Comfortable with open chords and many barre shapes (Bbm, Ebm, Fm) in flat keys; ready for maj7 colours and slash-chord bass walks.",
  "suggestions": [
   {
-   "title": "ירח",
-   "artist": "שלמה ארצי",
-   "style": "Israeli ballad",
+   "title": "יכול להיות שזה נגמר",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli classic",
    "difficulty": 3,
    "chords": [
-    "D6/F#",
-    "B/G",
-    "B7",
-    "Am",
+    "A",
     "Em",
     "G",
-    "Am/G",
+    "D",
+    "Bm",
+    "F#m",
     "C",
-    "Am7",
-    "Em7",
-    "Am/F#"
+    "E",
+    "C#",
+    "F#m/E"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A gentle classic in Em with bass-walk slash chords like Am/G and Am/F#."
+   "why": "A beloved ballad in familiar shapes, with an F#m/E bass step to polish."
   },
   {
-   "title": "המגפיים של ברוך",
-   "artist": "כוורת",
-   "style": "Israeli rock classic",
+   "title": "גבר הולך לאיבוד",
+   "artist": "שלמה ארצי",
+   "style": "Israeli rock ballad",
    "difficulty": 4,
    "chords": [
+    "Am",
+    "Bbmaj7",
+    "Dm",
+    "F#dim",
     "Gm",
-    "Cm",
-    "Eb7",
-    "D7",
-    "F",
-    "D",
-    "Eb",
-    "Ab",
+    "Gm/E",
+    "E7/Ab",
+    "A",
+    "Dm7/C",
     "Bb",
-    "Dm"
+    "D",
+    "Ebmaj7"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A fun Kaveret story song in Gm that keeps your flat-key barre chords busy."
+   "why": "A step up: rich maj7 and diminished chords over a moving bass line."
   },
   {
-   "title": "עכשיו מעונן",
-   "artist": "אביב גפן",
-   "style": "Israeli rock ballad",
+   "title": "קח לך אישה",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli folk-rock",
+   "difficulty": 3,
+   "chords": [
+    "D",
+    "Bm",
+    "F#m",
+    "G",
+    "B",
+    "Em",
+    "A",
+    "F#7",
+    "D7",
+    "F#"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Easy-going sing-along in D that adds F#7 and D7 as passing colours."
+  },
+  {
+   "title": "חום יולי אוגוסט",
+   "artist": "שלמה ארצי",
+   "style": "Israeli pop-rock",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A summer favourite with a steady strum, good for smooth chord changes."
+  },
+  {
+   "title": "החברים הישנים שלי",
+   "artist": "עברי לידר",
+   "style": "Israeli pop",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More Ivri Lider in a gentle mid-tempo groove that suits fingerpicking."
+  },
+  {
+   "title": "Live Forever",
+   "artist": "Oasis",
+   "style": "Britpop",
+   "difficulty": 2,
+   "chords": [
+    "G",
+    "Em",
+    "D",
+    "Am",
+    "Am7",
+    "C",
+    "Fadd9"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Classic Oasis with open chords and an Fadd9 instead of a full F barre."
+  },
+  {
+   "title": "21 Guns",
+   "artist": "Green Day",
+   "style": "Punk rock ballad",
+   "difficulty": 3,
+   "chords": [
+    "Dm",
+    "Bb",
+    "F",
+    "C"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Builds on the Green Day you play, with F and Bb barres in a big anthem."
+  },
+  {
+   "title": "Big Me",
+   "artist": "Foo Fighters",
+   "style": "Alt rock",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "Am",
+    "G",
+    "F",
+    "E",
+    "C7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A short, sunny Foo Fighters tune: an easy win with one F chord to clean up."
+  },
+  {
+   "title": "Karma Police",
+   "artist": "Radiohead",
+   "style": "Alt rock",
    "difficulty": 3,
    "chords": [
     "Am",
-    "Em7",
-    "Fmaj7",
+    "D/F#",
+    "Em",
     "G",
-    "Am/Bb",
-    "E",
-    "E4/B",
-    "Bb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Moody open chords with a Fmaj7 and a sus4 colour to work on."
-  },
-  {
-   "title": "מילים יפות מאלה",
-   "artist": "הפרוייקט של עידן רייכל",
-   "style": "Israeli pop ballad",
-   "difficulty": 5,
-   "chords": [
-    "D#m7b5",
-    "F#m",
+    "Fadd9",
     "D",
-    "Bm",
-    "A",
-    "C#7",
-    "G#m7b5",
-    "Ebm7b5",
-    "E"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up: half-diminished m7b5 shapes inside a familiar F#m ballad."
-  },
-  {
-   "title": "נגד הרוח",
-   "artist": "אמיר דדון",
-   "style": "Israeli pop rock",
-   "difficulty": 3,
-   "chords": [
-    "D",
-    "A",
-    "D/A",
-    "A/C#",
-    "E",
-    "F#m",
-    "B/Eb",
-    "D/C#"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Amir Dadon, in a friendly D key with descending bass slash chords."
-  },
-  {
-   "title": "אם אפגוש את אלוהים",
-   "artist": "התקווה 6",
-   "style": "Israeli reggae pop",
-   "difficulty": 3,
-   "chords": [
-    "Fm",
-    "Bbm",
     "C",
-    "Fm/G",
-    "Abm"
+    "Bm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Few chords but all barre shapes, with an upbeat reggae strum to lock in."
+   "why": "Piano-like chord moves on guitar with a D/F# bass note to master."
   },
   {
-   "title": "She's Electric",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 3,
+   "title": "Snow (Hey Oh)",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Alt rock",
+   "difficulty": 4,
    "chords": [
+    "G#m",
     "E",
-    "G#",
-    "C#m",
-    "A",
-    "C",
-    "D",
-    "Amaj7",
-    "E7",
-    "B"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Cheerful Oasis singalong that adds a G# major barre and an Amaj7."
-  },
-  {
-   "title": "High and Dry",
-   "artist": "Radiohead",
-   "style": "Alt rock ballad",
-   "difficulty": 2,
-   "chords": [
-    "B/F#",
-    "A",
-    "E"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy-going three-chord strum with one open-position slash shape."
-  },
-  {
-   "title": "Something in the Way",
-   "artist": "Nirvana",
-   "style": "Grunge",
-   "difficulty": 1,
-   "chords": [
+    "B",
     "F#",
-    "D"
-   ],
-   "capo": 0,
-   "tuning": "Drop D (half step down)",
-   "why": "An easy, quiet Nirvana song for the empty folder, played in a dropped tuning."
-  },
-  {
-   "title": "Elderly Woman Behind the Counter in a Small Town",
-   "artist": "Pearl Jam",
-   "style": "Acoustic rock",
-   "difficulty": 2,
-   "chords": [
-    "D",
-    "Cadd9",
     "G"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Open-chord Pearl Jam strummer with a Cadd9 you already know, good for steady rhythm."
+   "why": "A step up in picking: fast arpeggios over barre shapes, close to RHCP you already play."
   }
  ],
  "history": [
-  {
-   "title": "כל יום כמו נס",
-   "artist": "אמיר דדון",
-   "date": "2026-11-15"
-  },
-  {
-   "title": "ויהי אור",
-   "artist": "התקווה 6",
-   "date": "2026-11-15"
-  },
-  {
-   "title": "זכיתי לאהוב",
-   "artist": "עברי לידר",
-   "date": "2026-11-15"
-  },
-  {
-   "title": "חבל שאת לא",
-   "artist": "ברי סחרוף",
-   "date": "2026-11-15"
-  },
-  {
-   "title": "אוהב להיות בבית",
-   "artist": "אריק איינשטיין",
-   "date": "2026-11-15"
-  },
-  {
-   "title": "פה קבור הכלב",
-   "artist": "כוורת",
-   "date": "2026-11-15"
-  },
-  {
-   "title": "Wake Me Up When September Ends",
-   "artist": "Green Day",
-   "date": "2026-11-15"
-  },
-  {
-   "title": "Otherside",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-11-15"
-  },
-  {
-   "title": "No Surprises",
-   "artist": "Radiohead",
-   "date": "2026-11-15"
-  },
-  {
-   "title": "Never Know",
-   "artist": "Jack Johnson",
-   "date": "2026-11-15"
-  },
   {
    "title": "חלליות",
    "artist": "ברי סחרוף",
@@ -1514,6 +1432,56 @@
    "title": "Elderly Woman Behind the Counter in a Small Town",
    "artist": "Pearl Jam",
    "date": "2026-12-04"
+  },
+  {
+   "title": "יכול להיות שזה נגמר",
+   "artist": "אריק איינשטיין",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "גבר הולך לאיבוד",
+   "artist": "שלמה ארצי",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "קח לך אישה",
+   "artist": "אריק איינשטיין",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "חום יולי אוגוסט",
+   "artist": "שלמה ארצי",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "החברים הישנים שלי",
+   "artist": "עברי לידר",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Live Forever",
+   "artist": "Oasis",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "21 Guns",
+   "artist": "Green Day",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Big Me",
+   "artist": "Foo Fighters",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Karma Police",
+   "artist": "Radiohead",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Snow (Hey Oh)",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-05"
   }
  ],
  "sheets": [
@@ -1935,22 +1903,6 @@
  ],
  "jokes": [
   {
-   "text": "Mark Tremonti practises scales for hours. Your scales are still in the shop window, {n}. Five minutes today?",
-   "date": "2026-10-26"
-  },
-  {
-   "text": "Your metronome tried counting to four on its own and fell asleep at three, {n}. Wake it up with a song.",
-   "date": "2026-10-26"
-  },
-  {
-   "text": "The low E string says it's not too low to be asked for help, {n}. Give it a strum.",
-   "date": "2026-10-26"
-  },
-  {
-   "text": "Arik Einstein made simple chords sound like poetry. Your G chord is ready for its first verse, {n}.",
-   "date": "2026-10-26"
-  },
-  {
    "text": "Oasis made “Don't Look Back in Anger” sound easy. Learn the first verse before dinner and make it look easy too, {n}.",
    "date": "2026-10-28"
   },
@@ -2253,7 +2205,23 @@
   {
    "text": "Kaveret played as seven friends having fun on stage. Tonight you only need one friend with six strings, {n}.",
    "date": "2026-12-03"
+  },
+  {
+   "text": "Noel Gallagher wrote “Live Forever” in a bedroom. Your bedroom is free tonight too, {n}. Bring the guitar.",
+   "date": "2026-12-05"
+  },
+  {
+   "text": "Your guitar's tone knob has been on 10 for a month, {n}. Turns out it's not stuck, it's just never been touched.",
+   "date": "2026-12-05"
+  },
+  {
+   "text": "Thom Yorke made a whole album sound like rain. Your Am to Em change can sound like a light drizzle tonight, {n}.",
+   "date": "2026-12-05"
+  },
+  {
+   "text": "Your neighbours said the walls are thin, {n}. Good news: that means they'll notice when your chord changes get cleaner.",
+   "date": "2026-12-05"
   }
  ],
- "jokesDate": "2026-12-03"
+ "jokesDate": "2026-12-05"
 }
