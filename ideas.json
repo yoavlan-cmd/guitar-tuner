@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-07T03:59:52Z",
- "date": "2026-12-07",
+ "at": "2026-12-08T03:54:45Z",
+ "date": "2026-12-08",
  "index": {
   "artists": [
    "Amir dadon",
@@ -85,10 +85,10 @@
     "ch": [
      "Em",
      "Cmaj7",
-     "C",
-     "D",
      "Bm",
-     "Dm"
+     "D",
+     "Dm",
+     "C"
     ]
    },
    {
@@ -140,24 +140,24 @@
     "a": "Eviatar Banai",
     "t": "מאיר בנאי אצלך בעולם",
     "ch": [
-     "C",
      "Am",
      "Em",
-     "D",
      "Em7",
-     "Cadd9"
+     "Cadd9",
+     "C",
+     "D"
     ]
    },
    {
     "a": "Eviatar Banai",
     "t": "עד מתי",
     "ch": [
-     "C",
-     "Gm",
-     "F",
      "Dm",
+     "F",
+     "Gm",
      "Bb",
-     "Am"
+     "Am",
+     "C"
     ]
    },
    {
@@ -167,10 +167,12 @@
      "F#m",
      "C#m",
      "G#m",
-     "D",
      "A",
      "E",
-     "Bm"
+     "Bm",
+     "F#m7",
+     "F#m6",
+     "D"
     ]
    },
    {
@@ -178,8 +180,7 @@
     "t": "יא",
     "ch": [
      "Cm",
-     "C#",
-     "F"
+     "C#"
     ]
    },
    {
@@ -188,31 +189,32 @@
     "ch": [
      "Bbm",
      "Ebm",
-     "B",
-     "Abm"
+     "Abm",
+     "B"
     ]
    },
    {
     "a": "Tuna",
     "t": "קשה בכדור הארץ",
     "ch": [
-     "G",
      "Bm",
      "A",
-     "D",
      "F#m",
-     "Em"
+     "Em",
+     "F#",
+     "G",
+     "D"
     ]
    },
    {
     "a": "Green Day",
     "t": "Good Riddance (Time Of Your Life)",
     "ch": [
-     "G",
-     "Cadd9",
-     "D",
      "C",
-     "Em"
+     "D",
+     "Em",
+     "G",
+     "Cadd9"
     ]
    },
    {
@@ -234,10 +236,10 @@
      "F",
      "F/E",
      "Dm",
-     "C",
      "Bb",
      "Bb/A",
-     "Gm"
+     "Gm",
+     "C"
     ]
    },
    {
@@ -249,24 +251,24 @@
      "F#",
      "Cmaj7",
      "Am7",
+     "C",
      "E",
-     "Am",
      "Dm",
+     "Am",
      "Ebdim",
-     "B7",
-     "C"
+     "B7"
     ]
    },
    {
     "a": "Oasis",
     "t": "Wanderwall",
     "ch": [
-     "Em7",
-     "G",
      "Cadd9",
+     "Em7",
+     "E",
+     "G",
      "D4",
-     "G/F#",
-     "E"
+     "G/F#"
     ],
     "capo": 2
    },
@@ -274,15 +276,15 @@
     "a": "Rockfour",
     "t": "הכעס",
     "ch": [
-     "G",
-     "Am",
-     "Bb",
      "Dm",
+     "Bb",
+     "Am",
      "Eb",
-     "C",
      "F#m",
-     "D",
-     "A"
+     "A",
+     "G",
+     "C",
+     "D"
     ]
    },
    {
@@ -292,18 +294,14 @@
      "Dsus2",
      "Dm7",
      "Dm7/F",
-     "D",
      "G/B",
-     "C",
-     "G",
      "G/F",
      "Asus2",
      "F#add9",
      "A",
-     "Asus2/B",
-     "A/B",
-     "D/F#",
-     "F"
+     "D",
+     "C",
+     "G"
     ],
     "tuning": "Drop D"
    },
@@ -311,16 +309,16 @@
     "a": "Ivri lider",
     "t": "ביום שמש יפה",
     "ch": [
-     "C",
      "G/B",
      "Am",
-     "F",
      "Dm7",
      "Dm",
      "Eb",
      "Bb",
      "Cm",
-     "Ddim"
+     "Ddim",
+     "F",
+     "C"
     ],
     "capo": 1
    },
@@ -331,214 +329,175 @@
    }
   ]
  },
- "level": "Comfortable with open chords and barre chords in many keys, including flat keys, maj7 colours, a capo and Drop D.",
+ "level": "Comfortable with full barre chords in flat and sharp keys, maj7 and slash chords, capo and drop D: a solid intermediate player.",
  "suggestions": [
   {
-   "title": "עיניים שלי",
-   "artist": "יהודה פוליקר",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "Cm",
-    "G",
-    "Fm",
-    "G7",
-    "Ab",
-    "Eb",
-    "Bb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A classic in C minor that uses the barre shapes you already know; new: the G7 pull back to Cm."
-  },
-  {
-   "title": "הכי ישראלי",
-   "artist": "התקווה 6",
-   "style": "Israeli reggae-pop",
-   "difficulty": 3,
-   "chords": [
-    "Fm",
-    "Bbm",
-    "C#",
-    "Eb",
-    "Cm",
-    "Gm",
-    "Ab"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Same flat-key barre family as your Amir Dadon songs, with an upbeat reggae strum to practise."
-  },
-  {
-   "title": "לא סתם",
+   "title": "ביום הכי יפה",
    "artist": "אמיר דדון",
    "style": "Israeli pop-rock",
+   "difficulty": 3,
+   "chords": [
+    "G#m",
+    "F#",
+    "E",
+    "C#m",
+    "D#m",
+    "B",
+    "B/A#",
+    "D#/G",
+    "E/D#",
+    "Em"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More Amir Dadon in a sharp key, with walking slash-chord bass lines to learn."
+  },
+  {
+   "title": "סחרחורת",
+   "artist": "טונה",
+   "style": "Israeli hip-hop",
+   "difficulty": 2,
+   "chords": [
+    "Dm",
+    "Gm",
+    "Bb",
+    "A"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A four-chord Tuna groove in D minor: a relaxed one to nail the rhythm and the A major turnaround."
+  },
+  {
+   "title": "בעולם שלה",
+   "artist": "התקווה 6",
+   "style": "Israeli reggae-pop",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "Gm",
+    "Bb",
+    "Dm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Easy four-chord Hatikva 6 song for working on reggae offbeat strumming."
+  },
+  {
+   "title": "שיר נחמה",
+   "artist": "הדג נחש",
+   "style": "Israeli hip-hop / funk",
    "difficulty": 2,
    "chords": [
     "Em",
     "Am",
-    "C",
+    "G",
     "F",
+    "Dm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A new artist close to Tuna and Hatikva 6, with simple open chords and a sing-along feel."
+  },
+  {
+   "title": "יפה כלבנה",
+   "artist": "אביתר בנאי",
+   "style": "Israeli singer-songwriter",
+   "difficulty": 2,
+   "chords": [
+    "Am",
+    "Em",
+    "Dm",
+    "F",
+    "C",
     "G"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easier Amir Dadon song for relaxed playing; the F is the only barre."
+   "why": "Gentle Eviatar Banai ballad in A minor, a good one for smooth fingerpicking."
   },
   {
-   "title": "גם זה יעבור",
-   "artist": "טונה",
-   "style": "Israeli hip-hop",
-   "difficulty": 1,
+   "title": "בלוז כנעני",
+   "artist": "אהוד בנאי",
+   "style": "Israeli rock / blues",
+   "difficulty": 4,
    "chords": [
+    "Dadd9",
+    "D/C",
+    "D/E",
+    "D/F",
+    "G",
+    "Fmaj7",
     "Em",
     "Am"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Two chords and lots of groove: a chance to focus on a tight rhythmic strum."
+   "why": "Step up: a classic from the Banai family built on a descending bass under a D shape."
   },
   {
-   "title": "77",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock",
+   "title": "Creep",
+   "artist": "Radiohead",
+   "style": "Alternative rock",
    "difficulty": 3,
    "chords": [
-    "E",
-    "Cmaj7",
-    "C#m",
-    "F#m",
-    "Bm",
-    "A",
-    "A9",
-    "A4"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Fits your taste for Berry's moody rock; new: A9 and A4 colour chords over a shifting bass."
-  },
-  {
-   "title": "עוף גוזל",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
-   "difficulty": 2,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A gentle sing-along classic, great for practising soft fingerpicking."
-  },
-  {
-   "title": "Half the World Away",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 3,
-   "chords": [
+    "G",
+    "B",
     "C",
-    "F",
-    "Em",
-    "Am",
-    "Asus2",
-    "D",
-    "Dsus4"
+    "Cm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A step on from Wonderwall; new: the sus2 and sus4 embellishments and a swinging feel."
+   "why": "Four chords, two of them barres, and the G to B major and C to Cm moves are great practice."
   },
   {
-   "title": "Flake",
-   "artist": "Jack Johnson",
-   "style": "Acoustic surf-pop",
-   "difficulty": 3,
+   "title": "Polly",
+   "artist": "Nirvana",
+   "style": "Grunge / acoustic",
+   "difficulty": 2,
    "chords": [
-    "Dm",
-    "F",
+    "Em",
+    "G",
+    "D",
+    "C",
     "Bb"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Close cousin of Better Together; new: Jack's muted, percussive strum."
+   "why": "A quiet Nirvana song for the empty Nirvana folder, mostly open chords plus one Bb."
   },
   {
-   "title": "Just Breathe",
-   "artist": "Pearl Jam",
-   "style": "Acoustic rock ballad",
+   "title": "Good People",
+   "artist": "Jack Johnson",
+   "style": "Acoustic surf-pop",
    "difficulty": 3,
    "chords": [
-    "C",
-    "G"
+    "B",
+    "E",
+    "C#m",
+    "F#"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A step up: open chords with a picked pattern that moves between bass notes."
+   "why": "More Jack Johnson, this time in B with barre chords and his muted percussive strum."
   },
   {
-   "title": "Macy's Day Parade",
-   "artist": "Green Day",
-   "style": "Acoustic punk",
-   "difficulty": 2,
+   "title": "Yellow",
+   "artist": "Coldplay",
+   "style": "Britpop / alt-rock",
+   "difficulty": 3,
    "chords": [
-    "C",
-    "Am",
-    "F",
-    "G"
+    "B",
+    "Badd11",
+    "F#",
+    "E",
+    "G#m"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Like Good Riddance but with a few more changes; easy to sing and play straight away."
+   "why": "A Britpop anthem in the Oasis spirit, with add11 voicings that ring over open strings."
   }
  ],
  "history": [
-  {
-   "title": "פתאום כשלא באת",
-   "artist": "שלמה ארצי",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "לב שלם",
-   "artist": "ברי סחרוף",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "על המים",
-   "artist": "אהוד בנאי",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "משהו קטן וטוב",
-   "artist": "משינה",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "עד הבוקר",
-   "artist": "טונה",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Morning Glory",
-   "artist": "Oasis",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Next Year",
-   "artist": "Foo Fighters",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Island in the Sun",
-   "artist": "Weezer",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Free Fallin'",
-   "artist": "Tom Petty",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Losing My Religion",
-   "artist": "R.E.M.",
-   "date": "2026-11-18"
-  },
   {
    "title": "עיר מקלט",
    "artist": "אהוד בנאי",
@@ -1488,6 +1447,56 @@
    "title": "Macy's Day Parade",
    "artist": "Green Day",
    "date": "2026-12-07"
+  },
+  {
+   "title": "ביום הכי יפה",
+   "artist": "אמיר דדון",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "סחרחורת",
+   "artist": "טונה",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "בעולם שלה",
+   "artist": "התקווה 6",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "שיר נחמה",
+   "artist": "הדג נחש",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "יפה כלבנה",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "בלוז כנעני",
+   "artist": "אהוד בנאי",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Creep",
+   "artist": "Radiohead",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Polly",
+   "artist": "Nirvana",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Good People",
+   "artist": "Jack Johnson",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Yellow",
+   "artist": "Coldplay",
+   "date": "2026-12-08"
   }
  ],
  "sheets": [
@@ -1839,10 +1848,9 @@
     "Asus2/B",
     "A/B",
     "F#add9/B",
-    "G",
-    "C"
+    "G"
    ],
-   "level": 5,
+   "level": 4,
    "url": "https://drive.google.com/file/d/1kDL1NzsL3tJFG52HShs1fyOnvugyRjlA/view?usp=drivesdk",
    "at": "2026-10-07T10:16:18.945Z"
   }
