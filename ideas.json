@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-08T03:54:45Z",
- "date": "2026-12-08",
+ "at": "2026-12-09T03:59:36Z",
+ "date": "2026-12-09",
  "index": {
   "artists": [
    "Amir dadon",
@@ -329,225 +329,180 @@
    }
   ]
  },
- "level": "Comfortable with full barre chords in flat and sharp keys, maj7 and slash chords, capo and drop D: a solid intermediate player.",
+ "level": "Comfortable with barre chords in flat keys, capo and Drop D; ready for richer chord colours and steadier rhythm work.",
  "suggestions": [
   {
-   "title": "ביום הכי יפה",
-   "artist": "אמיר דדון",
-   "style": "Israeli pop-rock",
+   "title": "כל הכוכבים",
+   "artist": "טונה",
+   "style": "Israeli hip-hop / pop",
    "difficulty": 3,
    "chords": [
-    "G#m",
-    "F#",
+    "Gm",
+    "Cm",
+    "Eb",
+    "Bb",
+    "Dm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Tuna again, with five barre chords that loop all song: great for locking in a steady groove."
+  },
+  {
+   "title": "הילד שלי",
+   "artist": "עברי לידר",
+   "style": "Israeli pop",
+   "difficulty": 3,
+   "chords": [
     "E",
-    "C#m",
-    "D#m",
-    "B",
-    "B/A#",
-    "D#/G",
-    "E/D#",
-    "Em"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Amir Dadon in a sharp key, with walking slash-chord bass lines to learn."
-  },
-  {
-   "title": "סחרחורת",
-   "artist": "טונה",
-   "style": "Israeli hip-hop",
-   "difficulty": 2,
-   "chords": [
-    "Dm",
-    "Gm",
-    "Bb",
-    "A"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A four-chord Tuna groove in D minor: a relaxed one to nail the rhythm and the A major turnaround."
-  },
-  {
-   "title": "בעולם שלה",
-   "artist": "התקווה 6",
-   "style": "Israeli reggae-pop",
-   "difficulty": 2,
-   "chords": [
-    "C",
-    "Gm",
-    "Bb",
-    "Dm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Easy four-chord Hatikva 6 song for working on reggae offbeat strumming."
-  },
-  {
-   "title": "שיר נחמה",
-   "artist": "הדג נחש",
-   "style": "Israeli hip-hop / funk",
-   "difficulty": 2,
-   "chords": [
-    "Em",
-    "Am",
+    "Emaj7",
+    "C#m7",
+    "Cmaj7",
+    "Dadd9",
+    "Cadd9",
     "G",
-    "F",
-    "Dm"
+    "Bm",
+    "A",
+    "D"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A new artist close to Tuna and Hatikva 6, with simple open chords and a sing-along feel."
+   "why": "A gentle Ivri Lider ballad that adds maj7 and add9 colours to open chords you already know."
   },
   {
-   "title": "יפה כלבנה",
+   "title": "אבא",
+   "artist": "אמיר דדון",
+   "style": "Israeli rock ballad",
+   "difficulty": 4,
+   "chords": [
+    "Bm",
+    "A",
+    "D",
+    "F#m",
+    "G",
+    "E",
+    "Ebm",
+    "Db",
+    "F#",
+    "Bbm",
+    "Fm",
+    "Gm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Amir Dadon at his most emotional; the key change near the end is a step up for your barre chords."
+  },
+  {
+   "title": "כלום לא עצוב",
    "artist": "אביתר בנאי",
    "style": "Israeli singer-songwriter",
    "difficulty": 2,
    "chords": [
-    "Am",
-    "Em",
-    "Dm",
-    "F",
     "C",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Gentle Eviatar Banai ballad in A minor, a good one for smooth fingerpicking."
-  },
-  {
-   "title": "בלוז כנעני",
-   "artist": "אהוד בנאי",
-   "style": "Israeli rock / blues",
-   "difficulty": 4,
-   "chords": [
-    "Dadd9",
-    "D/C",
-    "D/E",
-    "D/F",
     "G",
-    "Fmaj7",
     "Em",
-    "Am"
+    "F",
+    "Am",
+    "D",
+    "G7",
+    "E",
+    "Eb"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Step up: a classic from the Banai family built on a descending bass under a D shape."
+   "why": "A lighter Eviatar Banai song built on open chords, with one surprising Eb to keep you on your toes."
   },
   {
-   "title": "Creep",
-   "artist": "Radiohead",
+   "title": "עבדים",
+   "artist": "ברי סחרוף",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Berry Sakharof's driving rock side: a short minor-key riff song for practising tight, muted strumming."
+  },
+  {
+   "title": "עטור מצחך",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli classic",
+   "difficulty": 5,
+   "chords": [
+    "A",
+    "E/Ab",
+    "Gm",
+    "F",
+    "C/E",
+    "Dm",
+    "G7",
+    "Bb",
+    "C",
+    "Eb",
+    "A/C#",
+    "G/B"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A big step up: a classic full of slash chords and walking bass lines, worth learning one verse at a time."
+  },
+  {
+   "title": "Soul to Squeeze",
+   "artist": "Red Hot Chili Peppers",
    "style": "Alternative rock",
    "difficulty": 3,
-   "chords": [
-    "G",
-    "B",
-    "C",
-    "Cm"
-   ],
+   "chords": [],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Four chords, two of them barres, and the G to B major and C to Cm moves are great practice."
+   "why": "A mellow RHCP ballad that fits next to My Friends, with smooth chord changes and a relaxed feel."
   },
   {
-   "title": "Polly",
-   "artist": "Nirvana",
-   "style": "Grunge / acoustic",
-   "difficulty": 2,
+   "title": "The Promise",
+   "artist": "Tracy Chapman",
+   "style": "Folk",
+   "difficulty": 3,
    "chords": [
-    "Em",
-    "G",
     "D",
-    "C",
-    "Bb"
+    "D/C#",
+    "D/B",
+    "D/A",
+    "D/F#",
+    "G",
+    "A",
+    "Bm"
    ],
    "capo": 0,
-   "tuning": "Standard",
-   "why": "A quiet Nirvana song for the empty Nirvana folder, mostly open chords plus one Bb."
+   "tuning": "Half step down",
+   "why": "Tracy Chapman again, with a descending bass line under D: good fingerpicking and bass-note practice."
   },
   {
-   "title": "Good People",
-   "artist": "Jack Johnson",
-   "style": "Acoustic surf-pop",
+   "title": "Best of You",
+   "artist": "Foo Fighters",
+   "style": "Rock",
    "difficulty": 3,
    "chords": [
-    "B",
-    "E",
-    "C#m",
-    "F#"
+    "Bsus4",
+    "Asus4",
+    "C#sus4",
+    "C#5",
+    "B5",
+    "A5",
+    "D#5"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "More Jack Johnson, this time in B with barre chords and his muted percussive strum."
+   "why": "Foo Fighters energy with sus4 and power chords: builds stamina and a strong strumming hand."
   },
   {
-   "title": "Yellow",
-   "artist": "Coldplay",
-   "style": "Britpop / alt-rock",
-   "difficulty": 3,
-   "chords": [
-    "B",
-    "Badd11",
-    "F#",
-    "E",
-    "G#m"
-   ],
+   "title": "Ho Hey",
+   "artist": "The Lumineers",
+   "style": "Folk pop",
+   "difficulty": 1,
+   "chords": [],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A Britpop anthem in the Oasis spirit, with add11 voicings that ring over open strings."
+   "why": "An easy campfire sing-along with a few open chords, perfect for a relaxed practice day."
   }
  ],
  "history": [
-  {
-   "title": "עיר מקלט",
-   "artist": "אהוד בנאי",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "אם כבר",
-   "artist": "היהודים",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "סחרחורת",
-   "artist": "טונה",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "גאידמק",
-   "artist": "התקווה 6",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "לא סתם",
-   "artist": "אמיר דדון",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "מונסון",
-   "artist": "ברי סחרוף",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "21 Guns",
-   "artist": "Green Day",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Live Forever",
-   "artist": "Oasis",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Big Me",
-   "artist": "Foo Fighters",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Just Breathe",
-   "artist": "Pearl Jam",
-   "date": "2026-11-19"
-  },
   {
    "title": "יו יה",
    "artist": "כוורת",
@@ -1497,6 +1452,56 @@
    "title": "Yellow",
    "artist": "Coldplay",
    "date": "2026-12-08"
+  },
+  {
+   "title": "כל הכוכבים",
+   "artist": "טונה",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "הילד שלי",
+   "artist": "עברי לידר",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "אבא",
+   "artist": "אמיר דדון",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "כלום לא עצוב",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "עבדים",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "עטור מצחך",
+   "artist": "אריק איינשטיין",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Soul to Squeeze",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "The Promise",
+   "artist": "Tracy Chapman",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Best of You",
+   "artist": "Foo Fighters",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Ho Hey",
+   "artist": "The Lumineers",
+   "date": "2026-12-09"
   }
  ],
  "sheets": [
@@ -1857,22 +1862,6 @@
  ],
  "jokes": [
   {
-   "text": "Joe Satriani plays faster than the speed of thought. You only need to beat the speed of “maybe tomorrow”, {n}.",
-   "date": "2026-10-30"
-  },
-  {
-   "text": "Your guitar's warranty doesn't cover neglect, {n}. Luckily, ten minutes of playing fixes almost everything.",
-   "date": "2026-10-30"
-  },
-  {
-   "text": "Mosh Ben Ari found a whole world in a few simple chords. Grab yours and go looking, {n}.",
-   "date": "2026-10-30"
-  },
-  {
-   "text": "The open strings are E, A, D, G, B, E. The open invitation is right now, {n}.",
-   "date": "2026-10-30"
-  },
-  {
    "text": "Power chords only need two fingers, {n}. That leaves eight fingers with no excuse at all.",
    "date": "2026-11-01"
   },
@@ -2175,7 +2164,23 @@
   {
    "text": "The Beatles learned their trade playing eight-hour nights in Hamburg. Tonight's gig is twenty minutes in your living room, {n}.",
    "date": "2026-12-07"
+  },
+  {
+   "text": "Dave Grohl played every instrument on the first Foo Fighters album. Tonight you only need to play one, {n}.",
+   "date": "2026-12-09"
+  },
+  {
+   "text": "Your guitar strap has been hanging on the hook so long it's started calling itself a scarf, {n}. Put it back to work.",
+   "date": "2026-12-09"
+  },
+  {
+   "text": "Tracy Chapman sold millions with one guitar and a voice. You've got the guitar part covered, {n}. Go use it.",
+   "date": "2026-12-09"
+  },
+  {
+   "text": "Your sus4 chord is still waiting to resolve, {n}. It's been suspended since last Tuesday. Let it land tonight.",
+   "date": "2026-12-09"
   }
  ],
- "jokesDate": "2026-12-07"
+ "jokesDate": "2026-12-09"
 }
