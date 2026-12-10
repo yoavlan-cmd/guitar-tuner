@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-09T03:59:36Z",
- "date": "2026-12-09",
+ "at": "2026-12-10T03:54:42Z",
+ "date": "2026-12-10",
  "index": {
   "artists": [
    "Amir dadon",
@@ -329,230 +329,187 @@
    }
   ]
  },
- "level": "Comfortable with barre chords in flat keys, capo and Drop D; ready for richer chord colours and steadier rhythm work.",
+ "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for richer chord colours, power-chord riffs and steadier rhythm work.",
  "suggestions": [
   {
-   "title": "כל הכוכבים",
+   "title": "סרט ערבי",
    "artist": "טונה",
-   "style": "Israeli hip-hop / pop",
-   "difficulty": 3,
+   "style": "Israeli hip-hop / rock",
+   "difficulty": 4,
    "chords": [
-    "Gm",
-    "Cm",
-    "Eb",
-    "Bb",
-    "Dm"
+    "Bm",
+    "A/B",
+    "G/B",
+    "G",
+    "B5",
+    "F#5",
+    "C#5",
+    "D5",
+    "Bm/F#",
+    "A#dim",
+    "Gmaj7",
+    "Em"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Tuna again, with five barre chords that loop all song: great for locking in a steady groove."
+   "why": "Another Tuna track in B minor: adds power chords, a passing diminished chord and slash-bass moves."
   },
   {
-   "title": "הילד שלי",
-   "artist": "עברי לידר",
-   "style": "Israeli pop",
+   "title": "כל יום מחדש",
+   "artist": "התקווה 6",
+   "style": "Israeli reggae-pop",
+   "difficulty": 2,
+   "chords": [
+    "Bb",
+    "C",
+    "Dm",
+    "F",
+    "Gm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A breezy five-chord groove in F: an easy win to polish upstroke reggae strumming."
+  },
+  {
+   "title": "חבל שאת לא",
+   "artist": "ברי סחרוף",
+   "style": "Israeli rock",
    "difficulty": 3,
    "chords": [
-    "E",
-    "Emaj7",
-    "C#m7",
-    "Cmaj7",
-    "Dadd9",
-    "Cadd9",
-    "G",
+    "D",
+    "A",
     "Bm",
+    "E",
+    "F#m",
+    "G"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Berry Sakharof in D with an F#m barre: a good song for clean chord changes at tempo."
+  },
+  {
+   "title": "תחזור תחזור",
+   "artist": "משינה",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "F#",
+    "C#",
+    "Abm",
+    "B"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A Mashina sing-along with only four barre chords in a sharp key: great barre stamina practice."
+  },
+  {
+   "title": "זרעי קיץ",
+   "artist": "מאיר אריאל",
+   "style": "Israeli folk-rock",
+   "difficulty": 3,
+   "chords": [
+    "Am7",
+    "C",
+    "G7",
+    "F",
+    "G",
+    "Ab",
+    "Am"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A classic Israeli story-song; mostly open chords with a surprise Ab and a relaxed fingerpicked feel."
+  },
+  {
+   "title": "עד האהבה",
+   "artist": "אביתר בנאי",
+   "style": "Israeli singer-songwriter",
+   "difficulty": 4,
+   "chords": [
+    "G6",
+    "Am",
+    "F",
+    "Dm",
+    "Fm",
+    "Cm",
+    "Bb",
+    "Ab",
+    "G"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More Eviatar Banai: borrowed minor chords (Fm, Cm, Ab) give it colour and stretch your barre shapes."
+  },
+  {
+   "title": "About a Girl",
+   "artist": "Nirvana",
+   "style": "Grunge / unplugged",
+   "difficulty": 3,
+   "chords": [
+    "Em",
+    "G",
+    "C#",
+    "C#/G#",
+    "E5",
+    "A",
+    "C",
+    "Cm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "The empty Nirvana folder gets a start: a melodic riff-driven song that mixes power chords and open shapes."
+  },
+  {
+   "title": "Fake Plastic Trees",
+   "artist": "Radiohead",
+   "style": "Alt rock ballad",
+   "difficulty": 2,
+   "chords": [
+    "A",
+    "F#m7",
+    "E",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A slow, dynamic ballad with easy shapes: focus on building from quiet strumming to full volume."
+  },
+  {
+   "title": "The Scientist",
+   "artist": "Coldplay",
+   "style": "Piano-pop ballad",
+   "difficulty": 3,
+   "chords": [
+    "Bm7",
+    "G",
+    "D",
+    "Dsus2",
+    "A/D",
+    "A/E",
+    "Asus4",
+    "A",
+    "Dmaj7",
+    "Dsus2/C#"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Teaches suspended and add-note voicings around D, the colourful chords you're ready for."
+  },
+  {
+   "title": "These Days",
+   "artist": "Foo Fighters",
+   "style": "Alt rock",
+   "difficulty": 3,
+   "chords": [
     "A",
     "D"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A gentle Ivri Lider ballad that adds maj7 and add9 colours to open chords you already know."
-  },
-  {
-   "title": "אבא",
-   "artist": "אמיר דדון",
-   "style": "Israeli rock ballad",
-   "difficulty": 4,
-   "chords": [
-    "Bm",
-    "A",
-    "D",
-    "F#m",
-    "G",
-    "E",
-    "Ebm",
-    "Db",
-    "F#",
-    "Bbm",
-    "Fm",
-    "Gm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Amir Dadon at his most emotional; the key change near the end is a step up for your barre chords."
-  },
-  {
-   "title": "כלום לא עצוב",
-   "artist": "אביתר בנאי",
-   "style": "Israeli singer-songwriter",
-   "difficulty": 2,
-   "chords": [
-    "C",
-    "G",
-    "Em",
-    "F",
-    "Am",
-    "D",
-    "G7",
-    "E",
-    "Eb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A lighter Eviatar Banai song built on open chords, with one surprising Eb to keep you on your toes."
-  },
-  {
-   "title": "עבדים",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Berry Sakharof's driving rock side: a short minor-key riff song for practising tight, muted strumming."
-  },
-  {
-   "title": "עטור מצחך",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
-   "difficulty": 5,
-   "chords": [
-    "A",
-    "E/Ab",
-    "Gm",
-    "F",
-    "C/E",
-    "Dm",
-    "G7",
-    "Bb",
-    "C",
-    "Eb",
-    "A/C#",
-    "G/B"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A big step up: a classic full of slash chords and walking bass lines, worth learning one verse at a time."
-  },
-  {
-   "title": "Soul to Squeeze",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A mellow RHCP ballad that fits next to My Friends, with smooth chord changes and a relaxed feel."
-  },
-  {
-   "title": "The Promise",
-   "artist": "Tracy Chapman",
-   "style": "Folk",
-   "difficulty": 3,
-   "chords": [
-    "D",
-    "D/C#",
-    "D/B",
-    "D/A",
-    "D/F#",
-    "G",
-    "A",
-    "Bm"
-   ],
-   "capo": 0,
-   "tuning": "Half step down",
-   "why": "Tracy Chapman again, with a descending bass line under D: good fingerpicking and bass-note practice."
-  },
-  {
-   "title": "Best of You",
-   "artist": "Foo Fighters",
-   "style": "Rock",
-   "difficulty": 3,
-   "chords": [
-    "Bsus4",
-    "Asus4",
-    "C#sus4",
-    "C#5",
-    "B5",
-    "A5",
-    "D#5"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Foo Fighters energy with sus4 and power chords: builds stamina and a strong strumming hand."
-  },
-  {
-   "title": "Ho Hey",
-   "artist": "The Lumineers",
-   "style": "Folk pop",
-   "difficulty": 1,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy campfire sing-along with a few open chords, perfect for a relaxed practice day."
+   "why": "From the Foo Fighters you like: big open chords with a quiet-to-loud dynamic and driving strumming."
   }
  ],
  "history": [
-  {
-   "title": "יו יה",
-   "artist": "כוורת",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "עוף גוזל",
-   "artist": "אריק איינשטיין",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "מתנות",
-   "artist": "אביתר בנאי",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "פלורנטין",
-   "artist": "אהוד בנאי",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "מפנה מקום",
-   "artist": "ברי סחרוף",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "סרט ערבי",
-   "artist": "טונה",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "Last Kiss",
-   "artist": "Pearl Jam",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "Sitting, Waiting, Wishing",
-   "artist": "Jack Johnson",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "Scar Tissue",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "Champagne Supernova",
-   "artist": "Oasis",
-   "date": "2026-11-20"
-  },
   {
    "title": "אדם בתוך עצמו",
    "artist": "שלום חנוך",
@@ -1502,6 +1459,56 @@
    "title": "Ho Hey",
    "artist": "The Lumineers",
    "date": "2026-12-09"
+  },
+  {
+   "title": "סרט ערבי",
+   "artist": "טונה",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "כל יום מחדש",
+   "artist": "התקווה 6",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "חבל שאת לא",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "תחזור תחזור",
+   "artist": "משינה",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "זרעי קיץ",
+   "artist": "מאיר אריאל",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "עד האהבה",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "About a Girl",
+   "artist": "Nirvana",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Fake Plastic Trees",
+   "artist": "Radiohead",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The Scientist",
+   "artist": "Coldplay",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "These Days",
+   "artist": "Foo Fighters",
+   "date": "2026-12-10"
   }
  ],
  "sheets": [
