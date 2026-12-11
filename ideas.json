@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-10T03:54:42Z",
- "date": "2026-12-10",
+ "at": "2026-12-11T03:58:36Z",
+ "date": "2026-12-11",
  "index": {
   "artists": [
    "Amir dadon",
@@ -329,237 +329,183 @@
    }
   ]
  },
- "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for richer chord colours, power-chord riffs and steadier rhythm work.",
+ "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for jazzier chord colours and steady groove work.",
  "suggestions": [
   {
-   "title": "סרט ערבי",
-   "artist": "טונה",
-   "style": "Israeli hip-hop / rock",
+   "title": "ואולי",
+   "artist": "עברי לידר",
+   "style": "Israeli pop",
    "difficulty": 4,
    "chords": [
     "Bm",
-    "A/B",
-    "G/B",
-    "G",
-    "B5",
-    "F#5",
-    "C#5",
-    "D5",
-    "Bm/F#",
-    "A#dim",
+    "Aadd9",
     "Gmaj7",
-    "Em"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Another Tuna track in B minor: adds power chords, a passing diminished chord and slash-bass moves."
-  },
-  {
-   "title": "כל יום מחדש",
-   "artist": "התקווה 6",
-   "style": "Israeli reggae-pop",
-   "difficulty": 2,
-   "chords": [
-    "Bb",
-    "C",
+    "Em",
+    "G",
+    "Dadd9",
+    "A",
+    "F#m7b5",
+    "D",
     "Dm",
-    "F",
-    "Gm"
+    "Bbmaj7",
+    "C"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A breezy five-chord groove in F: an easy win to polish upstroke reggae strumming."
+   "why": "More from an artist you already play, with add9, maj7 and a half-diminished chord to learn."
   },
   {
-   "title": "חבל שאת לא",
+   "title": "כנפיים",
+   "artist": "טונה",
+   "style": "Israeli hip-hop",
+   "difficulty": 4,
+   "chords": [
+    "Bbmaj7",
+    "Gm9",
+    "Dm7",
+    "Am/C",
+    "Dm",
+    "Gm7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Tuna in a mellow mood: a short loop of jazzy seventh and ninth chords."
+  },
+  {
+   "title": "לבחור נכון",
+   "artist": "אמיר דדון",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "D#m7b5",
+    "Amaj7",
+    "F#m",
+    "A",
+    "C#m",
+    "B",
+    "E",
+    "G#m"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Amir Dadon again, in E with sharp-key barre chords you already know plus one m7b5."
+  },
+  {
+   "title": "לב שלם",
    "artist": "ברי סחרוף",
    "style": "Israeli rock",
    "difficulty": 3,
    "chords": [
-    "D",
-    "A",
-    "Bm",
-    "E",
-    "F#m",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Berry Sakharof in D with an F#m barre: a good song for clean chord changes at tempo."
-  },
-  {
-   "title": "תחזור תחזור",
-   "artist": "משינה",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "F#",
-    "C#",
-    "Abm",
-    "B"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A Mashina sing-along with only four barre chords in a sharp key: great barre stamina practice."
-  },
-  {
-   "title": "זרעי קיץ",
-   "artist": "מאיר אריאל",
-   "style": "Israeli folk-rock",
-   "difficulty": 3,
-   "chords": [
-    "Am7",
-    "C",
-    "G7",
-    "F",
-    "G",
-    "Ab",
-    "Am"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A classic Israeli story-song; mostly open chords with a surprise Ab and a relaxed fingerpicked feel."
-  },
-  {
-   "title": "עד האהבה",
-   "artist": "אביתר בנאי",
-   "style": "Israeli singer-songwriter",
-   "difficulty": 4,
-   "chords": [
-    "G6",
-    "Am",
-    "F",
     "Dm",
-    "Fm",
+    "Gm",
+    "Eb",
     "Cm",
-    "Bb",
-    "Ab",
-    "G"
+    "F",
+    "C"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "More Eviatar Banai: borrowed minor chords (Fm, Cm, Ab) give it colour and stretch your barre shapes."
-  },
-  {
-   "title": "About a Girl",
-   "artist": "Nirvana",
-   "style": "Grunge / unplugged",
-   "difficulty": 3,
-   "chords": [
-    "Em",
-    "G",
-    "C#",
-    "C#/G#",
-    "E5",
-    "A",
-    "C",
-    "Cm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "The empty Nirvana folder gets a start: a melodic riff-driven song that mixes power chords and open shapes."
-  },
-  {
-   "title": "Fake Plastic Trees",
-   "artist": "Radiohead",
-   "style": "Alt rock ballad",
-   "difficulty": 2,
-   "chords": [
-    "A",
-    "F#m7",
-    "E",
-    "D"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A slow, dynamic ballad with easy shapes: focus on building from quiet strumming to full volume."
-  },
-  {
-   "title": "The Scientist",
-   "artist": "Coldplay",
-   "style": "Piano-pop ballad",
-   "difficulty": 3,
-   "chords": [
-    "Bm7",
-    "G",
-    "D",
-    "Dsus2",
-    "A/D",
-    "A/E",
-    "Asus4",
-    "A",
-    "Dmaj7",
-    "Dsus2/C#"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Teaches suspended and add-note voicings around D, the colourful chords you're ready for."
-  },
-  {
-   "title": "These Days",
-   "artist": "Foo Fighters",
-   "style": "Alt rock",
-   "difficulty": 3,
-   "chords": [
-    "A",
-    "D"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "From the Foo Fighters you like: big open chords with a quiet-to-loud dynamic and driving strumming."
-  }
- ],
- "history": [
-  {
-   "title": "אדם בתוך עצמו",
-   "artist": "שלום חנוך",
-   "date": "2026-11-21"
-  },
-  {
-   "title": "תתארו לכם",
-   "artist": "שלמה ארצי",
-   "date": "2026-11-21"
-  },
-  {
-   "title": "גוליית",
-   "artist": "כוורת",
-   "date": "2026-11-21"
+   "why": "A Berry Sakharof ballad in flat keys that keeps your Eb and Cm barres busy."
   },
   {
    "title": "אבא",
    "artist": "אביתר בנאי",
-   "date": "2026-11-21"
+   "style": "Israeli singer-songwriter",
+   "difficulty": 2,
+   "chords": [
+    "Em",
+    "Am",
+    "Cmaj7",
+    "B"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easier Eviatar Banai song: four chords, a gentle way to polish B and Cmaj7."
   },
   {
-   "title": "מלאך",
-   "artist": "אביב גפן",
-   "date": "2026-11-21"
+   "title": "Dumb",
+   "artist": "Nirvana",
+   "style": "Grunge",
+   "difficulty": 2,
+   "chords": [
+    "Esus4",
+    "A",
+    "Gsus4",
+    "C",
+    "E",
+    "Em",
+    "G",
+    "B",
+    "E5"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A quiet Nirvana song for your empty Nirvana folder; sus chords and clean changes."
   },
   {
-   "title": "קול גלגל",
-   "artist": "שוטי הנבואה",
-   "date": "2026-11-21"
+   "title": "Minority",
+   "artist": "Green Day",
+   "style": "Punk rock",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "G",
+    "Fmaj7",
+    "F"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Fast punk strumming over open chords, a good workout for your right hand."
   },
   {
-   "title": "Half the World Away",
-   "artist": "Oasis",
-   "date": "2026-11-21"
-  },
-  {
-   "title": "Flake",
+   "title": "Do You Remember",
    "artist": "Jack Johnson",
-   "date": "2026-11-21"
+   "style": "Acoustic",
+   "difficulty": 2,
+   "chords": [
+    "D",
+    "Bm",
+    "A",
+    "G",
+    "E",
+    "Em",
+    "F#m"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Another breezy Jack Johnson song, practising light fingerpicking and smooth changes."
   },
   {
-   "title": "Yellow",
-   "artist": "Coldplay",
-   "date": "2026-11-21"
+   "title": "Next Year",
+   "artist": "Foo Fighters",
+   "style": "Rock",
+   "difficulty": 2,
+   "chords": [
+    "G",
+    "D",
+    "C",
+    "A7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy Foo Fighters song to strum along with, with an A7 colour chord."
   },
   {
-   "title": "Alive",
-   "artist": "Pearl Jam",
-   "date": "2026-11-21"
-  },
+   "title": "Give Me One Reason",
+   "artist": "Tracy Chapman",
+   "style": "Blues",
+   "difficulty": 3,
+   "chords": [
+    "F#",
+    "B",
+    "C#"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A three-chord blues in F#: barre chords with a shuffle groove, a step from your Tracy Chapman song."
+  }
+ ],
+ "history": [
   {
    "title": "בלוז כנעני",
    "artist": "אהוד בנאי",
@@ -1509,6 +1455,56 @@
    "title": "These Days",
    "artist": "Foo Fighters",
    "date": "2026-12-10"
+  },
+  {
+   "title": "ואולי",
+   "artist": "עברי לידר",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "כנפיים",
+   "artist": "טונה",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "לבחור נכון",
+   "artist": "אמיר דדון",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "לב שלם",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "אבא",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Dumb",
+   "artist": "Nirvana",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Minority",
+   "artist": "Green Day",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Do You Remember",
+   "artist": "Jack Johnson",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Next Year",
+   "artist": "Foo Fighters",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Give Me One Reason",
+   "artist": "Tracy Chapman",
+   "date": "2026-12-11"
   }
  ],
  "sheets": [
@@ -1869,22 +1865,6 @@
  ],
  "jokes": [
   {
-   "text": "Power chords only need two fingers, {n}. That leaves eight fingers with no excuse at all.",
-   "date": "2026-11-01"
-  },
-  {
-   "text": "Hadag Nahash told everyone to get moving. Your fingers took it personally and stayed on the couch. Change that today, {n}.",
-   "date": "2026-11-01"
-  },
-  {
-   "text": "Your capo just asked for a promotion to fret five, {n}. Jack Johnson would approve. Go learn something breezy.",
-   "date": "2026-11-01"
-  },
-  {
-   "text": "Fun fact: diminished chords sound tense because they've been waiting for you to practise them, {n}.",
-   "date": "2026-11-01"
-  },
-  {
    "text": "Johnny Marr can make one guitar sound like three. You only need to make yours sound like one today, {n}.",
    "date": "2026-11-03"
   },
@@ -2187,7 +2167,23 @@
   {
    "text": "Your sus4 chord is still waiting to resolve, {n}. It's been suspended since last Tuesday. Let it land tonight.",
    "date": "2026-12-09"
+  },
+  {
+   "text": "Kurt Cobain played “Dumb” with a handful of chords and a lot of feeling. Bring the chords tonight, {n}. The feeling will follow.",
+   "date": "2026-12-11"
+  },
+  {
+   "text": "Your open strings have been ringing out alone for days, {n}. Put a few fingers on the frets and give them some company.",
+   "date": "2026-12-11"
+  },
+  {
+   "text": "The Edge built a whole sound out of delay pedals. Your delay is between “I'll practise later” and actually practising, {n}.",
+   "date": "2026-12-11"
+  },
+  {
+   "text": "Your guitar's tuning pegs got so stiff they're auditioning as statues, {n}. Give them a quarter turn and a song.",
+   "date": "2026-12-11"
   }
  ],
- "jokesDate": "2026-12-09"
+ "jokesDate": "2026-12-11"
 }
