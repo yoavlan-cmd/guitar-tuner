@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-11T03:58:36Z",
- "date": "2026-12-11",
+ "at": "2026-12-12T03:54:33Z",
+ "date": "2026-12-12",
  "index": {
   "artists": [
    "Amir dadon",
@@ -329,233 +329,184 @@
    }
   ]
  },
- "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for jazzier chord colours and steady groove work.",
+ "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for richer chord colours and steady groove work.",
  "suggestions": [
   {
-   "title": "ואולי",
-   "artist": "עברי לידר",
-   "style": "Israeli pop",
-   "difficulty": 4,
-   "chords": [
-    "Bm",
-    "Aadd9",
-    "Gmaj7",
-    "Em",
-    "G",
-    "Dadd9",
-    "A",
-    "F#m7b5",
-    "D",
-    "Dm",
-    "Bbmaj7",
-    "C"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More from an artist you already play, with add9, maj7 and a half-diminished chord to learn."
-  },
-  {
-   "title": "כנפיים",
-   "artist": "טונה",
-   "style": "Israeli hip-hop",
-   "difficulty": 4,
-   "chords": [
-    "Bbmaj7",
-    "Gm9",
-    "Dm7",
-    "Am/C",
-    "Dm",
-    "Gm7"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Tuna in a mellow mood: a short loop of jazzy seventh and ninth chords."
-  },
-  {
-   "title": "לבחור נכון",
+   "title": "שיר אהבה ישן",
    "artist": "אמיר דדון",
-   "style": "Israeli rock",
+   "style": "Israeli pop-rock",
    "difficulty": 3,
    "chords": [
-    "D#m7b5",
-    "Amaj7",
-    "F#m",
+    "Em7",
+    "G",
     "A",
-    "C#m",
-    "B",
-    "E",
-    "G#m"
+    "Gmaj7",
+    "Bm",
+    "C",
+    "Em"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Amir Dadon again, in E with sharp-key barre chords you already know plus one m7b5."
+   "why": "More from an artist you already play, with soft Em7 and Gmaj7 colours."
   },
   {
-   "title": "לב שלם",
+   "title": "ככה זה",
    "artist": "ברי סחרוף",
    "style": "Israeli rock",
    "difficulty": 3,
    "chords": [
-    "Dm",
-    "Gm",
-    "Eb",
-    "Cm",
-    "F",
-    "C"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A Berry Sakharof ballad in flat keys that keeps your Eb and Cm barres busy."
-  },
-  {
-   "title": "אבא",
-   "artist": "אביתר בנאי",
-   "style": "Israeli singer-songwriter",
-   "difficulty": 2,
-   "chords": [
     "Em",
-    "Am",
-    "Cmaj7",
-    "B"
+    "G",
+    "D",
+    "D4",
+    "Bm",
+    "G/Ab",
+    "F#m",
+    "A"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easier Eviatar Banai song: four chords, a gentle way to polish B and Cmaj7."
+   "why": "An artist from your folder; practise the D to D4 move and a walking bass chord."
   },
   {
-   "title": "Dumb",
-   "artist": "Nirvana",
-   "style": "Grunge",
-   "difficulty": 2,
+   "title": "אור הירח",
+   "artist": "אביב גפן",
+   "style": "Israeli rock ballad",
+   "difficulty": 4,
    "chords": [
-    "Esus4",
-    "A",
-    "Gsus4",
-    "C",
     "E",
-    "Em",
-    "G",
+    "Am",
+    "A",
+    "F#4",
+    "G#",
+    "G#4",
     "B",
-    "E5"
+    "C",
+    "A7",
+    "E7",
+    "A#dim"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A quiet Nirvana song for your empty Nirvana folder; sus chords and clean changes."
+   "why": "A step up: sus4 barre chords and a diminished passing chord."
   },
   {
-   "title": "Minority",
-   "artist": "Green Day",
-   "style": "Punk rock",
+   "title": "פגישה לאין קץ",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli classic",
+   "difficulty": 4,
+   "chords": [
+    "Ab",
+    "C#maj7",
+    "Bbm",
+    "Ebm",
+    "G",
+    "Cm",
+    "Bb",
+    "Fm",
+    "G4",
+    "Bb/B",
+    "Bb7",
+    "Cm/Bb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Flat-key barre chords like the ones you already play, plus a maj7 and slash bass lines."
+  },
+  {
+   "title": "כמה טוב שבאת הביתה",
+   "artist": "שלום חנוך",
+   "style": "Israeli classic",
+   "difficulty": 3,
+   "chords": [
+    "Dm7",
+    "G",
+    "C",
+    "Dm/G",
+    "Eb",
+    "F",
+    "G7",
+    "C/G",
+    "Dm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A sing-along classic that adds an augmented chord and smooth slash chords."
+  },
+  {
+   "title": "Stand By Me",
+   "artist": "Oasis",
+   "style": "Britpop",
    "difficulty": 2,
    "chords": [
-    "C",
     "G",
-    "Fmaj7",
-    "F"
+    "B7",
+    "C",
+    "C/B",
+    "D"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Fast punk strumming over open chords, a good workout for your right hand."
+   "why": "Oasis is in your folder; an easier strum with a B7 and a C/B walk-down."
   },
   {
-   "title": "Do You Remember",
+   "title": "Last Kiss",
+   "artist": "Pearl Jam",
+   "style": "Rock",
+   "difficulty": 1,
+   "chords": [
+    "G",
+    "Em",
+    "C",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy four-chord warm-up for clean, fast changes."
+  },
+  {
+   "title": "Long Road to Ruin",
+   "artist": "Foo Fighters",
+   "style": "Alternative rock",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A Foo Fighters strummer with a driving eighth-note rhythm."
+  },
+  {
+   "title": "Never Know",
    "artist": "Jack Johnson",
    "style": "Acoustic",
-   "difficulty": 2,
+   "difficulty": 3,
    "chords": [
-    "D",
-    "Bm",
-    "A",
-    "G",
+    "C#m7",
+    "F#m7",
+    "B7",
     "E",
-    "Em",
-    "F#m"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Another breezy Jack Johnson song, practising light fingerpicking and smooth changes."
-  },
-  {
-   "title": "Next Year",
-   "artist": "Foo Fighters",
-   "style": "Rock",
-   "difficulty": 2,
-   "chords": [
-    "G",
-    "D",
-    "C",
     "A7"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy Foo Fighters song to strum along with, with an A7 colour chord."
+   "why": "Jack Johnson groove with minor-seventh barre chords and a relaxed swing."
   },
   {
-   "title": "Give Me One Reason",
-   "artist": "Tracy Chapman",
-   "style": "Blues",
-   "difficulty": 3,
+   "title": "Can't Stop",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Funk rock",
+   "difficulty": 4,
    "chords": [
-    "F#",
-    "B",
-    "C#"
+    "Em",
+    "D",
+    "Bm",
+    "C"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A three-chord blues in F#: barre chords with a shuffle groove, a step from your Tracy Chapman song."
+   "why": "A step up in rhythm: muted funk strumming over simple chords."
   }
  ],
  "history": [
-  {
-   "title": "בלוז כנעני",
-   "artist": "אהוד בנאי",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "לבכות לך",
-   "artist": "אביב גפן",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "פסק זמן",
-   "artist": "אריק איינשטיין",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "עד מחר",
-   "artist": "אביתר בנאי",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "עולם משוגע",
-   "artist": "טונה",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "עדיין ילד",
-   "artist": "אמיר דדון",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "Polly",
-   "artist": "Nirvana",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "Better Man",
-   "artist": "Pearl Jam",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "Best of You",
-   "artist": "Foo Fighters",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "Supersonic",
-   "artist": "Oasis",
-   "date": "2026-11-22"
-  },
   {
    "title": "עם הזמן",
    "artist": "אביב גפן",
@@ -1505,6 +1456,56 @@
    "title": "Give Me One Reason",
    "artist": "Tracy Chapman",
    "date": "2026-12-11"
+  },
+  {
+   "title": "שיר אהבה ישן",
+   "artist": "אמיר דדון",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "ככה זה",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "אור הירח",
+   "artist": "אביב גפן",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "פגישה לאין קץ",
+   "artist": "אריק איינשטיין",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "כמה טוב שבאת הביתה",
+   "artist": "שלום חנוך",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Stand By Me",
+   "artist": "Oasis",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Last Kiss",
+   "artist": "Pearl Jam",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Long Road to Ruin",
+   "artist": "Foo Fighters",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Never Know",
+   "artist": "Jack Johnson",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Can't Stop",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-12"
   }
  ],
  "sheets": [
@@ -1856,9 +1857,10 @@
     "Asus2/B",
     "A/B",
     "F#add9/B",
-    "G"
+    "G",
+    "C"
    ],
-   "level": 4,
+   "level": 5,
    "url": "https://drive.google.com/file/d/1kDL1NzsL3tJFG52HShs1fyOnvugyRjlA/view?usp=drivesdk",
    "at": "2026-10-07T10:16:18.945Z"
   }
