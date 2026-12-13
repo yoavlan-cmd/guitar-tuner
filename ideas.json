@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-12T03:54:33Z",
- "date": "2026-12-12",
+ "at": "2026-12-13T03:54:59Z",
+ "date": "2026-12-13",
  "index": {
   "artists": [
    "Amir dadon",
@@ -332,231 +332,168 @@
  "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for richer chord colours and steady groove work.",
  "suggestions": [
   {
-   "title": "שיר אהבה ישן",
-   "artist": "אמיר דדון",
-   "style": "Israeli pop-rock",
+   "title": "גוליית",
+   "artist": "כוורת",
+   "style": "Israeli rock",
    "difficulty": 3,
    "chords": [
-    "Em7",
-    "G",
-    "A",
-    "Gmaj7",
+    "A7",
+    "Em",
     "Bm",
-    "C",
-    "Em"
+    "D",
+    "A",
+    "E",
+    "Bm7",
+    "F#",
+    "Em7",
+    "Bb",
+    "Gm",
+    "G"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "More from an artist you already play, with soft Em7 and Gmaj7 colours."
+   "why": "A playful Kaveret classic that moves through many keys; great practice for quick chord changes."
   },
   {
-   "title": "ככה זה",
+   "title": "מיתר",
+   "artist": "אביתר בנאי",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "E",
+    "Cmaj7",
+    "Amaj7",
+    "D",
+    "F#m",
+    "A",
+    "C#m",
+    "Bm",
+    "B"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More from an artist you already play, with soft Cmaj7 and Amaj7 colours to add."
+  },
+  {
+   "title": "הוריקן",
+   "artist": "התקווה 6",
+   "style": "Israeli pop-rock",
+   "difficulty": 2,
+   "chords": [
+    "Gm",
+    "Bb",
+    "Eb",
+    "Cm",
+    "F"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A short loop of barre chords in Gm; good for a steady, punchy strum."
+  },
+  {
+   "title": "מונסון",
    "artist": "ברי סחרוף",
    "style": "Israeli rock",
    "difficulty": 3,
    "chords": [
-    "Em",
-    "G",
-    "D",
-    "D4",
     "Bm",
-    "G/Ab",
-    "F#m",
-    "A"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An artist from your folder; practise the D to D4 move and a walking bass chord."
-  },
-  {
-   "title": "אור הירח",
-   "artist": "אביב גפן",
-   "style": "Israeli rock ballad",
-   "difficulty": 4,
-   "chords": [
-    "E",
-    "Am",
+    "Em",
     "A",
-    "F#4",
-    "G#",
-    "G#4",
-    "B",
-    "C",
-    "A7",
-    "E7",
-    "A#dim"
+    "A9",
+    "Gb",
+    "G",
+    "D"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A step up: sus4 barre chords and a diminished passing chord."
+   "why": "An atmospheric Berry Sakharof song that adds the A9 colour to familiar shapes."
   },
   {
-   "title": "פגישה לאין קץ",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
+   "title": "רוק 30",
+   "artist": "טונה",
+   "style": "Israeli hip-hop",
    "difficulty": 4,
    "chords": [
-    "Ab",
-    "C#maj7",
-    "Bbm",
     "Ebm",
-    "G",
-    "Cm",
+    "B",
+    "C#",
+    "Abm7",
+    "F#",
     "Bb",
-    "Fm",
-    "G4",
-    "Bb/B",
-    "Bb7",
-    "Cm/Bb"
+    "Bmaj7",
+    "Bbm",
+    "Abm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Flat-key barre chords like the ones you already play, plus a maj7 and slash bass lines."
+   "why": "Flat-key minor barre chords like in your Tuna songs, plus Abm7 and Bmaj7 as a step up."
   },
   {
-   "title": "כמה טוב שבאת הביתה",
-   "artist": "שלום חנוך",
-   "style": "Israeli classic",
-   "difficulty": 3,
+   "title": "תתארו לכם",
+   "artist": "שלמה ארצי",
+   "style": "Israeli pop",
+   "difficulty": 1,
    "chords": [
-    "Dm7",
-    "G",
-    "C",
-    "Dm/G",
-    "Eb",
+    "Am",
+    "Em",
     "F",
-    "G7",
-    "C/G",
-    "Dm"
+    "G"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A sing-along classic that adds an augmented chord and smooth slash chords."
+   "why": "An easy sing-along with open chords and one F; a relaxed break between harder songs."
   },
   {
-   "title": "Stand By Me",
+   "title": "Supersonic",
    "artist": "Oasis",
    "style": "Britpop",
    "difficulty": 2,
-   "chords": [
-    "G",
-    "B7",
-    "C",
-    "C/B",
-    "D"
-   ],
-   "capo": 0,
+   "chords": [],
+   "capo": 2,
    "tuning": "Standard",
-   "why": "Oasis is in your folder; an easier strum with a B7 and a C/B walk-down."
+   "why": "Another Oasis anthem with a capo, built on a laid-back groove."
   },
   {
-   "title": "Last Kiss",
+   "title": "Black",
    "artist": "Pearl Jam",
-   "style": "Rock",
-   "difficulty": 1,
+   "style": "Grunge",
+   "difficulty": 3,
    "chords": [
-    "G",
-    "Em",
-    "C",
-    "D"
+    "E",
+    "A",
+    "Asus4"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy four-chord warm-up for clean, fast changes."
+   "why": "A slow, emotional song where sus chord embellishments make the strumming come alive."
   },
   {
-   "title": "Long Road to Ruin",
-   "artist": "Foo Fighters",
+   "title": "Breaking the Girl",
+   "artist": "Red Hot Chili Peppers",
    "style": "Alternative rock",
    "difficulty": 3,
    "chords": [],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A Foo Fighters strummer with a driving eighth-note rhythm."
+   "why": "A RHCP song in 6/8 time; a new rhythm feel after My Friends."
   },
   {
-   "title": "Never Know",
-   "artist": "Jack Johnson",
-   "style": "Acoustic",
-   "difficulty": 3,
+   "title": "American Idiot",
+   "artist": "Green Day",
+   "style": "Punk rock",
+   "difficulty": 2,
    "chords": [
-    "C#m7",
-    "F#m7",
-    "B7",
-    "E",
-    "A7"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Jack Johnson groove with minor-seventh barre chords and a relaxed swing."
-  },
-  {
-   "title": "Can't Stop",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Funk rock",
-   "difficulty": 4,
-   "chords": [
-    "Em",
+    "A",
     "D",
-    "Bm",
-    "C"
+    "G",
+    "Bb"
    ],
    "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up in rhythm: muted funk strumming over simple chords."
+   "tuning": "Half step down",
+   "why": "Fast power-chord punk like Basket Case, with palm muting to tighten your right hand."
   }
  ],
  "history": [
-  {
-   "title": "עם הזמן",
-   "artist": "אביב גפן",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "הזיות",
-   "artist": "ברי סחרוף",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "כל יום מחדש",
-   "artist": "התקווה 6",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "כל הכוכבים",
-   "artist": "טונה",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "בנאדם",
-   "artist": "אמיר דדון",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "תחזור תחזור",
-   "artist": "משינה",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "Whatever",
-   "artist": "Oasis",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "Soul to Squeeze",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "Lithium",
-   "artist": "Nirvana",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "Breakdown",
-   "artist": "Jack Johnson",
-   "date": "2026-11-23"
-  },
   {
    "title": "שלח לי מלאך",
    "artist": "משינה",
@@ -1506,6 +1443,56 @@
    "title": "Can't Stop",
    "artist": "Red Hot Chili Peppers",
    "date": "2026-12-12"
+  },
+  {
+   "title": "גוליית",
+   "artist": "כוורת",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "מיתר",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "הוריקן",
+   "artist": "התקווה 6",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "מונסון",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "רוק 30",
+   "artist": "טונה",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "תתארו לכם",
+   "artist": "שלמה ארצי",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Supersonic",
+   "artist": "Oasis",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Black",
+   "artist": "Pearl Jam",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Breaking the Girl",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "American Idiot",
+   "artist": "Green Day",
+   "date": "2026-12-13"
   }
  ],
  "sheets": [
@@ -1867,22 +1854,6 @@
  ],
  "jokes": [
   {
-   "text": "Johnny Marr can make one guitar sound like three. You only need to make yours sound like one today, {n}.",
-   "date": "2026-11-03"
-  },
-  {
-   "text": "Your capo, picks and tuner held a meeting about you, {n}. There was only one item on the agenda: “When?”",
-   "date": "2026-11-03"
-  },
-  {
-   "text": "Kaveret made “Yo Ya” sound like the easiest thing in the world. Your Am to Dm change can borrow that attitude today, {n}.",
-   "date": "2026-11-03"
-  },
-  {
-   "text": "The G string hummed a little when you walked past, {n}. In guitar, that means “pick me up”.",
-   "date": "2026-11-03"
-  },
-  {
    "text": "Jack White made a whole band out of two people. Tonight's rehearsal only needs one person and one guitar, {n}.",
    "date": "2026-11-05"
   },
@@ -2185,7 +2156,23 @@
   {
    "text": "Your guitar's tuning pegs got so stiff they're auditioning as statues, {n}. Give them a quarter turn and a song.",
    "date": "2026-12-11"
+  },
+  {
+   "text": "Angus Young plays in a school uniform. You can practise in pyjamas, {n}. No dress code, just ten minutes.",
+   "date": "2026-12-13"
+  },
+  {
+   "text": "Jimi Hendrix played a right-handed guitar upside down. Yours is already the right way up, {n}, so no excuses tonight.",
+   "date": "2026-12-13"
+  },
+  {
+   "text": "Mosh Ben Ari found a whole world between the notes. Tonight, find one clean chord between your fingers, {n}.",
+   "date": "2026-12-13"
+  },
+  {
+   "text": "Your pick collection now outnumbers the songs you can play, {n}. Let's even the score with one more song tonight.",
+   "date": "2026-12-13"
   }
  ],
- "jokesDate": "2026-12-11"
+ "jokesDate": "2026-12-13"
 }
