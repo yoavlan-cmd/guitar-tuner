@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-13T03:54:59Z",
- "date": "2026-12-13",
+ "at": "2026-12-14T03:54:10Z",
+ "date": "2026-12-14",
  "index": {
   "artists": [
    "Amir dadon",
@@ -329,221 +329,185 @@
    }
   ]
  },
- "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for richer chord colours and steady groove work.",
+ "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for richer seventh chords and new tunings.",
  "suggestions": [
   {
-   "title": "גוליית",
-   "artist": "כוורת",
+   "title": "רכבת לילה לקהיר",
+   "artist": "משינה",
    "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "A7",
-    "Em",
-    "Bm",
-    "D",
-    "A",
-    "E",
-    "Bm7",
-    "F#",
-    "Em7",
-    "Bb",
-    "Gm",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A playful Kaveret classic that moves through many keys; great practice for quick chord changes."
-  },
-  {
-   "title": "מיתר",
-   "artist": "אביתר בנאי",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "E",
-    "Cmaj7",
-    "Amaj7",
-    "D",
-    "F#m",
-    "A",
-    "C#m",
-    "Bm",
-    "B"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More from an artist you already play, with soft Cmaj7 and Amaj7 colours to add."
-  },
-  {
-   "title": "הוריקן",
-   "artist": "התקווה 6",
-   "style": "Israeli pop-rock",
    "difficulty": 2,
    "chords": [
-    "Gm",
-    "Bb",
-    "Eb",
-    "Cm",
-    "F"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A short loop of barre chords in Gm; good for a steady, punchy strum."
-  },
-  {
-   "title": "מונסון",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "Bm",
-    "Em",
     "A",
-    "A9",
-    "Gb",
-    "G",
-    "D"
+    "Bb",
+    "Gm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An atmospheric Berry Sakharof song that adds the A9 colour to familiar shapes."
+   "why": "A Mashina classic with a driving strum; a short chord set lets you focus on rhythm."
   },
   {
-   "title": "רוק 30",
-   "artist": "טונה",
-   "style": "Israeli hip-hop",
+   "title": "ממעמקים",
+   "artist": "הפרוייקט של עידן רייכל",
+   "style": "Israeli pop",
    "difficulty": 4,
    "chords": [
-    "Ebm",
-    "B",
-    "C#",
-    "Abm7",
+    "G#m",
+    "E",
+    "C#m7",
+    "G#m/F#",
     "F#",
-    "Bb",
-    "Bmaj7",
-    "Bbm",
-    "Abm"
+    "D#m7",
+    "D#m",
+    "B",
+    "Emaj7",
+    "A#4",
+    "D#4"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Flat-key minor barre chords like in your Tuna songs, plus Abm7 and Bmaj7 as a step up."
+   "why": "Fits your sharp-key barre work and adds maj7 and sus colours."
   },
   {
-   "title": "תתארו לכם",
-   "artist": "שלמה ארצי",
-   "style": "Israeli pop",
-   "difficulty": 1,
+   "title": "לבכות לך",
+   "artist": "אביב גפן",
+   "style": "Israeli rock ballad",
+   "difficulty": 3,
    "chords": [
-    "Am",
+    "Em/G",
+    "Am7",
     "Em",
-    "F",
-    "G"
+    "B",
+    "Am/F#",
+    "D",
+    "D4",
+    "G",
+    "B4",
+    "C",
+    "A/Db"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy sing-along with open chords and one F; a relaxed break between harder songs."
+   "why": "A slow ballad that practises bass-note slash chords and sus4 resolutions."
   },
   {
-   "title": "Supersonic",
-   "artist": "Oasis",
-   "style": "Britpop",
+   "title": "שביר",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli classic",
    "difficulty": 2,
-   "chords": [],
+   "chords": [
+    "Em",
+    "B7",
+    "F",
+    "Am",
+    "C7",
+    "D",
+    "C"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easier sing-along with mostly open chords plus a few seventh chords."
+  },
+  {
+   "title": "אדם בתוך עצמו",
+   "artist": "שלום חנוך",
+   "style": "Israeli rock",
+   "difficulty": 4,
+   "chords": [
+    "E",
+    "A",
+    "D",
+    "Dmaj7",
+    "Amaj7",
+    "Bm7",
+    "F#m",
+    "C#m7",
+    "G#m7",
+    "Dm7",
+    "D#m7b5",
+    "F#7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up: rich seventh chords and a half-diminished chord to learn."
+  },
+  {
+   "title": "Everlong",
+   "artist": "Foo Fighters",
+   "style": "Alternative rock",
+   "difficulty": 4,
+   "chords": [
+    "F#5/D",
+    "F#5/B"
+   ],
+   "capo": 0,
+   "tuning": "Drop D",
+   "why": "Builds on your Drop D playing with fast, driving power-chord shapes."
+  },
+  {
+   "title": "Fast Car",
+   "artist": "Tracy Chapman",
+   "style": "Folk",
+   "difficulty": 3,
+   "chords": [
+    "Cmaj7",
+    "G",
+    "Em",
+    "Dadd11",
+    "C"
+   ],
    "capo": 2,
    "tuning": "Standard",
-   "why": "Another Oasis anthem with a capo, built on a laid-back groove."
+   "why": "More from an artist you already play; the new skill is a steady fingerpicked riff."
   },
   {
-   "title": "Black",
-   "artist": "Pearl Jam",
+   "title": "Lithium",
+   "artist": "Nirvana",
    "style": "Grunge",
    "difficulty": 3,
    "chords": [
-    "E",
+    "Em",
+    "G#",
+    "C#5",
     "A",
-    "Asus4"
+    "C5",
+    "D5",
+    "B5"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A slow, emotional song where sus chord embellishments make the strumming come alive."
+   "why": "Moves between open chords and power chords, great for quiet-loud dynamics."
   },
   {
-   "title": "Breaking the Girl",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [],
+   "title": "Upside Down",
+   "artist": "Jack Johnson",
+   "style": "Acoustic pop",
+   "difficulty": 2,
+   "chords": [
+    "E",
+    "F#m"
+   ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A RHCP song in 6/8 time; a new rhythm feel after My Friends."
+   "why": "An easy, sunny groove from an artist you know, good for relaxed strumming."
   },
   {
-   "title": "American Idiot",
+   "title": "Brain Stew",
    "artist": "Green Day",
    "style": "Punk rock",
    "difficulty": 2,
    "chords": [
     "A",
-    "D",
     "G",
-    "Bb"
+    "F#m",
+    "F",
+    "E"
    ],
    "capo": 0,
    "tuning": "Half step down",
-   "why": "Fast power-chord punk like Basket Case, with palm muting to tighten your right hand."
+   "why": "An easy descending riff in a half-step-down tuning, a fun new tuning to try."
   }
  ],
  "history": [
-  {
-   "title": "שלח לי מלאך",
-   "artist": "משינה",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "יושב על הגדר",
-   "artist": "אריק איינשטיין ויצחק קלפטר",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "תגידי",
-   "artist": "שלמה ארצי",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "היי בייב",
-   "artist": "טונה",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "קוקוריקו",
-   "artist": "התקווה 6",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "שוב אני לבד",
-   "artist": "אביתר בנאי",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "About a Girl",
-   "artist": "Nirvana",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "Fake Plastic Trees",
-   "artist": "Radiohead",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "The Scientist",
-   "artist": "Coldplay",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "Stop Crying Your Heart Out",
-   "artist": "Oasis",
-   "date": "2026-11-24"
-  },
   {
    "title": "לבחור נכון",
    "artist": "אמיר דדון",
@@ -1493,6 +1457,56 @@
    "title": "American Idiot",
    "artist": "Green Day",
    "date": "2026-12-13"
+  },
+  {
+   "title": "רכבת לילה לקהיר",
+   "artist": "משינה",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "ממעמקים",
+   "artist": "הפרוייקט של עידן רייכל",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "לבכות לך",
+   "artist": "אביב גפן",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "שביר",
+   "artist": "אריק איינשטיין",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "אדם בתוך עצמו",
+   "artist": "שלום חנוך",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Everlong",
+   "artist": "Foo Fighters",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Fast Car",
+   "artist": "Tracy Chapman",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Lithium",
+   "artist": "Nirvana",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Upside Down",
+   "artist": "Jack Johnson",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Brain Stew",
+   "artist": "Green Day",
+   "date": "2026-12-14"
   }
  ],
  "sheets": [
