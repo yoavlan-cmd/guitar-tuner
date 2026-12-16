@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-15T03:53:34Z",
- "date": "2026-12-15",
+ "at": "2026-12-16T04:01:30Z",
+ "date": "2026-12-16",
  "index": {
   "artists": [
    "Amir dadon",
@@ -329,242 +329,183 @@
    }
   ]
  },
- "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for richer seventh and suspended chords and smoother fingerstyle parts.",
+ "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready to add seventh-chord grooves, arpeggios and richer voicings.",
  "suggestions": [
   {
-   "title": "מאיה",
-   "artist": "שלום חנוך",
-   "style": "Israeli rock ballad",
-   "difficulty": 3,
+   "title": "יושב על הגדר",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli classic",
+   "difficulty": 2,
    "chords": [
-    "F#",
-    "Em",
     "Am",
-    "Dm",
     "E",
-    "C",
-    "F/C",
-    "C4",
-    "C/B",
-    "G",
-    "G7",
-    "F"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A classic Israeli ballad in your favourite style; the walking bass line C–C/B is the new trick."
-  },
-  {
-   "title": "שיר המכולת",
-   "artist": "כוורת",
-   "style": "Israeli classic rock",
-   "difficulty": 3,
-   "chords": [
-    "Em",
+    "Gm",
     "D",
-    "Am",
-    "Cadd9",
+    "Dm",
+    "C",
     "F",
-    "B",
-    "Bb",
-    "Cmaj7",
     "E4",
+    "G",
     "Bm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A fun sing-along with an opening riff; mixes open chords you know with a Bb and B barre."
+   "why": "An easy sing-along classic in A minor; the E4 to E suspension is the small new touch."
   },
   {
-   "title": "אופטיקאי מדופלם",
-   "artist": "משינה",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "Ebm",
-    "B",
-    "Fm",
-    "C#",
-    "C",
-    "Bb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Upbeat Mashina rock in a flat key, good barre practice like the Amir Dadon songs you play."
-  },
-  {
-   "title": "אבות ובנים",
-   "artist": "אביתר בנאי",
-   "style": "Israeli singer-songwriter",
-   "difficulty": 4,
-   "chords": [
-    "C6",
-    "F/F#",
-    "F",
-    "D",
-    "C",
-    "Am/D",
-    "F#dim",
-    "G",
-    "Am",
-    "Em",
-    "Dm",
-    "C#5"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An artist you already play; a step up with diminished and augmented passing chords."
-  },
-  {
-   "title": "יש דברים שרציתי לומר",
-   "artist": "יהודה פוליקר",
-   "style": "Israeli rock ballad",
+   "title": "קאובוי",
+   "artist": "טונה",
+   "style": "Israeli hip-hop",
    "difficulty": 2,
    "chords": [
-    "Dm",
-    "Bb",
-    "Gm",
-    "A",
+    "Am",
+    "E",
     "C",
-    "F",
+    "Em",
+    "G",
+    "F"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More Tuna for your folder, with open chords only, so you can focus on a tight rhythmic strum."
+  },
+  {
+   "title": "לא פראיירים",
+   "artist": "הדג נחש",
+   "style": "Israeli funk/hip-hop",
+   "difficulty": 3,
+   "chords": [
+    "F#m7",
+    "C#m7",
+    "Bm7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Three minor-seventh barre shapes and a funky muted strum: a new groove technique for you."
+  },
+  {
+   "title": "שלל שרב",
+   "artist": "גידי גוב",
+   "style": "Israeli rock ballad",
+   "difficulty": 4,
+   "chords": [
+    "B7",
+    "Em",
+    "Am",
+    "Cmaj7",
+    "E",
+    "C#m",
+    "A",
+    "Abm",
+    "F#m",
+    "C",
     "D"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easier, emotional ballad in D minor to relax with between harder songs."
+   "why": "A step up: a key change mid-song and C#m and Abm barre chords in a much-loved ballad."
   },
   {
-   "title": "Don't Look Back in Anger",
+   "title": "Yellow Ledbetter",
+   "artist": "Pearl Jam",
+   "style": "Grunge ballad",
+   "difficulty": 3,
+   "chords": [
+    "E",
+    "B",
+    "A"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Only three chords, but the real lesson is the Hendrix-style melodic fills between them."
+  },
+  {
+   "title": "Constellations",
+   "artist": "Jack Johnson",
+   "style": "Acoustic folk",
+   "difficulty": 2,
+   "chords": [
+    "G",
+    "F",
+    "C",
+    "D"
+   ],
+   "capo": 1,
+   "tuning": "Standard",
+   "why": "An easy, relaxed Jack Johnson song with capo, close to Better Together but gentler."
+  },
+  {
+   "title": "Street Spirit (Fade Out)",
+   "artist": "Radiohead",
+   "style": "Alternative rock",
+   "difficulty": 4,
+   "chords": [
+    "Am",
+    "Asus4",
+    "Asus2",
+    "Em",
+    "Em7",
+    "C",
+    "Cadd9",
+    "Cmaj7",
+    "E",
+    "E7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up in fingerpicking: steady arpeggios with sus2 and sus4 changes on top of the shapes."
+  },
+  {
+   "title": "By the Way",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Alternative rock",
+   "difficulty": 3,
+   "chords": [
+    "F",
+    "C",
+    "Am"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Fits your RHCP taste; easy chorus chords with a fast muted funk strum in the verses."
+  },
+  {
+   "title": "The Pretender",
+   "artist": "Foo Fighters",
+   "style": "Rock",
+   "difficulty": 3,
+   "chords": [
+    "Am",
+    "Fmaj7",
+    "D/F#",
+    "F"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "From the My Hero band: a quiet arpeggio intro that builds into driving eighth-note strumming."
+  },
+  {
+   "title": "Slide Away",
    "artist": "Oasis",
    "style": "Britpop",
    "difficulty": 3,
    "chords": [
-    "C",
+    "Am7",
+    "G",
+    "G7",
     "F",
-    "G",
-    "Am",
-    "E",
-    "Fm",
-    "G#/E"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "The big Oasis anthem you haven't got yet; the F to Fm change is the new colour."
-  },
-  {
-   "title": "Under the Bridge",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alternative rock",
-   "difficulty": 5,
-   "chords": [
-    "E",
-    "B",
-    "C#m",
-    "G#m",
-    "A",
-    "Emaj7",
-    "F#m",
-    "Am",
-    "G",
     "Fmaj7",
-    "E7",
-    "Gmaj7"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A dream-level step up: chord embellishments with the thumb, in the style of your RHCP folder."
-  },
-  {
-   "title": "Come as You Are",
-   "artist": "Nirvana",
-   "style": "Grunge",
-   "difficulty": 2,
-   "chords": [
-    "F#m",
+    "C",
+    "D7",
+    "D/F#",
     "E"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy, famous riff that sharpens single-note picking and muting."
-  },
-  {
-   "title": "Times Like These",
-   "artist": "Foo Fighters",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Great acoustic Foo Fighters song; the switch between 7/4 and 4/4 trains your rhythm."
-  },
-  {
-   "title": "Talkin' Bout a Revolution",
-   "artist": "Tracy Chapman",
-   "style": "Folk",
-   "difficulty": 2,
-   "chords": [
-    "G",
-    "Cadd9",
-    "Em",
-    "D",
-    "Dsus4"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Like Baby Can I Hold You, a simple folk pattern; focus on a clean fingerpicked groove."
+   "why": "A big Oasis anthem beyond Wonderwall, with seventh chords and a D/F# bass walk to learn."
   }
  ],
  "history": [
-  {
-   "title": "Songbird",
-   "artist": "Oasis",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Dani California",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "All Apologies",
-   "artist": "Nirvana",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Taylor",
-   "artist": "Jack Johnson",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Holiday",
-   "artist": "Green Day",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "בתי קפה",
-   "artist": "עברי לידר",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "בשבילך",
-   "artist": "אביתר בנאי",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "בסיבוב",
-   "artist": "טונה",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "עיר של קיץ",
-   "artist": "ברי סחרוף",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "לבד",
-   "artist": "אמיר דדון",
-   "date": "2026-11-26"
-  },
   {
    "title": "Fast Car",
    "artist": "Tracy Chapman",
@@ -1514,6 +1455,56 @@
    "title": "Talkin' Bout a Revolution",
    "artist": "Tracy Chapman",
    "date": "2026-12-15"
+  },
+  {
+   "title": "יושב על הגדר",
+   "artist": "אריק איינשטיין",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "קאובוי",
+   "artist": "טונה",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "לא פראיירים",
+   "artist": "הדג נחש",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "שלל שרב",
+   "artist": "גידי גוב",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Yellow Ledbetter",
+   "artist": "Pearl Jam",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Constellations",
+   "artist": "Jack Johnson",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Street Spirit (Fade Out)",
+   "artist": "Radiohead",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "By the Way",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "The Pretender",
+   "artist": "Foo Fighters",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Slide Away",
+   "artist": "Oasis",
+   "date": "2026-12-16"
   }
  ],
  "sheets": [
