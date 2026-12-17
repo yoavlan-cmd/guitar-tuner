@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-16T04:01:30Z",
- "date": "2026-12-16",
+ "at": "2026-12-17T03:54:28Z",
+ "date": "2026-12-17",
  "index": {
   "artists": [
    "Amir dadon",
@@ -329,233 +329,182 @@
    }
   ]
  },
- "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready to add seventh-chord grooves, arpeggios and richer voicings.",
+ "level": "Comfortable with barre chords in flat and sharp keys, capo and Drop D; ready for key changes, slash-chord bass lines and fingerpicked grooves.",
  "suggestions": [
   {
-   "title": "יושב על הגדר",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
-   "difficulty": 2,
-   "chords": [
-    "Am",
-    "E",
-    "Gm",
-    "D",
-    "Dm",
-    "C",
-    "F",
-    "E4",
-    "G",
-    "Bm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy sing-along classic in A minor; the E4 to E suspension is the small new touch."
-  },
-  {
-   "title": "קאובוי",
-   "artist": "טונה",
-   "style": "Israeli hip-hop",
-   "difficulty": 2,
-   "chords": [
-    "Am",
-    "E",
-    "C",
-    "Em",
-    "G",
-    "F"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Tuna for your folder, with open chords only, so you can focus on a tight rhythmic strum."
-  },
-  {
-   "title": "לא פראיירים",
-   "artist": "הדג נחש",
-   "style": "Israeli funk/hip-hop",
-   "difficulty": 3,
-   "chords": [
-    "F#m7",
-    "C#m7",
-    "Bm7"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Three minor-seventh barre shapes and a funky muted strum: a new groove technique for you."
-  },
-  {
-   "title": "שלל שרב",
-   "artist": "גידי גוב",
-   "style": "Israeli rock ballad",
+   "title": "מחכים למשיח",
+   "artist": "שלום חנוך",
+   "style": "Israeli rock",
    "difficulty": 4,
    "chords": [
-    "B7",
-    "Em",
-    "Am",
-    "Cmaj7",
-    "E",
+    "Bm",
+    "G",
+    "F#",
+    "A",
+    "D",
+    "Bm7",
+    "Cm",
+    "Ab",
+    "Cm7",
+    "Bb",
+    "Eb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A classic rock anthem that moves up a half step mid-song: a good workout for barre shapes in two keys."
+  },
+  {
+   "title": "ואולי עכשיו",
+   "artist": "משינה",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "F#m",
+    "Bm",
+    "D",
     "C#m",
     "A",
-    "Abm",
-    "F#m",
-    "C",
-    "D"
+    "G",
+    "Ebadd9",
+    "B"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A step up: a key change mid-song and C#m and Abm barre chords in a much-loved ballad."
+   "why": "Minor barre chords you already know, plus an add9 colour chord as the new touch."
   },
   {
-   "title": "Yellow Ledbetter",
-   "artist": "Pearl Jam",
-   "style": "Grunge ballad",
-   "difficulty": 3,
-   "chords": [
-    "E",
-    "B",
-    "A"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Only three chords, but the real lesson is the Hendrix-style melodic fills between them."
-  },
-  {
-   "title": "Constellations",
-   "artist": "Jack Johnson",
-   "style": "Acoustic folk",
+   "title": "מה שיהיה יהיה",
+   "artist": "התקווה 6",
+   "style": "Israeli pop-reggae",
    "difficulty": 2,
    "chords": [
-    "G",
     "F",
     "C",
-    "D"
+    "Dm",
+    "Bb"
    ],
-   "capo": 1,
+   "capo": 0,
    "tuning": "Standard",
-   "why": "An easy, relaxed Jack Johnson song with capo, close to Better Together but gentler."
+   "why": "More from a band in your folder: four chords, so the focus is a bouncy reggae offbeat strum."
   },
   {
-   "title": "Street Spirit (Fade Out)",
-   "artist": "Radiohead",
-   "style": "Alternative rock",
-   "difficulty": 4,
+   "title": "גיבורי על",
+   "artist": "התקווה 6",
+   "style": "Israeli pop",
+   "difficulty": 2,
    "chords": [
     "Am",
-    "Asus4",
-    "Asus2",
     "Em",
-    "Em7",
-    "C",
-    "Cadd9",
+    "D",
+    "G",
     "Cmaj7",
-    "E",
-    "E7"
+    "Bm"
    ],
-   "capo": 0,
+   "capo": 2,
    "tuning": "Standard",
-   "why": "A step up in fingerpicking: steady arpeggios with sus2 and sus4 changes on top of the shapes."
+   "why": "An easy sing-along with capo 2 and a Cmaj7 for colour, close to the songs you already play."
   },
   {
-   "title": "By the Way",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [
-    "F",
-    "C",
-    "Am"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Fits your RHCP taste; easy chorus chords with a fast muted funk strum in the verses."
-  },
-  {
-   "title": "The Pretender",
-   "artist": "Foo Fighters",
-   "style": "Rock",
-   "difficulty": 3,
+   "title": "האור הראשון",
+   "artist": "אהוד בנאי",
+   "style": "Israeli folk-rock",
+   "difficulty": 1,
    "chords": [
     "Am",
-    "Fmaj7",
-    "D/F#",
-    "F"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "From the My Hero band: a quiet arpeggio intro that builds into driving eighth-note strumming."
-  },
-  {
-   "title": "Slide Away",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 3,
-   "chords": [
-    "Am7",
-    "G",
-    "G7",
-    "F",
-    "Fmaj7",
-    "C",
-    "D7",
-    "D/F#",
+    "Dm",
     "E"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A big Oasis anthem beyond Wonderwall, with seventh chords and a D/F# bass walk to learn."
+   "why": "An easy three-chord song in A minor, a relaxed one to play and sing right away."
+  },
+  {
+   "title": "Wake Me Up When September Ends",
+   "artist": "Green Day",
+   "style": "Rock ballad",
+   "difficulty": 3,
+   "chords": [
+    "G",
+    "G/F#",
+    "Em7",
+    "G/D",
+    "C",
+    "Cm",
+    "Em",
+    "Bm",
+    "D",
+    "C5",
+    "G5",
+    "Dsus4"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Next to Good Riddance in your Green Day folder; new here is the descending bass line G, G/F#, Em7."
+  },
+  {
+   "title": "Breakdown",
+   "artist": "Jack Johnson",
+   "style": "Acoustic folk",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "Em",
+    "Am",
+    "G"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Easy open chords like Better Together, with a laid-back muted strum to polish."
+  },
+  {
+   "title": "Whatever",
+   "artist": "Oasis",
+   "style": "Britpop",
+   "difficulty": 3,
+   "chords": [
+    "G",
+    "D",
+    "Em7",
+    "C",
+    "A",
+    "B7",
+    "F#",
+    "E"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A big Oasis sing-along beyond Wonderwall; B7 and F# are the small step up."
+  },
+  {
+   "title": "All Apologies",
+   "artist": "Nirvana",
+   "style": "Grunge (acoustic)",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "F",
+    "G7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Three chords from the Unplugged set; the lesson is the picked intro riff over them."
+  },
+  {
+   "title": "Daughter",
+   "artist": "Pearl Jam",
+   "style": "Grunge (acoustic)",
+   "difficulty": 3,
+   "chords": [
+    "G",
+    "Am7",
+    "A7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Simple shapes, but a new percussive strum with hammer-ons and pull-offs in the riff."
   }
  ],
  "history": [
-  {
-   "title": "Fast Car",
-   "artist": "Tracy Chapman",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "Upside Down",
-   "artist": "Jack Johnson",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "Everlong",
-   "artist": "Foo Fighters",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "The Man Who Sold the World",
-   "artist": "Nirvana",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "רגעים",
-   "artist": "ברי סחרוף",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "חורף",
-   "artist": "עברי לידר",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "בזמן האחרון",
-   "artist": "אמיר דדון",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "יש אין סוף",
-   "artist": "אמיר דדון",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "מאיה",
-   "artist": "שלום חנוך",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "מרפקים",
-   "artist": "טונה",
-   "date": "2026-11-27"
-  },
   {
    "title": "אהבתיה",
    "artist": "שלמה ארצי",
@@ -1505,6 +1454,56 @@
    "title": "Slide Away",
    "artist": "Oasis",
    "date": "2026-12-16"
+  },
+  {
+   "title": "מחכים למשיח",
+   "artist": "שלום חנוך",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "ואולי עכשיו",
+   "artist": "משינה",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "מה שיהיה יהיה",
+   "artist": "התקווה 6",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "גיבורי על",
+   "artist": "התקווה 6",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "האור הראשון",
+   "artist": "אהוד בנאי",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Wake Me Up When September Ends",
+   "artist": "Green Day",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Breakdown",
+   "artist": "Jack Johnson",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Whatever",
+   "artist": "Oasis",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "All Apologies",
+   "artist": "Nirvana",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Daughter",
+   "artist": "Pearl Jam",
+   "date": "2026-12-17"
   }
  ],
  "sheets": [
@@ -1866,22 +1865,6 @@
  ],
  "jokes": [
   {
-   "text": "Neil Young has been rocking in the free world for decades. You only need to rock for twenty minutes before dinner, {n}.",
-   "date": "2026-11-07"
-  },
-  {
-   "text": "Your chord sheets have been sitting in Drive so long they started reading each other, {n}. Give them an audience.",
-   "date": "2026-11-07"
-  },
-  {
-   "text": "The Stones sang that time is on their side. It's on yours too, {n}, but only if you spend it with the guitar.",
-   "date": "2026-11-07"
-  },
-  {
-   "text": "Your fretboard has 22 frets and you've met maybe five of them, {n}. Today, say hello to a new one.",
-   "date": "2026-11-07"
-  },
-  {
    "text": "Joni Mitchell invented dozens of tunings. You only need to finish one, {n}. Tap Listen.",
    "date": "2026-11-09"
   },
@@ -2184,7 +2167,23 @@
   {
    "text": "Hayehudim turned loud guitars into a stadium sing-along. Your living room is ready for the unplugged version tonight, {n}.",
    "date": "2026-12-15"
+  },
+  {
+   "text": "Billie Joe Armstrong asked to be woken up when September ends. It's December, {n}. Time to wake the guitar up instead.",
+   "date": "2026-12-17"
+  },
+  {
+   "text": "Your guitar's 12th fret has never once been visited, {n}. It's thinking of putting up a welcome sign.",
+   "date": "2026-12-17"
+  },
+  {
+   "text": "Pearl Jam's Eddie Vedder can make three chords sound like a whole story. Tonight, tell a short one with yours, {n}.",
+   "date": "2026-12-17"
+  },
+  {
+   "text": "Your strings have been stretched, tuned and ignored, {n}. Two out of three isn't bad. Let's make it three.",
+   "date": "2026-12-17"
   }
  ],
- "jokesDate": "2026-12-15"
+ "jokesDate": "2026-12-17"
 }
