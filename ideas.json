@@ -1,26 +1,26 @@
 {
  "v": 1,
- "at": "2026-12-18T03:54:16Z",
- "date": "2026-12-18",
+ "at": "2026-12-19T03:54:35Z",
+ "date": "2026-12-19",
  "index": {
   "artists": [
    "Amir dadon",
-   "Beri Saharof",
-   "Eviatar Banai",
-   "Foo",
-   "Green Day",
-   "Hatikva 6",
-   "Ivri lider",
-   "Jack Johnson",
-   "Jimbo J",
-   "Jonnie Shualy",
    "Natasha's friends",
-   "Nirvana",
-   "Oasis",
-   "RHCP",
-   "Rockfour",
    "Tracy Chapman",
-   "Tuna"
+   "Jonnie Shualy",
+   "Hatikva 6",
+   "Jimbo J",
+   "Eviatar Banai",
+   "Tuna",
+   "Green Day",
+   "Nirvana",
+   "Jack Johnson",
+   "Beri Saharof",
+   "Oasis",
+   "Rockfour",
+   "RHCP",
+   "Ivri lider",
+   "Foo"
   ],
   "songs": [
    {
@@ -318,225 +318,178 @@
    }
   ]
  },
- "level": "Comfortable with open chords, barre chords, maj7 and slash chords, capo use and Drop D; ready for richer progressions and new strumming feels.",
+ "level": "Confident open and barre chords across many keys, with capo and Drop D already in use: a solid intermediate player.",
  "suggestions": [
   {
-   "title": "אהבתיה",
-   "artist": "שלמה ארצי",
-   "style": "Israeli ballad",
+   "title": "אני ואתה",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli classic",
    "difficulty": 2,
    "chords": [
-    "G",
-    "D/Gb",
-    "Em7",
-    "Bm",
-    "Cadd9",
-    "Am7",
-    "D6",
-    "D",
-    "Am",
-    "Am/Gb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A classic sing-along with a walking bass line through slash chords, close to what you already play."
-  },
-  {
-   "title": "אוהב להיות בבית",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli folk-rock",
-   "difficulty": 1,
-   "chords": [
     "Em",
+    "C",
+    "D",
     "A",
     "B7",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy four-chord warm-up that adds B7 and a relaxed shuffle strum."
-  },
-  {
-   "title": "השומר של הגן",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "A",
-    "F#m",
-    "C#m",
-    "D",
-    "Bm",
     "G",
-    "Dm",
-    "F",
-    "Em",
-    "Gm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Berry Sakharof after חם על הירח, with barre minors and a mid-song key change to practise."
-  },
-  {
-   "title": "גלים",
-   "artist": "אמיר דדון",
-   "style": "Israeli pop-rock",
-   "difficulty": 2,
-   "chords": [
-    "A",
-    "D",
-    "Bm",
-    "F#m",
-    "E"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A new Amir Dadon song for your folder, in A with the Bm and F#m barres you already know."
-  },
-  {
-   "title": "אין מקום אחר",
-   "artist": "משינה",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "C#m",
-    "A",
-    "B",
     "E",
     "Abm",
     "F#m"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A small step up: a whole song built on barre chords around E major, great for clean changes."
+   "why": "A sing-along classic on mostly open chords, with a short barre passage to keep you sharp."
   },
   {
-   "title": "משמיים",
-   "artist": "הדג נחש",
-   "style": "Israeli groove",
-   "difficulty": 2,
-   "chords": [],
+   "title": "נתתי לה חיי",
+   "artist": "כוורת",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "F",
+    "Am",
+    "Em",
+    "G",
+    "D7",
+    "Dm",
+    "C",
+    "B7",
+    "D",
+    "Bm"
+   ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A soulful groove song in the spirit of Hatikva 6 and Tuna, for working on a laid-back strum."
+   "why": "Kaveret's gentle ballad mixes open chords with F and Bm barres and a B7 turnaround."
   },
   {
-   "title": "Boulevard of Broken Dreams",
+   "title": "בלדה לסוכן כפול",
+   "artist": "משינה",
+   "style": "Israeli rock",
+   "difficulty": 2,
+   "chords": [
+    "Em",
+    "F",
+    "G",
+    "Bm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Four chords and a great groove; a quick win that drills the F and Bm barre shapes."
+  },
+  {
+   "title": "עיר של קיץ",
+   "artist": "ברי סחרוף",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "Bm",
+    "A",
+    "Bbm",
+    "F#",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Close to the minor-key Berry songs you already play, with a moving half-step barre line."
+  },
+  {
+   "title": "לילה",
+   "artist": "שלום חנוך",
+   "style": "Israeli singer-songwriter",
+   "difficulty": 4,
+   "chords": [
+    "Cmaj7",
+    "Em",
+    "G7",
+    "C",
+    "Dm",
+    "F",
+    "C7",
+    "Am",
+    "E7",
+    "Bdim",
+    "Am6",
+    "D7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up: rich jazzy harmony with diminished chords and a descending bass line."
+  },
+  {
+   "title": "Banana Pancakes",
+   "artist": "Jack Johnson",
+   "style": "Acoustic pop",
+   "difficulty": 3,
+   "chords": [
+    "G7",
+    "D7",
+    "D9",
+    "Am7",
+    "C7",
+    "D",
+    "Bm",
+    "Em"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Laid-back like Better Together, and a fun way to learn seventh and ninth chord colours."
+  },
+  {
+   "title": "Learn to Fly",
+   "artist": "Foo Fighters",
+   "style": "Alt rock",
+   "difficulty": 3,
+   "chords": [
+    "B",
+    "F#m",
+    "E"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An upbeat strummer built on B and F#m barres; good stamina practice for your strumming hand."
+  },
+  {
+   "title": "When I Come Around",
    "artist": "Green Day",
    "style": "Punk rock",
    "difficulty": 2,
    "chords": [
+    "G5",
+    "D5",
     "Em",
-    "G",
-    "D",
-    "A",
-    "C",
-    "E7",
-    "B"
+    "C"
    ],
-   "capo": 1,
+   "capo": 0,
    "tuning": "Standard",
-   "why": "More Green Day: open chords with palm-muted driving strumming, plus a B chord in the chorus."
+   "why": "A Green Day favourite with a simple loop; focus on palm-muted power chords and tight rhythm."
   },
   {
-   "title": "Otherside",
+   "title": "Californication",
    "artist": "Red Hot Chili Peppers",
-   "style": "Alternative rock",
-   "difficulty": 2,
+   "style": "Alt rock",
+   "difficulty": 3,
    "chords": [
     "Am",
     "F",
     "C",
-    "G",
-    "Em"
+    "G"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An RHCP favourite on familiar chords, a good place to practise the F barre in a groove."
+   "why": "Familiar chords from the RHCP world, with a melodic picked riff as the new skill."
   },
   {
-   "title": "The Man Who Sold the World",
-   "artist": "Nirvana",
-   "style": "Grunge / unplugged",
+   "title": "Better Man",
+   "artist": "Pearl Jam",
+   "style": "Alt rock",
    "difficulty": 3,
-   "chords": [
-    "F",
-    "G",
-    "C",
-    "Dm",
-    "A",
-    "C#"
-   ],
+   "chords": [],
    "capo": 0,
    "tuning": "Standard",
-   "why": "For the empty Nirvana folder: the unplugged classic, mixing chords with a single-note riff."
-  },
-  {
-   "title": "Songbird",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 1,
-   "chords": [
-    "G",
-    "G/F#",
-    "Em"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy Oasis tune after Wonderwall: three chords and a bouncy strum to sing along to."
+   "why": "A new artist close to your grunge taste: a soft picked verse that builds into a big chorus."
   }
  ],
  "history": [
-  {
-   "title": "סוף עונת התפוזים",
-   "artist": "תמוז",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "שיר המכולת",
-   "artist": "כוורת",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "אני ואתה",
-   "artist": "אריק איינשטיין",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "מחכים למשיח",
-   "artist": "שלום חנוך",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "ניסים",
-   "artist": "עברי לידר",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "רוצי שמוליק",
-   "artist": "אריאל זילבר",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Don't Look Back in Anger",
-   "artist": "Oasis",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Come as You Are",
-   "artist": "Nirvana",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Times Like These",
-   "artist": "Foo Fighters",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Under the Bridge",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-11-29"
-  },
   {
    "title": "ארץ חדשה",
    "artist": "שלמה ארצי",
@@ -1486,6 +1439,56 @@
    "title": "Songbird",
    "artist": "Oasis",
    "date": "2026-12-18"
+  },
+  {
+   "title": "אני ואתה",
+   "artist": "אריק איינשטיין",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "נתתי לה חיי",
+   "artist": "כוורת",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "בלדה לסוכן כפול",
+   "artist": "משינה",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "עיר של קיץ",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "לילה",
+   "artist": "שלום חנוך",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Banana Pancakes",
+   "artist": "Jack Johnson",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Learn to Fly",
+   "artist": "Foo Fighters",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "When I Come Around",
+   "artist": "Green Day",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Californication",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Better Man",
+   "artist": "Pearl Jam",
+   "date": "2026-12-19"
   }
  ],
  "sheets": [
@@ -1876,22 +1879,6 @@
  ],
  "jokes": [
   {
-   "text": "Joni Mitchell invented dozens of tunings. You only need to finish one, {n}. Tap Listen.",
-   "date": "2026-11-09"
-  },
-  {
-   "text": "Your guitar has six strings and zero patience left for excuses, {n}. Ten minutes, starts now.",
-   "date": "2026-11-09"
-  },
-  {
-   "text": "Rockfour sang in English for the world. Your fingers only need to speak fluent C major tonight, {n}.",
-   "date": "2026-11-09"
-  },
-  {
-   "text": "Your B string is still flat from last week, {n}. It's not sulking, it's waiting for you.",
-   "date": "2026-11-09"
-  },
-  {
    "text": "Dave Grohl tunes his low E down to D and the whole room shakes. Today you can try it too, {n}. Just tune it back afterwards.",
    "date": "2026-11-11"
   },
@@ -2194,7 +2181,23 @@
   {
    "text": "Your strings have been stretched, tuned and ignored, {n}. Two out of three isn't bad. Let's make it three.",
    "date": "2026-12-17"
+  },
+  {
+   "text": "Your guitar pick has been playing hide and seek under the sofa for a week, {n}. It's winning. Grab a new one and play anyway.",
+   "date": "2026-12-19"
+  },
+  {
+   "text": "Mark Knopfler made eight minutes of “Sultans of Swing” feel short. Tonight, make ten minutes of practice feel short too, {n}.",
+   "date": "2026-12-19"
+  },
+  {
+   "text": "Your chord diagrams are starting to look like modern art, {n}. Put your fingers on the dots and they turn back into music.",
+   "date": "2026-12-19"
+  },
+  {
+   "text": "Mashina's guitars have been loud since the eighties. Yours only needs to be heard tonight, {n}. Unplugged counts.",
+   "date": "2026-12-19"
   }
  ],
- "jokesDate": "2026-12-17"
+ "jokesDate": "2026-12-19"
 }
