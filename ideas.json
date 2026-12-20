@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-19T03:54:35Z",
- "date": "2026-12-19",
+ "at": "2026-12-20T03:54:21Z",
+ "date": "2026-12-20",
  "index": {
   "artists": [
    "Amir dadon",
@@ -62,6 +62,9 @@
     "a": "Amir dadon",
     "t": "חלל",
     "ch": [
+     "A",
+     "D",
+     "G",
      "Bmaj7",
      "E",
      "Abm",
@@ -75,6 +78,9 @@
     "a": "Amir dadon",
     "t": "אור גדול",
     "ch": [
+     "A",
+     "D",
+     "G",
      "Eb",
      "Ab",
      "Cm",
@@ -220,6 +226,9 @@
     "a": "Eviatar Banai",
     "t": "עד מתי",
     "ch": [
+     "A",
+     "D",
+     "G",
      "Dm",
      "F",
      "Gm",
@@ -232,15 +241,16 @@
     "a": "Eviatar Banai",
     "t": "תחרות כלבים",
     "ch": [
+     "A",
+     "D",
+     "G",
      "F#m",
      "C#m",
      "G#m",
-     "A",
      "E",
      "Bm",
      "F#m7",
-     "F#m6",
-     "D"
+     "F#m6"
     ]
    },
    {
@@ -318,228 +328,180 @@
    }
   ]
  },
- "level": "Confident open and barre chords across many keys, with capo and Drop D already in use: a solid intermediate player.",
+ "level": "Comfortable with barre chords in flat keys (Bbm, Ebm, Abm), slash chords, capo songs and Drop D, ready for richer voicings and faster rock strumming.",
  "suggestions": [
   {
-   "title": "אני ואתה",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
-   "difficulty": 2,
-   "chords": [
-    "Em",
-    "C",
-    "D",
-    "A",
-    "B7",
-    "G",
-    "E",
-    "Abm",
-    "F#m"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A sing-along classic on mostly open chords, with a short barre passage to keep you sharp."
-  },
-  {
-   "title": "נתתי לה חיי",
-   "artist": "כוורת",
+   "title": "קטיפה שחורה",
+   "artist": "רוקפור",
    "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "F",
-    "Am",
-    "Em",
-    "G",
-    "D7",
-    "Dm",
-    "C",
-    "B7",
-    "D",
-    "Bm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Kaveret's gentle ballad mixes open chords with F and Bm barres and a B7 turnaround."
-  },
-  {
-   "title": "בלדה לסוכן כפול",
-   "artist": "משינה",
-   "style": "Israeli rock",
-   "difficulty": 2,
-   "chords": [
-    "Em",
-    "F",
-    "G",
-    "Bm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Four chords and a great groove; a quick win that drills the F and Bm barre shapes."
-  },
-  {
-   "title": "עיר של קיץ",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock",
-   "difficulty": 3,
+   "difficulty": 4,
    "chords": [
     "Bm",
+    "Bm/A",
+    "Bm/Ab",
+    "Bm/G",
+    "D",
+    "D7",
+    "G",
+    "Gm",
+    "F#m",
     "A",
+    "E",
+    "Bb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up from הכעס: descending bass lines under Bm and Am, a great slash-chord workout."
+  },
+  {
+   "title": "מרפקים",
+   "artist": "טונה",
+   "style": "Israeli hip-hop",
+   "difficulty": 3,
+   "chords": [
+    "Ebm",
+    "Gb",
+    "B",
+    "Abm",
     "Bbm",
-    "F#",
+    "Db/F",
+    "Db",
+    "Bb7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Same flat-key barre shapes as סהרה, with a Bb7 and a Db/F to add."
+  },
+  {
+   "title": "מפרש לבן",
+   "artist": "ג'ימבו ג'יי",
+   "style": "Israeli pop",
+   "difficulty": 3,
+   "chords": [
+    "Ebmaj7",
+    "Dm",
+    "F",
+    "Gm",
+    "Eb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Laid-back groove from an artist already in your folder; the new chord is Ebmaj7."
+  },
+  {
+   "title": "הכוכב של מחוז גוש דן",
+   "artist": "אהוד בנאי",
+   "style": "Israeli rock",
+   "difficulty": 2,
+   "chords": [
+    "Gm",
+    "F",
+    "Bb",
+    "Eb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easier one: four chords you already know, great for steady rock strumming."
+  },
+  {
+   "title": "את",
+   "artist": "מוש בן ארי",
+   "style": "Israeli acoustic",
+   "difficulty": 2,
+   "chords": [
+    "A",
+    "G",
+    "Dm",
+    "Fmaj7",
+    "Em",
+    "Am"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A gentle acoustic song in open chords, with Fmaj7 as an easy alternative to the F barre."
+  },
+  {
+   "title": "Holiday",
+   "artist": "Green Day",
+   "style": "Punk rock",
+   "difficulty": 3,
+   "chords": [
+    "Em",
+    "C",
+    "G",
+    "D",
+    "B"
+   ],
+   "capo": 1,
+   "tuning": "Standard",
+   "why": "Fits next to Basket Case: fast punk downstrokes with a capo, plus a B chord."
+  },
+  {
+   "title": "Talk Tonight",
+   "artist": "Oasis",
+   "style": "Britpop acoustic",
+   "difficulty": 3,
+   "chords": [
+    "Em7",
+    "A7sus4",
+    "Cadd9",
+    "C9",
+    "G",
+    "G/B"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "The Wonderwall-style shapes you know, with A7sus4 and C9 voicings and a fingerpicked feel."
+  },
+  {
+   "title": "Heart-Shaped Box",
+   "artist": "Nirvana",
+   "style": "Grunge",
+   "difficulty": 3,
+   "chords": [
+    "A5",
+    "F5",
+    "D5",
+    "D7",
+    "A",
+    "F",
     "D"
    ],
    "capo": 0,
-   "tuning": "Standard",
-   "why": "Close to the minor-key Berry songs you already play, with a moving half-step barre line."
+   "tuning": "Drop Db",
+   "why": "Builds on your Drop D experience: power chords in a dropped tuning, a half step lower."
   },
   {
-   "title": "לילה",
-   "artist": "שלום חנוך",
-   "style": "Israeli singer-songwriter",
-   "difficulty": 4,
+   "title": "Dani California",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Alt rock",
+   "difficulty": 2,
    "chords": [
-    "Cmaj7",
-    "Em",
-    "G7",
-    "C",
-    "Dm",
-    "F",
-    "C7",
     "Am",
-    "E7",
-    "Bdim",
-    "Am6",
-    "D7"
+    "G",
+    "Dm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A step up: rich jazzy harmony with diminished chords and a descending bass line."
+   "why": "An easier RHCP song after My Friends: three chords and a punchy strumming pattern."
   },
   {
-   "title": "Banana Pancakes",
+   "title": "Taylor",
    "artist": "Jack Johnson",
    "style": "Acoustic pop",
    "difficulty": 3,
    "chords": [
-    "G7",
-    "D7",
-    "D9",
-    "Am7",
-    "C7",
-    "D",
-    "Bm",
-    "Em"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Laid-back like Better Together, and a fun way to learn seventh and ninth chord colours."
-  },
-  {
-   "title": "Learn to Fly",
-   "artist": "Foo Fighters",
-   "style": "Alt rock",
-   "difficulty": 3,
-   "chords": [
-    "B",
-    "F#m",
-    "E"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An upbeat strummer built on B and F#m barres; good stamina practice for your strumming hand."
-  },
-  {
-   "title": "When I Come Around",
-   "artist": "Green Day",
-   "style": "Punk rock",
-   "difficulty": 2,
-   "chords": [
-    "G5",
-    "D5",
-    "Em",
-    "C"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A Green Day favourite with a simple loop; focus on palm-muted power chords and tight rhythm."
-  },
-  {
-   "title": "Californication",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alt rock",
-   "difficulty": 3,
-   "chords": [
-    "Am",
-    "F",
     "C",
-    "G"
+    "C/B",
+    "Am",
+    "F"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Familiar chords from the RHCP world, with a melodic picked riff as the new skill."
-  },
-  {
-   "title": "Better Man",
-   "artist": "Pearl Jam",
-   "style": "Alt rock",
-   "difficulty": 3,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A new artist close to your grunge taste: a soft picked verse that builds into a big chorus."
+   "why": "Like Better Together, a walking bass line under the chords and a funky muted strum."
   }
  ],
  "history": [
-  {
-   "title": "ארץ חדשה",
-   "artist": "שלמה ארצי",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "אין מקום אחר",
-   "artist": "משינה",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "אהובתי",
-   "artist": "משינה",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "דרך",
-   "artist": "מוש בן ארי",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "יוצא לאור",
-   "artist": "אהוד בנאי",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "מה שיהיה יהיה",
-   "artist": "התקווה 6",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Smells Like Teen Spirit",
-   "artist": "Nirvana",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Walk",
-   "artist": "Foo Fighters",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "The Zephyr Song",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "If I Had Eyes",
-   "artist": "Jack Johnson",
-   "date": "2026-11-30"
-  },
   {
    "title": "זמן להתעורר",
    "artist": "הדג נחש",
@@ -1489,6 +1451,56 @@
    "title": "Better Man",
    "artist": "Pearl Jam",
    "date": "2026-12-19"
+  },
+  {
+   "title": "קטיפה שחורה",
+   "artist": "רוקפור",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "מרפקים",
+   "artist": "טונה",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "מפרש לבן",
+   "artist": "ג'ימבו ג'יי",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "הכוכב של מחוז גוש דן",
+   "artist": "אהוד בנאי",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "את",
+   "artist": "מוש בן ארי",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Holiday",
+   "artist": "Green Day",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Talk Tonight",
+   "artist": "Oasis",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Heart-Shaped Box",
+   "artist": "Nirvana",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Dani California",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Taylor",
+   "artist": "Jack Johnson",
+   "date": "2026-12-20"
   }
  ],
  "sheets": [
