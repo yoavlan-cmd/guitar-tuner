@@ -1,26 +1,26 @@
 {
  "v": 1,
- "at": "2026-12-22T04:00:00Z",
- "date": "2026-12-22",
+ "at": "2026-12-23T03:54:31Z",
+ "date": "2026-12-23",
  "index": {
   "artists": [
    "Amir dadon",
-   "Beri Saharof",
-   "Eviatar Banai",
-   "Foo",
-   "Green Day",
-   "Hatikva 6",
-   "Ivri lider",
-   "Jack Johnson",
-   "Jimbo J",
-   "Jonnie Shualy",
    "Natasha's friends",
-   "Nirvana",
-   "Oasis",
-   "RHCP",
-   "Rockfour",
    "Tracy Chapman",
-   "Tuna"
+   "Jonnie Shualy",
+   "Hatikva 6",
+   "Jimbo J",
+   "Eviatar Banai",
+   "Tuna",
+   "Green Day",
+   "Nirvana",
+   "Jack Johnson",
+   "Beri Saharof",
+   "Oasis",
+   "Rockfour",
+   "RHCP",
+   "Ivri lider",
+   "Foo"
   ],
   "songs": [
    {
@@ -319,242 +319,184 @@
    }
   ]
  },
- "level": "Comfortable intermediate: barre chords in flat keys, maj7/sus/add chords, capo and Drop D are all already in your sheets.",
+ "level": "Comfortable with open chords, barre chords and capo songs in Hebrew rock and acoustic pop; ready for richer chord colours and smoother changes.",
  "suggestions": [
   {
-   "title": "עיר מקלט",
-   "artist": "אהוד בנאי",
-   "style": "Israeli rock",
-   "difficulty": 1,
-   "chords": [
-    "Am",
-    "Em"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A breather: two chords, so all the focus goes into a steady, driving strum."
-  },
-  {
-   "title": "נשל הנחש",
-   "artist": "מאיר אריאל",
-   "style": "Israeli folk-rock",
+   "title": "גשם",
+   "artist": "מאיר בנאי",
+   "style": "Israeli rock ballad",
    "difficulty": 3,
    "chords": [
-    "Dmaj7",
-    "D",
-    "Bm",
-    "G",
-    "A",
-    "E",
-    "Em",
-    "F#m",
-    "D/C#"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Israeli singer-songwriter classic in the spirit of the Banai sheets; practises a descending bass line with D/C#."
-  },
-  {
-   "title": "יש לי סיכוי",
-   "artist": "אביתר בנאי",
-   "style": "Israeli pop-rock",
-   "difficulty": 2,
-   "chords": [
-    "Em",
-    "F",
     "Dm",
     "Am",
-    "Am/G",
-    "Fmaj7",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Another Eviatar Banai song next to the ones you have; adds Fmaj7 and an Am/G walk-down."
-  },
-  {
-   "title": "מילים יפות מאלה",
-   "artist": "הפרוייקט של עידן רייכל",
-   "style": "Israeli ballad",
-   "difficulty": 4,
-   "chords": [
-    "D#m7b5",
-    "F#m",
-    "D",
-    "Bm",
-    "A",
-    "C#7",
-    "G#m7b5",
-    "Ebm7b5",
-    "E"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up: half-diminished (m7b5) chords give this ballad its colour."
-  },
-  {
-   "title": "סע לאט",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
-   "difficulty": 4,
-   "chords": [
-    "G9",
-    "C",
-    "C/B",
-    "Am",
-    "G",
     "F",
-    "C7",
-    "F/G",
-    "Bb",
-    "Dm",
-    "C#",
-    "C/Bb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up in harmony: lots of slash chords over a moving bass, great for clean voice leading."
-  },
-  {
-   "title": "סאלאם",
-   "artist": "מוש בן ארי",
-   "style": "Israeli world/folk",
-   "difficulty": 1,
-   "chords": [
     "G",
+    "Fm7b5",
+    "G/Ab",
     "C"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy sing-along with a reggae-ish groove, close to the Hatikva 6 feel; work on rhythm, not chords."
+   "why": "A moody classic close to the Banai songs you play; adds a half-diminished colour chord."
   },
   {
-   "title": "Scar Tissue",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [
-    "F",
-    "C",
-    "Dm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Fits next to My Friends; the new skill is the slide-and-double-stop riff over simple chords."
-  },
-  {
-   "title": "Champagne Supernova",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 3,
-   "chords": [
-    "Asus2",
-    "Asus2/G",
-    "Asus2/F#",
-    "Asus2/E",
-    "A",
-    "G",
-    "D/F#",
-    "E",
-    "D",
-    "F"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "After Wonderwall, an Oasis epic built on ringing sus2 shapes over a walking bass."
-  },
-  {
-   "title": "Pennyroyal Tea",
-   "artist": "Nirvana",
-   "style": "Grunge",
-   "difficulty": 3,
-   "chords": [
-    "Am",
-    "G",
-    "C",
-    "D",
-    "Bb5",
-    "A5",
-    "Asus2"
-   ],
-   "capo": 0,
-   "tuning": "Half step down",
-   "why": "Quiet-loud grunge dynamics with familiar open chords plus power chords; new: half-step-down tuning."
-  },
-  {
-   "title": "Sitting, Waiting, Wishing",
-   "artist": "Jack Johnson",
-   "style": "Acoustic pop",
+   "title": "יו יה",
+   "artist": "כוורת",
+   "style": "Israeli pop rock",
    "difficulty": 2,
    "chords": [
-    "A",
-    "A7",
+    "Dm",
     "G",
-    "G7",
-    "F",
-    "F7",
-    "C",
-    "C7",
-    "E",
     "Am",
-    "Am7"
+    "E",
+    "C"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Same laid-back feel as Better Together; practises dominant-7 moves and a percussive strum."
+   "why": "An easy sing-along with familiar open chords and a fun picked intro."
+  },
+  {
+   "title": "עיניים שלי",
+   "artist": "יהודה פוליקר",
+   "style": "Israeli rock / Greek",
+   "difficulty": 3,
+   "chords": [
+    "Cm",
+    "G",
+    "Fm",
+    "G7",
+    "Ab",
+    "Eb",
+    "Bb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Minor-key barre chords like your Amir Dadon sheets, with a strong Greek-flavoured groove."
+  },
+  {
+   "title": "מבול",
+   "artist": "אביתר בנאי",
+   "style": "Israeli singer-songwriter",
+   "difficulty": 3,
+   "chords": [
+    "G",
+    "C",
+    "D#",
+    "Am",
+    "D",
+    "D#maj7",
+    "Gm",
+    "Cm",
+    "D7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More Eviatar Banai for your folder; a maj7 chord and a few borrowed minor chords to learn."
+  },
+  {
+   "title": "לבד",
+   "artist": "אמיר דדון",
+   "style": "Israeli acoustic",
+   "difficulty": 3,
+   "chords": [
+    "Am",
+    "Aadd9",
+    "G",
+    "C",
+    "F",
+    "Aadd9/F#",
+    "Em",
+    "E",
+    "F#m",
+    "C/B",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Another Amir Dadon song in open chords, with add9 colours and a walking bass line."
+  },
+  {
+   "title": "תרקוד",
+   "artist": "שלמה ארצי",
+   "style": "Israeli pop rock",
+   "difficulty": 3,
+   "chords": [
+    "Em",
+    "B",
+    "B7",
+    "Am",
+    "G",
+    "D",
+    "C",
+    "G7",
+    "G/E",
+    "G/F",
+    "D/F#"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up with a B barre chord and descending slash-chord bass lines."
+  },
+  {
+   "title": "Just Breathe",
+   "artist": "Pearl Jam",
+   "style": "Acoustic rock",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "G",
+    "Am7",
+    "F",
+    "Dm",
+    "G7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A gentle acoustic ballad in open chords, good for practising fingerpicked arpeggios."
+  },
+  {
+   "title": "Half the World Away",
+   "artist": "Oasis",
+   "style": "Britpop acoustic",
+   "difficulty": 3,
+   "chords": [
+    "C",
+    "Fmaj7",
+    "G/B",
+    "Am",
+    "D7",
+    "E7",
+    "G",
+    "G7/F",
+    "Fm",
+    "Fmaj9"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "More Oasis after Wonderwall; adds maj7 and a minor iv chord to your strumming."
+  },
+  {
+   "title": "High and Dry",
+   "artist": "Radiohead",
+   "style": "Alternative rock",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A 90s alt-rock favourite with open-string sus2 shapes that ring against moving chords."
+  },
+  {
+   "title": "Flake",
+   "artist": "Jack Johnson",
+   "style": "Acoustic surf pop",
+   "difficulty": 2,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Like Better Together: a relaxed groove that trains muted, percussive strumming."
   }
  ],
  "history": [
-  {
-   "title": "נתתי לה חיי",
-   "artist": "כוורת",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "סע לאט",
-   "artist": "אריק איינשטיין",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "בין הצלילים",
-   "artist": "מוש בן ארי",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "אט אט",
-   "artist": "התקווה 6",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "בואי הביתה",
-   "artist": "ברי סחרוף",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "סאלאם",
-   "artist": "שבע",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "When I Come Around",
-   "artist": "Green Day",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Banana Pancakes",
-   "artist": "Jack Johnson",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Cast No Shadow",
-   "artist": "Oasis",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Learn to Fly",
-   "artist": "Foo Fighters",
-   "date": "2026-12-03"
-  },
   {
    "title": "ירח",
    "artist": "שלמה ארצי",
@@ -1504,6 +1446,56 @@
    "title": "Sitting, Waiting, Wishing",
    "artist": "Jack Johnson",
    "date": "2026-12-22"
+  },
+  {
+   "title": "גשם",
+   "artist": "מאיר בנאי",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "יו יה",
+   "artist": "כוורת",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "עיניים שלי",
+   "artist": "יהודה פוליקר",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "מבול",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "לבד",
+   "artist": "אמיר דדון",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "תרקוד",
+   "artist": "שלמה ארצי",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Just Breathe",
+   "artist": "Pearl Jam",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Half the World Away",
+   "artist": "Oasis",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "High and Dry",
+   "artist": "Radiohead",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Flake",
+   "artist": "Jack Johnson",
+   "date": "2026-12-23"
   }
  ],
  "sheets": [
@@ -1894,22 +1886,6 @@
  ],
  "jokes": [
   {
-   "text": "Bruce Springsteen was born to run. You were born to switch from Am to C without looking, {n}. Let's prove it tonight.",
-   "date": "2026-11-13"
-  },
-  {
-   "text": "Your guitar checked its tuning, its strings and its neck. Everything's fine except it hasn't seen you in days, {n}.",
-   "date": "2026-11-13"
-  },
-  {
-   "text": "Idan Raichel can fill a whole stage with one melody. You can fill the living room with one riff tonight, {n}.",
-   "date": "2026-11-13"
-  },
-  {
-   "text": "Your spare set of strings is still sealed in its packet, {n}. It's starting to think it's a decoration.",
-   "date": "2026-11-13"
-  },
-  {
    "text": "Your wah pedal has been saying “wah” all week, {n}. Mostly about how nobody steps on it anymore.",
    "date": "2026-11-15"
   },
@@ -2212,7 +2188,23 @@
   {
    "text": "Your Bm has been practising its barre in the mirror all week, {n}. It's ready for a real audience. That's you.",
    "date": "2026-12-21"
+  },
+  {
+   "text": "Santa checked his list twice, {n}. Under “practised guitar this week” there's just a small question mark. There's still time.",
+   "date": "2026-12-23"
+  },
+  {
+   "text": "Your guitar's fret markers are just dots on the neck until you play the notes next to them, {n}. Give the 5th fret a visit tonight.",
+   "date": "2026-12-23"
+  },
+  {
+   "text": "Kaveret once sang about a grocery store. Tonight's shopping list is short, {n}: one song, three chords, ten minutes.",
+   "date": "2026-12-23"
+  },
+  {
+   "text": "Your slide has been sitting in the drawer so long it forgot which way is up the neck, {n}. Ten minutes of blues will remind it.",
+   "date": "2026-12-23"
   }
  ],
- "jokesDate": "2026-12-21"
+ "jokesDate": "2026-12-23"
 }
