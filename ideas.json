@@ -1,9 +1,14 @@
 {
  "v": 1,
- "at": "2026-12-24T03:54:46Z",
- "date": "2026-12-24",
+ "at": "2026-12-25T03:54:20Z",
+ "date": "2026-12-25",
  "index": {
   "artists": [
+   "Amir dadon",
+   "Natasha's friends",
+   "Tracy Chapman",
+   "Jonnie Shualy",
+   "Hatikva 6",
    "Jimbo J",
    "Eviatar Banai",
    "Tuna",
@@ -15,12 +20,7 @@
    "Rockfour",
    "RHCP",
    "Ivri lider",
-   "Foo",
-   "Amir dadon",
-   "Natasha's friends",
-   "Tracy Chapman",
-   "Jonnie Shualy",
-   "Hatikva 6"
+   "Foo"
   ],
   "songs": [
    {
@@ -318,237 +318,187 @@
    }
   ]
  },
- "level": "Comfortable intermediate: open and barre chords, flat keys, slash chords, capo and Drop D are all in your songs already.",
+ "level": "Comfortable with open chords, capo and Drop D, and already handling barre chords in flat keys; ready for richer progressions.",
  "suggestions": [
   {
-   "title": "עוף גוזל",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
-   "difficulty": 2,
+   "title": "זכיתי לאהוב",
+   "artist": "עברי לידר",
+   "style": "Israeli pop ballad",
+   "difficulty": 4,
    "chords": [
-    "Am",
-    "C",
-    "G",
     "E",
-    "F"
+    "A",
+    "B",
+    "F#m",
+    "C#m",
+    "Ebm",
+    "Eb4",
+    "Eb",
+    "C#",
+    "Ab",
+    "Bbm",
+    "Fm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A gentle sing-along classic with chords you know; focus on a smooth fingerpicked feel."
+   "why": "An artist you already play; the key change up a half step is a good barre-chord workout."
   },
   {
-   "title": "קח אותי",
-   "artist": "היהודים",
-   "style": "Israeli rock",
-   "difficulty": 2,
-   "chords": [
-    "C",
-    "Am",
-    "G",
-    "Em7",
-    "Am/F#"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Israeli rock in the spirit of Rockfour and Berry Sakharof, with a moving bass line under Am."
-  },
-  {
-   "title": "ניצמדנו",
-   "artist": "שלמה ארצי",
+   "title": "בעולם שלה",
+   "artist": "התקווה 6",
    "style": "Israeli pop",
    "difficulty": 2,
    "chords": [
     "C",
-    "Em",
-    "F",
-    "G"
-   ],
-   "capo": 4,
-   "tuning": "Standard",
-   "why": "Four familiar chords with a capo; a relaxed song to polish your strumming dynamics."
-  },
-  {
-   "title": "כל הזמן הזה",
-   "artist": "רביד פלוטניק",
-   "style": "Israeli hip hop",
-   "difficulty": 3,
-   "chords": [
-    "F",
-    "G",
-    "Am",
-    "Em",
+    "Gm",
+    "Bb",
     "Dm"
    ],
-   "capo": 4,
+   "capo": 0,
    "tuning": "Standard",
-   "why": "Close to the Jimbo J sound you like; steady groove strumming over an F barre."
+   "why": "A relaxed four-chord song from a band in your folder, good for steady strumming."
   },
   {
-   "title": "נחכה לך",
-   "artist": "ישי ריבו ונתן גושן",
-   "style": "Israeli pop",
+   "title": "בבית",
+   "artist": "אביתר בנאי",
+   "style": "Israeli rock",
    "difficulty": 3,
    "chords": [
-    "Bm",
-    "Em",
-    "A",
+    "Gm",
+    "Gm7",
+    "Eb",
+    "Cm",
+    "D",
     "G",
-    "D"
+    "C",
+    "A",
+    "Em"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A heartfelt duet built around the Bm barre, good for clean changes into D and G."
+   "why": "More Eviatar Banai; moves between minor and major colours of G."
   },
   {
-   "title": "Polly",
-   "artist": "Nirvana",
-   "style": "Grunge acoustic",
+   "title": "כל הכוכבים",
+   "artist": "טונה",
+   "style": "Israeli hip-hop",
    "difficulty": 2,
    "chords": [
-    "E5",
-    "G",
-    "D",
-    "C",
-    "Em",
-    "Bb"
+    "Gm",
+    "Cm",
+    "Eb",
+    "Bb",
+    "Dm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy acoustic Nirvana song; power-chord shapes and one Bb to add punch."
+   "why": "A Tuna loop on the flat-key barre shapes you already know, great for groove practice."
   },
   {
-   "title": "Karma Police",
-   "artist": "Radiohead",
-   "style": "Alt rock",
-   "difficulty": 4,
+   "title": "חלליות",
+   "artist": "ברי סחרוף",
+   "style": "Israeli rock",
+   "difficulty": 3,
    "chords": [
-    "Am",
-    "Am/F#",
-    "Em",
-    "Em/F#",
-    "G",
+    "Dm",
+    "Dm/A",
+    "Dm/Bb",
+    "C",
+    "Bb",
     "F",
-    "D",
-    "G/F#",
-    "C",
-    "C/B",
+    "Am",
+    "Gm",
+    "C4"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Berry Sakharof again; the moving bass under Dm is a new technique to learn."
+  },
+  {
+   "title": "הכוכבים דולקים על אש קטנה",
+   "artist": "משינה",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "G",
     "Bm",
-    "F#"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up: walking bass slash chords and an F# barre in a song everyone knows."
-  },
-  {
-   "title": "Road Trippin'",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Acoustic rock",
-   "difficulty": 4,
-   "chords": [
-    "Em",
     "C",
-    "B",
+    "F",
     "Am",
-    "G/B",
-    "D",
-    "A",
-    "Bdim"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Fits your RHCP love; new is the fingerpicked pattern and a Bdim passing chord."
-  },
-  {
-   "title": "Good People",
-   "artist": "Jack Johnson",
-   "style": "Acoustic pop",
-   "difficulty": 3,
-   "chords": [
-    "G",
-    "C",
-    "Am",
-    "D",
-    "Ab",
-    "A",
-    "C#"
-   ],
-   "capo": 5,
-   "tuning": "Standard",
-   "why": "Laid-back Jack Johnson groove with muted percussive strums and a key change."
-  },
-  {
-   "title": "Little By Little",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 3,
-   "chords": [
-    "C",
-    "C/B",
-    "G",
-    "Em/F#",
-    "A",
     "Em",
-    "D",
-    "D/F#",
-    "G/F#",
-    "Dsus2"
+    "Gm",
+    "Dm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A big Oasis sing-along after Wonderwall, practising descending bass slash chords."
-  }
- ],
- "history": [
-  {
-   "title": "יכול להיות שזה נגמר",
-   "artist": "אריק איינשטיין",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "גבר הולך לאיבוד",
-   "artist": "שלמה ארצי",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "קח לך אישה",
-   "artist": "אריק איינשטיין",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "חום יולי אוגוסט",
-   "artist": "שלמה ארצי",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "החברים הישנים שלי",
-   "artist": "עברי לידר",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Live Forever",
-   "artist": "Oasis",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "21 Guns",
-   "artist": "Green Day",
-   "date": "2026-12-05"
+   "why": "A classic Israeli rock sing-along with mostly open chords and a few barres."
   },
   {
    "title": "Big Me",
    "artist": "Foo Fighters",
-   "date": "2026-12-05"
+   "style": "Alt rock",
+   "difficulty": 1,
+   "chords": [
+    "C",
+    "Am",
+    "G",
+    "F"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy, bright Foo Fighters song to relax with between harder pieces."
   },
   {
-   "title": "Karma Police",
-   "artist": "Radiohead",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Snow (Hey Oh)",
+   "title": "Soul To Squeeze",
    "artist": "Red Hot Chili Peppers",
-   "date": "2026-12-05"
+   "style": "Alt rock",
+   "difficulty": 3,
+   "chords": [
+    "A",
+    "F",
+    "C",
+    "Dm",
+    "Bb",
+    "Gm",
+    "Am"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Another RHCP song after My Friends, with a smooth F-major progression."
   },
+  {
+   "title": "No Surprises",
+   "artist": "Radiohead",
+   "style": "Alt rock",
+   "difficulty": 3,
+   "chords": [
+    "D",
+    "Gm",
+    "Gmaj7/B",
+    "Em",
+    "A",
+    "Asus4"
+   ],
+   "capo": 3,
+   "tuning": "Standard",
+   "why": "Fingerpicked arpeggios over capo 3, a gentle step up in picking-hand control."
+  },
+  {
+   "title": "Elderly Woman Behind the Counter in a Small Town",
+   "artist": "Pearl Jam",
+   "style": "Acoustic rock",
+   "difficulty": 2,
+   "chords": [
+    "D",
+    "Cadd9",
+    "G"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A strummed acoustic favourite using the Cadd9 shape you know from Wonderwall."
+  }
+ ],
+ "history": [
   {
    "title": "יו יה",
    "artist": "כוורת",
@@ -1498,6 +1448,56 @@
    "title": "Little By Little",
    "artist": "Oasis",
    "date": "2026-12-24"
+  },
+  {
+   "title": "זכיתי לאהוב",
+   "artist": "עברי לידר",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "בעולם שלה",
+   "artist": "התקווה 6",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "בבית",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "כל הכוכבים",
+   "artist": "טונה",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "חלליות",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "הכוכבים דולקים על אש קטנה",
+   "artist": "משינה",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Big Me",
+   "artist": "Foo Fighters",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Soul To Squeeze",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "No Surprises",
+   "artist": "Radiohead",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Elderly Woman Behind the Counter in a Small Town",
+   "artist": "Pearl Jam",
+   "date": "2026-12-25"
   }
  ],
  "sheets": [
@@ -1888,22 +1888,6 @@
  ],
  "jokes": [
   {
-   "text": "Your wah pedal has been saying “wah” all week, {n}. Mostly about how nobody steps on it anymore.",
-   "date": "2026-11-15"
-  },
-  {
-   "text": "Hatikva 6 made a whole career out of feeling good. Your upstrokes can feel good too, {n}. Ten minutes of reggae strumming starts now.",
-   "date": "2026-11-15"
-  },
-  {
-   "text": "Eric Johnson can hear the difference between battery brands in his pedals. You only need to hear when your G string is flat, {n}. Tap Listen.",
-   "date": "2026-11-15"
-  },
-  {
-   "text": "Your practice log has one entry, {n}: “Tuned the guitar, felt proud, went to bed.” Let's write a second line tonight.",
-   "date": "2026-11-15"
-  },
-  {
    "text": "Jack Johnson wrote a whole song about banana pancakes. You can write a short one about the twenty minutes you're about to practise, {n}.",
    "date": "2026-11-17"
   },
@@ -2206,7 +2190,23 @@
   {
    "text": "Your slide has been sitting in the drawer so long it forgot which way is up the neck, {n}. Ten minutes of blues will remind it.",
    "date": "2026-12-23"
+  },
+  {
+   "text": "Your guitar spent the holidays under the tree pretending to be a present, {n}. Unwrap it again and play one song.",
+   "date": "2026-12-25"
+  },
+  {
+   "text": "Rockfour have been tuning their guitars since the nineties. You only need ninety seconds with the tuner tonight, {n}.",
+   "date": "2026-12-25"
+  },
+  {
+   "text": "Your hammer-ons are still knocking politely on the fretboard, {n}. Tonight, let them actually come in.",
+   "date": "2026-12-25"
+  },
+  {
+   "text": "The Rolling Stones have been rolling for sixty years. Your fingers only need to roll through one chord change tonight, {n}.",
+   "date": "2026-12-25"
   }
  ],
- "jokesDate": "2026-12-23"
+ "jokesDate": "2026-12-25"
 }
