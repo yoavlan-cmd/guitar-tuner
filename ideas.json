@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-25T03:54:20Z",
- "date": "2026-12-25",
+ "at": "2026-12-26T03:59:17Z",
+ "date": "2026-12-26",
  "index": {
   "artists": [
    "Amir dadon",
@@ -56,6 +56,11 @@
    {
     "a": "Jimbo J",
     "t": "במקום בו אני גר",
+    "ch": []
+   },
+   {
+    "a": "Jimbo J",
+    "t": "טסט",
     "ch": []
    },
    {
@@ -158,8 +163,7 @@
      "Cm",
      "Gm",
      "Ab",
-     "Dbm",
-     "Am"
+     "Dbm"
     ]
    },
    {
@@ -297,7 +301,6 @@
     "a": "RHCP",
     "t": "My friends",
     "ch": [
-     "D",
      "Dsus2",
      "Dm7",
      "Dm7/F",
@@ -306,6 +309,7 @@
      "Asus2",
      "F#add9",
      "A",
+     "D",
      "Asus2/B",
      "A/B",
      "F#add9/B",
@@ -318,237 +322,173 @@
    }
   ]
  },
- "level": "Comfortable with open chords, capo and Drop D, and already handling barre chords in flat keys; ready for richer progressions.",
+ "level": "Comfortable intermediate player: open and barre chords in many keys, sus/add colours, capo and Drop D songs.",
  "suggestions": [
   {
-   "title": "זכיתי לאהוב",
-   "artist": "עברי לידר",
-   "style": "Israeli pop ballad",
+   "title": "סוף עונת התפוזים",
+   "artist": "תמוז",
+   "style": "Israeli rock classic",
+   "difficulty": 3,
+   "chords": [
+    "A",
+    "D",
+    "G",
+    "C",
+    "C#",
+    "B",
+    "D/F#",
+    "Am",
+    "Em",
+    "Dm",
+    "F"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A rock anthem in the spirit of Rockfour and Berry Sakharof, mostly open chords with a few quick key shifts to learn."
+  },
+  {
+   "title": "הכי ישראלי",
+   "artist": "התקווה 6",
+   "style": "Israeli pop-rock",
+   "difficulty": 3,
+   "chords": [
+    "Fm",
+    "Bbm",
+    "C#",
+    "Eb",
+    "Cm",
+    "Gm",
+    "Ab"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Another Hatikva 6 sing-along, all barre chords in flat keys, great stamina practice."
+  },
+  {
+   "title": "אבא",
+   "artist": "אמיר דדון",
+   "style": "Israeli ballad",
    "difficulty": 4,
    "chords": [
-    "E",
+    "Bm",
     "A",
-    "B",
+    "D",
     "F#m",
-    "C#m",
+    "G",
+    "Gmaj7",
+    "E",
     "Ebm",
-    "Eb4",
-    "Eb",
     "C#",
-    "Ab",
+    "F#",
     "Bbm",
     "Fm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An artist you already play; the key change up a half step is a good barre-chord workout."
+   "why": "An Amir Dadon ballad that climbs through several key changes: a step up in barre-chord movement."
   },
   {
-   "title": "בעולם שלה",
-   "artist": "התקווה 6",
-   "style": "Israeli pop",
-   "difficulty": 2,
-   "chords": [
-    "C",
-    "Gm",
-    "Bb",
-    "Dm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A relaxed four-chord song from a band in your folder, good for steady strumming."
-  },
-  {
-   "title": "בבית",
-   "artist": "אביתר בנאי",
-   "style": "Israeli rock",
+   "title": "כל כיוון",
+   "artist": "רוקפור",
+   "style": "Israeli alt-rock",
    "difficulty": 3,
    "chords": [
-    "Gm",
-    "Gm7",
-    "Eb",
-    "Cm",
+    "C#m",
+    "Am/C",
+    "C",
     "D",
-    "G",
-    "C",
-    "A",
-    "Em"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Eviatar Banai; moves between minor and major colours of G."
-  },
-  {
-   "title": "כל הכוכבים",
-   "artist": "טונה",
-   "style": "Israeli hip-hop",
-   "difficulty": 2,
-   "chords": [
-    "Gm",
-    "Cm",
-    "Eb",
+    "F",
+    "F#m",
     "Bb",
-    "Dm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A Tuna loop on the flat-key barre shapes you already know, great for groove practice."
-  },
-  {
-   "title": "חלליות",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
     "Dm",
-    "Dm/A",
-    "Dm/Bb",
-    "C",
-    "Bb",
-    "F",
-    "Am",
-    "Gm",
-    "C4"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Berry Sakharof again; the moving bass under Dm is a new technique to learn."
-  },
-  {
-   "title": "הכוכבים דולקים על אש קטנה",
-   "artist": "משינה",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "G",
-    "Bm",
-    "C",
-    "F",
-    "Am",
-    "Em",
-    "Gm",
-    "Dm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A classic Israeli rock sing-along with mostly open chords and a few barres."
-  },
-  {
-   "title": "Big Me",
-   "artist": "Foo Fighters",
-   "style": "Alt rock",
-   "difficulty": 1,
-   "chords": [
-    "C",
-    "Am",
-    "G",
-    "F"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy, bright Foo Fighters song to relax with between harder pieces."
-  },
-  {
-   "title": "Soul To Squeeze",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alt rock",
-   "difficulty": 3,
-   "chords": [
-    "A",
-    "F",
-    "C",
-    "Dm",
-    "Bb",
-    "Gm",
-    "Am"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Another RHCP song after My Friends, with a smooth F-major progression."
-  },
-  {
-   "title": "No Surprises",
-   "artist": "Radiohead",
-   "style": "Alt rock",
-   "difficulty": 3,
-   "chords": [
-    "D",
-    "Gm",
-    "Gmaj7/B",
-    "Em",
-    "A",
-    "Asus4"
-   ],
-   "capo": 3,
-   "tuning": "Standard",
-   "why": "Fingerpicked arpeggios over capo 3, a gentle step up in picking-hand control."
-  },
-  {
-   "title": "Elderly Woman Behind the Counter in a Small Town",
-   "artist": "Pearl Jam",
-   "style": "Acoustic rock",
-   "difficulty": 2,
-   "chords": [
-    "D",
-    "Cadd9",
     "G"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A strummed acoustic favourite using the Cadd9 shape you know from Wonderwall."
+   "why": "More Rockfour, with a slash-chord voicing and a mix of open and barre shapes."
+  },
+  {
+   "title": "עד מחר",
+   "artist": "אביתר בנאי",
+   "style": "Israeli singer-songwriter",
+   "difficulty": 2,
+   "chords": [
+    "Em",
+    "G",
+    "D",
+    "Am",
+    "C"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A gentle Eviatar Banai favourite on five open chords, an easy win for relaxed strumming."
+  },
+  {
+   "title": "About a Girl",
+   "artist": "Nirvana",
+   "style": "Grunge / acoustic",
+   "difficulty": 3,
+   "chords": [
+    "Em",
+    "G",
+    "C#",
+    "C#/G#",
+    "E5",
+    "A",
+    "C",
+    "Cm"
+   ],
+   "capo": 0,
+   "tuning": "Half step down",
+   "why": "A melodic Nirvana song for the empty Nirvana folder, with a new tuning and a jangly riff-based pattern."
+  },
+  {
+   "title": "The Zephyr Song",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Alt-rock",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A sunny RHCP song like My Friends, with sweet chord voicings and a light, funky strum."
+  },
+  {
+   "title": "Walking After You",
+   "artist": "Foo Fighters",
+   "style": "Rock ballad",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A soft Foo Fighters ballad that pairs well with My Hero acoustic, practising arpeggiated picking."
+  },
+  {
+   "title": "The Promise",
+   "artist": "Tracy Chapman",
+   "style": "Folk",
+   "difficulty": 2,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A tender Tracy Chapman song in the style of Baby Can I Hold You, good for fingerpicking control."
+  },
+  {
+   "title": "Fake Plastic Trees",
+   "artist": "Radiohead",
+   "style": "Alt-rock ballad",
+   "difficulty": 3,
+   "chords": [
+    "A",
+    "F#m7",
+    "E",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A slow acoustic build from a band close to his rock taste, with a new m7 colour chord."
   }
  ],
  "history": [
-  {
-   "title": "יו יה",
-   "artist": "כוורת",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "עיר מקלט",
-   "artist": "אהוד בנאי",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "נשל הנחש",
-   "artist": "מאיר אריאל",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "היא לא יודעת מה עובר עלי",
-   "artist": "שלמה ארצי",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "זכיתי לאהוב",
-   "artist": "עברי לידר",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "בבית",
-   "artist": "אביתר בנאי",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Champagne Supernova",
-   "artist": "Oasis",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Sitting, Waiting, Wishing",
-   "artist": "Jack Johnson",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Scar Tissue",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "No Surprises",
-   "artist": "Radiohead",
-   "date": "2026-12-06"
-  },
   {
    "title": "עיניים שלי",
    "artist": "יהודה פוליקר",
@@ -1498,6 +1438,56 @@
    "title": "Elderly Woman Behind the Counter in a Small Town",
    "artist": "Pearl Jam",
    "date": "2026-12-25"
+  },
+  {
+   "title": "סוף עונת התפוזים",
+   "artist": "תמוז",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "הכי ישראלי",
+   "artist": "התקווה 6",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "אבא",
+   "artist": "אמיר דדון",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "כל כיוון",
+   "artist": "רוקפור",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "עד מחר",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "About a Girl",
+   "artist": "Nirvana",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "The Zephyr Song",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Walking After You",
+   "artist": "Foo Fighters",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "The Promise",
+   "artist": "Tracy Chapman",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Fake Plastic Trees",
+   "artist": "Radiohead",
+   "date": "2026-12-26"
   }
  ],
  "sheets": [
