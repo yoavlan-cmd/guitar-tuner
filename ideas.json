@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-26T03:59:17Z",
- "date": "2026-12-26",
+ "at": "2026-12-27T03:54:37Z",
+ "date": "2026-12-27",
  "index": {
   "artists": [
    "Amir dadon",
@@ -163,7 +163,8 @@
      "Cm",
      "Gm",
      "Ab",
-     "Dbm"
+     "Dbm",
+     "Am"
     ]
    },
    {
@@ -301,6 +302,7 @@
     "a": "RHCP",
     "t": "My friends",
     "ch": [
+     "D",
      "Dsus2",
      "Dm7",
      "Dm7/F",
@@ -309,7 +311,6 @@
      "Asus2",
      "F#add9",
      "A",
-     "D",
      "Asus2/B",
      "A/B",
      "F#add9/B",
@@ -322,223 +323,169 @@
    }
   ]
  },
- "level": "Comfortable intermediate player: open and barre chords in many keys, sus/add colours, capo and Drop D songs.",
+ "level": "Comfortable with open and barre chords, flat keys, maj7 and sus colours, capo and Drop D; ready for a few rhythm and picking steps up.",
  "suggestions": [
   {
-   "title": "סוף עונת התפוזים",
-   "artist": "תמוז",
-   "style": "Israeli rock classic",
+   "title": "יפה כלבנה",
+   "artist": "אביתר בנאי",
+   "style": "Israeli rock ballad",
    "difficulty": 3,
    "chords": [
-    "A",
-    "D",
-    "G",
-    "C",
-    "C#",
-    "B",
-    "D/F#",
-    "Am",
-    "Em",
-    "Dm",
-    "F"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A rock anthem in the spirit of Rockfour and Berry Sakharof, mostly open chords with a few quick key shifts to learn."
-  },
-  {
-   "title": "הכי ישראלי",
-   "artist": "התקווה 6",
-   "style": "Israeli pop-rock",
-   "difficulty": 3,
-   "chords": [
-    "Fm",
-    "Bbm",
-    "C#",
-    "Eb",
     "Cm",
     "Gm",
-    "Ab"
+    "Fm",
+    "Ab",
+    "Gm/Bb",
+    "Bb",
+    "Eb"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Another Hatikva 6 sing-along, all barre chords in flat keys, great stamina practice."
+   "why": "An artist you already play, in the flat-key minor barre shapes you know; the new bit is the Gm/Bb bass move."
   },
   {
-   "title": "אבא",
-   "artist": "אמיר דדון",
-   "style": "Israeli ballad",
+   "title": "אהובתי",
+   "artist": "משינה",
+   "style": "Israeli rock",
+   "difficulty": 2,
+   "chords": [
+    "Dm",
+    "F",
+    "Bb",
+    "A",
+    "C",
+    "Am"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A sing-along classic close to Rockfour's Dm/Bb sound; adds the A4/7 suspended colour."
+  },
+  {
+   "title": "סרט ערבי",
+   "artist": "טונה",
+   "style": "Israeli hip hop / rock",
    "difficulty": 4,
    "chords": [
     "Bm",
-    "A",
-    "D",
-    "F#m",
+    "A/B",
+    "G/B",
     "G",
+    "B5",
+    "F#5",
+    "C#5",
+    "D5",
+    "Bm/F#",
+    "A#dim",
     "Gmaj7",
-    "E",
-    "Ebm",
-    "C#",
-    "F#",
-    "Bbm",
-    "Fm"
+    "Em"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An Amir Dadon ballad that climbs through several key changes: a step up in barre-chord movement."
+   "why": "More Tuna, and a step up: power-chord riffs and slash-bass chords mixed with open ones."
   },
   {
-   "title": "כל כיוון",
-   "artist": "רוקפור",
-   "style": "Israeli alt-rock",
-   "difficulty": 3,
-   "chords": [
-    "C#m",
-    "Am/C",
-    "C",
-    "D",
-    "F",
-    "F#m",
-    "Bb",
-    "Dm",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Rockfour, with a slash-chord voicing and a mix of open and barre shapes."
-  },
-  {
-   "title": "עד מחר",
-   "artist": "אביתר בנאי",
-   "style": "Israeli singer-songwriter",
+   "title": "עבדים",
+   "artist": "ברי סחרוף",
+   "style": "Israeli rock",
    "difficulty": 2,
    "chords": [
+    "C",
+    "B7",
+    "Am",
     "Em",
+    "Bm",
     "G",
     "D",
-    "Am",
-    "C"
+    "Am7"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A gentle Eviatar Banai favourite on five open chords, an easy win for relaxed strumming."
+   "why": "An easier Berry Sakharof song with open chords; good for clean B7 to Em changes."
   },
   {
-   "title": "About a Girl",
-   "artist": "Nirvana",
-   "style": "Grunge / acoustic",
+   "title": "האהבה הזאת שלנו",
+   "artist": "עברי לידר",
+   "style": "Israeli pop",
    "difficulty": 3,
    "chords": [
-    "Em",
+    "F",
+    "Bbadd9",
+    "C",
+    "C4",
+    "Gm",
+    "Dm",
+    "Bb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Another Ivri Lider song in F; practise the add9 and sus4 colours over a barre F."
+  },
+  {
+   "title": "Stop Crying Your Heart Out",
+   "artist": "Oasis",
+   "style": "Britpop ballad",
+   "difficulty": 2,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "After Wonderwall, a slower Oasis anthem built on familiar open-chord shapes."
+  },
+  {
+   "title": "Creep",
+   "artist": "Radiohead",
+   "style": "Alternative rock",
+   "difficulty": 3,
+   "chords": [
     "G",
-    "C#",
-    "C#/G#",
-    "E5",
-    "A",
+    "B",
     "C",
     "Cm"
    ],
    "capo": 0,
-   "tuning": "Half step down",
-   "why": "A melodic Nirvana song for the empty Nirvana folder, with a new tuning and a jangly riff-based pattern."
-  },
-  {
-   "title": "The Zephyr Song",
-   "artist": "Red Hot Chili Peppers",
-   "style": "Alt-rock",
-   "difficulty": 3,
-   "chords": [],
-   "capo": 0,
    "tuning": "Standard",
-   "why": "A sunny RHCP song like My Friends, with sweet chord voicings and a light, funky strum."
+   "why": "Four barre chords in a row; the G to B and C to Cm moves are great barre practice."
   },
   {
-   "title": "Walking After You",
-   "artist": "Foo Fighters",
-   "style": "Rock ballad",
-   "difficulty": 3,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A soft Foo Fighters ballad that pairs well with My Hero acoustic, practising arpeggiated picking."
-  },
-  {
-   "title": "The Promise",
+   "title": "Give Me One Reason",
    "artist": "Tracy Chapman",
-   "style": "Folk",
-   "difficulty": 2,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A tender Tracy Chapman song in the style of Baby Can I Hold You, good for fingerpicking control."
-  },
-  {
-   "title": "Fake Plastic Trees",
-   "artist": "Radiohead",
-   "style": "Alt-rock ballad",
+   "style": "Blues",
    "difficulty": 3,
    "chords": [
-    "A",
-    "F#m7",
-    "E",
-    "D"
+    "F#",
+    "B",
+    "C#"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A slow acoustic build from a band close to his rock taste, with a new m7 colour chord."
+   "why": "More Tracy Chapman, played all in barre chords; a simple blues with a groove to lock into."
+  },
+  {
+   "title": "Alive",
+   "artist": "Pearl Jam",
+   "style": "Grunge",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A 90s rock classic in the spirit of Foo Fighters and Nirvana; a strong rhythm-guitar workout."
+  },
+  {
+   "title": "Snow (Hey Oh)",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Alternative rock",
+   "difficulty": 4,
+   "chords": [
+    "Em",
+    "C",
+    "G",
+    "D"
+   ],
+   "capo": 4,
+   "tuning": "Standard",
+   "why": "Easy chords, but the fast picked pattern is a real step up after My Friends."
   }
  ],
  "history": [
-  {
-   "title": "עיניים שלי",
-   "artist": "יהודה פוליקר",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "הכי ישראלי",
-   "artist": "התקווה 6",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "לא סתם",
-   "artist": "אמיר דדון",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "גם זה יעבור",
-   "artist": "טונה",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "77",
-   "artist": "ברי סחרוף",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "עוף גוזל",
-   "artist": "אריק איינשטיין",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Half the World Away",
-   "artist": "Oasis",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Flake",
-   "artist": "Jack Johnson",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Just Breathe",
-   "artist": "Pearl Jam",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Macy's Day Parade",
-   "artist": "Green Day",
-   "date": "2026-12-07"
-  },
   {
    "title": "ביום הכי יפה",
    "artist": "אמיר דדון",
@@ -1488,6 +1435,56 @@
    "title": "Fake Plastic Trees",
    "artist": "Radiohead",
    "date": "2026-12-26"
+  },
+  {
+   "title": "יפה כלבנה",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "אהובתי",
+   "artist": "משינה",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "סרט ערבי",
+   "artist": "טונה",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "עבדים",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "האהבה הזאת שלנו",
+   "artist": "עברי לידר",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Stop Crying Your Heart Out",
+   "artist": "Oasis",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Creep",
+   "artist": "Radiohead",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Give Me One Reason",
+   "artist": "Tracy Chapman",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Alive",
+   "artist": "Pearl Jam",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Snow (Hey Oh)",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-27"
   }
  ],
  "sheets": [
@@ -1878,22 +1875,6 @@
  ],
  "jokes": [
   {
-   "text": "Jack Johnson wrote a whole song about banana pancakes. You can write a short one about the twenty minutes you're about to practise, {n}.",
-   "date": "2026-11-17"
-  },
-  {
-   "text": "Meir Ariel sang about a snake shedding its skin. Your fingertips are about to do the same, {n}. That's just calluses saying hello.",
-   "date": "2026-11-17"
-  },
-  {
-   "text": "Foo Fighters want to know if you've learned to fly yet, {n}. Start with landing your chord changes on time.",
-   "date": "2026-11-17"
-  },
-  {
-   "text": "Your tuner yawned so hard it started tuning the fridge hum, {n}. Give it a real string to listen to.",
-   "date": "2026-11-17"
-  },
-  {
    "text": "Brian Johnson can scream over a wall of Marshalls. Your G chord only needs to be heard over the dishwasher, {n}.",
    "date": "2026-11-19"
   },
@@ -2196,7 +2177,23 @@
   {
    "text": "The Rolling Stones have been rolling for sixty years. Your fingers only need to roll through one chord change tonight, {n}.",
    "date": "2026-12-25"
+  },
+  {
+   "text": "New Year's resolution idea, {n}: fewer excuses, more chord changes. You can start before midnight.",
+   "date": "2026-12-27"
+  },
+  {
+   "text": "Your guitar's year in review is out, {n}. Top song: silence. Let's give next year's chart something better.",
+   "date": "2026-12-27"
+  },
+  {
+   "text": "Tuna can rhyme anything with anything. Tonight, just rhyme your strumming with the beat, {n}.",
+   "date": "2026-12-27"
+  },
+  {
+   "text": "Your nut and saddle have been holding those strings tight all week, {n}. Reward them with a song.",
+   "date": "2026-12-27"
   }
  ],
- "jokesDate": "2026-12-25"
+ "jokesDate": "2026-12-27"
 }
