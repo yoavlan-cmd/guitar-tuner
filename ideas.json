@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-28T03:55:20Z",
- "date": "2026-12-28",
+ "at": "2026-12-29T03:54:47Z",
+ "date": "2026-12-29",
  "index": {
   "artists": [
    "Amir dadon",
@@ -163,8 +163,7 @@
      "Cm",
      "Gm",
      "Ab",
-     "Dbm",
-     "Am"
+     "Dbm"
     ]
    },
    {
@@ -274,8 +273,7 @@
      "E",
      "G",
      "D4",
-     "G/F#",
-     "Em"
+     "G/F#"
     ],
     "capo": 2
    },
@@ -303,7 +301,6 @@
     "a": "RHCP",
     "t": "My friends",
     "ch": [
-     "D",
      "Dsus2",
      "Dm7",
      "Dm7/F",
@@ -312,6 +309,7 @@
      "Asus2",
      "F#add9",
      "A",
+     "D",
      "Asus2/B",
      "A/B",
      "F#add9/B",
@@ -319,231 +317,175 @@
      "C",
      "D/F#",
      "F"
-    ],
-    "tuning": "Drop D"
+    ]
    }
   ]
  },
- "level": "Comfortable with barre chords, capo and Drop D; ready for richer chord colours and faster changes.",
+ "level": "Confident with open and barre chords in many keys, comfortable with capo, slash chords and Drop D; ready for richer voicings and smoother changes.",
  "suggestions": [
   {
-   "title": "תחזור תחזור",
-   "artist": "משינה",
-   "style": "Israeli rock",
+   "title": "לב שלם",
+   "artist": "ברי סחרוף",
+   "style": "Israeli rock ballad",
    "difficulty": 3,
    "chords": [
-    "F#",
-    "C#",
-    "Abm",
-    "B"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A classic sing-along on four barre chords you already know from your Tuna sheets; great for clean barre changes."
-  },
-  {
-   "title": "כנפיים",
-   "artist": "טונה",
-   "style": "Israeli hip-hop",
-   "difficulty": 3,
-   "chords": [
-    "Bbmaj7",
-    "Gm9",
-    "Dm7",
-    "Am/C",
     "Dm",
-    "Gm7"
+    "Gm",
+    "Eb",
+    "Cm",
+    "F",
+    "C"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "More Tuna for your folder, with soft maj7 and m9 colours as the new step."
+   "why": "Another Berry song in a flat key like the ones you play; good practice for Eb and Cm barres."
   },
   {
-   "title": "הכוס הכחולה",
-   "artist": "עברי לידר",
-   "style": "Israeli pop",
+   "title": "כל יום מחדש",
+   "artist": "התקווה 6",
+   "style": "Israeli pop rock",
    "difficulty": 2,
    "chords": [
-    "Em",
-    "Am",
+    "Bb",
     "C",
+    "Dm",
+    "F",
+    "Gm"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy sing-along from an artist you already have; works on the Bb–C–Dm change."
+  },
+  {
+   "title": "אקדח",
+   "artist": "אביתר בנאי",
+   "style": "Israeli rock",
+   "difficulty": 4,
+   "chords": [
+    "Gm",
+    "F",
+    "Eb",
+    "Cm",
+    "C#dim",
+    "D",
+    "Bb",
+    "Bb/A",
+    "G",
+    "Em"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up from an artist you like: adds a diminished passing chord and a moving bass line."
+  },
+  {
+   "title": "ניסים",
+   "artist": "עברי לידר",
+   "style": "Israeli pop",
+   "difficulty": 4,
+   "chords": [
+    "Bb9",
+    "Fm",
+    "C7",
+    "Ddim",
+    "C#",
+    "Bbm",
+    "Gm",
     "B",
-    "B4",
+    "Bb",
+    "C"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Richer chord colours (9th, sus and dim) in the flat keys you already handle."
+  },
+  {
+   "title": "גם זה יעבור",
+   "artist": "טונה",
+   "style": "Israeli hip hop",
+   "difficulty": 1,
+   "chords": [
+    "Em",
+    "Am"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy two-chord Tuna song to focus on groove and strumming rhythm."
+  },
+  {
+   "title": "יה",
+   "artist": "מוש בן ארי",
+   "style": "Israeli reggae",
+   "difficulty": 3,
+   "chords": [
+    "Abm",
+    "C#m",
+    "F#"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A new artist close to your taste; three barre chords and an offbeat reggae strum."
+  },
+  {
+   "title": "Minority",
+   "artist": "Green Day",
+   "style": "Punk rock",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "G",
+    "Fmaj7",
+    "F"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Fast, fun Green Day strummer; good for quick, clean changes at tempo."
+  },
+  {
+   "title": "Everybody Hurts",
+   "artist": "R.E.M.",
+   "style": "Alternative rock ballad",
+   "difficulty": 2,
+   "chords": [
     "D",
     "G"
    ],
-   "capo": 1,
-   "tuning": "Standard",
-   "why": "An easier one by an artist you already play, capo on fret 1 like your other Ivri Lider sheet."
-  },
-  {
-   "title": "לבחור נכון",
-   "artist": "אמיר דדון",
-   "style": "Israeli rock",
-   "difficulty": 3,
-   "chords": [
-    "F#m",
-    "C#m",
-    "A",
-    "B",
-    "E",
-    "G#m",
-    "Amaj7",
-    "D#m7b5"
-   ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Amir Dadon is your most played artist; this adds one new half-diminished chord."
+   "why": "A new band in your style; practises steady arpeggio picking in 6/8."
   },
   {
-   "title": "החיים שממול",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock",
-   "difficulty": 2,
+   "title": "Island in the Sun",
+   "artist": "Weezer",
+   "style": "Alternative rock",
+   "difficulty": 1,
    "chords": [
-    "G",
-    "G/C",
-    "C",
-    "Gm",
-    "A",
     "Em",
+    "Am",
     "D",
-    "Bm"
+    "G"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A relaxed Berry Sakharof song with open chords and one slash chord to practise."
+   "why": "A relaxed, easy four-chord song in the Jack Johnson mood, great for relaxed strumming."
   },
   {
-   "title": "שיר",
-   "artist": "אביתר בנאי",
-   "style": "Israeli singer-songwriter",
-   "difficulty": 4,
-   "chords": [
-    "Cm",
-    "Ab/C",
-    "Bb6",
-    "Abmaj7",
-    "Bbm6",
-    "G7",
-    "G4",
-    "Fm6",
-    "Bbdim7",
-    "Fm",
-    "Fm/C",
-    "Bbdim"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up from your Eviatar Banai songs: sixth and diminished chords in a gentle ballad."
-  },
-  {
-   "title": "Morning Glory",
+   "title": "Cast No Shadow",
    "artist": "Oasis",
    "style": "Britpop",
    "difficulty": 3,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Same Em7-and-Cadd9 world as Wonderwall, but faster strumming with ringing open strings."
-  },
-  {
-   "title": "Losing My Religion",
-   "artist": "R.E.M.",
-   "style": "Alternative rock",
-   "difficulty": 3,
    "chords": [
-    "Asus2",
-    "C",
-    "Em",
-    "D",
-    "Bm",
-    "Am",
-    "F",
+    "A7sus4",
     "G",
-    "Dm"
-   ],
-   "capo": 5,
-   "tuning": "Standard",
-   "why": "A new band close to your 90s alt-rock taste; the steady picking pattern is the new skill."
-  },
-  {
-   "title": "Last Kiss",
-   "artist": "Pearl Jam",
-   "style": "Rock",
-   "difficulty": 1,
-   "chords": [
-    "G",
-    "Em",
-    "C",
-    "D"
+    "Em7",
+    "Dsus4",
+    "Cadd9"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy four-chord warm-up to play and sing while you work on harder songs."
-  },
-  {
-   "title": "Best Of You",
-   "artist": "Foo Fighters",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Goes with your My Hero video: big dynamic strumming from quiet verse to loud chorus."
+   "why": "Builds on Wonderwall's shapes with ringing sus chords and a drone feel."
   }
  ],
  "history": [
-  {
-   "title": "כל הכוכבים",
-   "artist": "טונה",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "הילד שלי",
-   "artist": "עברי לידר",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "אבא",
-   "artist": "אמיר דדון",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "כלום לא עצוב",
-   "artist": "אביתר בנאי",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "עבדים",
-   "artist": "ברי סחרוף",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "עטור מצחך",
-   "artist": "אריק איינשטיין",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Soul to Squeeze",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "The Promise",
-   "artist": "Tracy Chapman",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Best of You",
-   "artist": "Foo Fighters",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Ho Hey",
-   "artist": "The Lumineers",
-   "date": "2026-12-09"
-  },
   {
    "title": "סרט ערבי",
    "artist": "טונה",
@@ -1493,6 +1435,56 @@
    "title": "Best Of You",
    "artist": "Foo Fighters",
    "date": "2026-12-28"
+  },
+  {
+   "title": "לב שלם",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "כל יום מחדש",
+   "artist": "התקווה 6",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "אקדח",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "ניסים",
+   "artist": "עברי לידר",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "גם זה יעבור",
+   "artist": "טונה",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "יה",
+   "artist": "מוש בן ארי",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Minority",
+   "artist": "Green Day",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Everybody Hurts",
+   "artist": "R.E.M.",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Island in the Sun",
+   "artist": "Weezer",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Cast No Shadow",
+   "artist": "Oasis",
+   "date": "2026-12-29"
   }
  ],
  "sheets": [
@@ -1883,22 +1875,6 @@
  ],
  "jokes": [
   {
-   "text": "Brian Johnson can scream over a wall of Marshalls. Your G chord only needs to be heard over the dishwasher, {n}.",
-   "date": "2026-11-19"
-  },
-  {
-   "text": "Your guitar's neck has a slight bow, {n}. It's not a defect, it's from leaning forward waiting for you.",
-   "date": "2026-11-19"
-  },
-  {
-   "text": "Ehud Banai found a refuge city in a few minor chords. Your living room can be one too, {n}, for twenty minutes.",
-   "date": "2026-11-19"
-  },
-  {
-   "text": "Your strap button just asked if it's still employed, {n}. Strap in and give it a shift tonight.",
-   "date": "2026-11-19"
-  },
-  {
    "text": "Coldplay wrote a whole hit about a colour. Your chord changes could use some colour too, {n}. Start with a Cmaj7.",
    "date": "2026-11-21"
   },
@@ -2201,7 +2177,23 @@
   {
    "text": "Your nut and saddle have been holding those strings tight all week, {n}. Reward them with a song.",
    "date": "2026-12-27"
+  },
+  {
+   "text": "Arik Einstein sang “Sa Le'at”, drive slowly. Practise slowly too tonight, {n}: clean beats fast every time.",
+   "date": "2026-12-29"
+  },
+  {
+   "text": "Your B string and your E string stopped speaking to each other, {n}. One quick tune-up and they're back in harmony.",
+   "date": "2026-12-29"
+  },
+  {
+   "text": "Jimi Hendrix asked “Are You Experienced?”. Tonight's honest answer can be “getting there”, {n}. Pick up the guitar.",
+   "date": "2026-12-29"
+  },
+  {
+   "text": "Your fretboard has more than twenty frets, {n}. You've visited about five. Go sightseeing a little higher up the neck tonight.",
+   "date": "2026-12-29"
   }
  ],
- "jokesDate": "2026-12-27"
+ "jokesDate": "2026-12-29"
 }
