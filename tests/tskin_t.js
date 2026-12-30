@@ -9,7 +9,7 @@ const APP=`http://localhost:${srv.address().port}/index.html`;
 let fail=0;const ok=(c,m)=>{console.log((c?'ok  ':'FAIL')+' '+m);if(!c)fail++};
 const G=[{id:'g1',name:'Epiphone Les Paul Muse',brand:'Epiphone',model:'Les Paul Muse',type:'electric',specs:{}},{id:'g2',name:'Lava Me 3',brand:'Lava',model:'Me 3',type:'acoustic',specs:{}},
  {id:'g3',name:'Taylor 314ce',brand:'Taylor',model:'314ce',type:'electroacoustic',specs:{}},{id:'g4',name:'Fender Stratocaster',brand:'Fender',model:'Stratocaster',type:'electric',specs:{}},
- {id:'g5',name:'Yamaha C40',brand:'Yamaha',model:'C40',type:'classical',specs:{}}];
+ {id:'g5',name:'Yamaha C40',brand:'Yamaha',model:'C40',type:'classical',specs:{}},{id:'g6',name:'Enya Inspire Pro SD',brand:'Enya Music',model:'Inspire Pro SD',type:'electric',specs:{}}];
 (async()=>{const b=await chromium.launch({...(process.env.CHROMIUM?{executablePath:process.env.CHROMIUM}:{})});
  const ctx=await b.newContext({...devices['Pixel 7'],viewport:{width:360,height:740}});await ctx.route(/^https:\/\//,r=>r.abort());
  const p=await ctx.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));
@@ -28,6 +28,10 @@ const G=[{id:'g1',name:'Epiphone Les Paul Muse',brand:'Epiphone',model:'Les Paul
  const pos=await p.$$eval('#strings .peg',l=>l.map(e=>({i:+e.dataset.i,x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y})));
  const at=i=>pos.find(q=>q.i===i);ok(at(0).x<at(5).x&&Math.abs(at(0).y-at(5).y)<2&&at(2).y<at(0).y,'low E bottom-left, high E bottom-right, D at the top');
  await p.click('#strings .peg[data-i="3"]');ok(await p.$eval('#strings .peg.target',e=>e.dataset.i)==='3'&&await p.$eval('#strings .sline.on',e=>e.dataset.s)==='3','tapping G picks that string (its string glows)');
+ // an Enya smart guitar (Dec 2026): six keys in a line, every note on the bass side, low E nearest the nut
+ await pick('g6');L=await look();const pe=await p.$$eval('#strings .peg',l=>l.map(e=>({i:+e.dataset.i,x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y,l:e.classList.contains('l')})));
+ const ae=i=>pe.find(q=>q.i===i);ok(L.skin==='enya'&&/\benya\b/.test(L.hs)&&/^enya$/m.test(L.txt.split('|').join('\n'))&&L.pegs===6&&pe.every(q=>q.l)&&pe.every(q=>Math.abs(q.x-ae(0).x)<2)&&ae(0).y>ae(5).y,'Enya Inspire Pro SD: the enya look, “enya”, six notes in a line on one side, low E nearest the nut');
+ await p.click('#strings .peg[data-i="5"]');ok(await p.$eval('#strings .peg.target',e=>e.dataset.i)==='5','tapping high E on the Enya picks it');
  ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'no sideways scroll at 360 px');
  await p.screenshot({path:path.join(OUT,'tskin.png'),fullPage:true});
  ok(!errs.length,'no page errors '+JSON.stringify(errs));await ctx.close();

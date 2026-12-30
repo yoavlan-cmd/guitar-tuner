@@ -51,6 +51,7 @@ const SPEC_Q={
  elec:{label:'Pickup system',for:['electroacoustic'],opts:[['active','Preamp with battery'],['passive','Passive pickup (no battery)'],['unknown','Not sure']]},
  bridge:{label:'Bridge',for:['electric'],opts:[['fixed','Fixed bridge'],['vintage','Tremolo / whammy bar (Strat-style)'],['floyd','Locking tremolo (Floyd Rose / Edge)'],['bigsby','Bigsby vibrato'],['unknown','Not sure']]},
  pickups:{label:'Pickups',for:['electric'],opts:[['single','Single-coils'],['humbucker','Humbuckers'],['mixed','Mixed (e.g. H-S-S)'],['active','Active pickups (battery)'],['unknown','Not sure']]},
+ smart:{label:'Built-in speaker and effects (a smart guitar)',for:['acoustic','electroacoustic','electric'],opts:[['yes','Yes'],['no','No'],['unknown','Not sure']]},
  body:{label:'Body',for:['electric'],opts:[['solid','Solid body'],['semi','Semi-hollow / hollow'],['unknown','Not sure']]},
  ampkind:{label:'Amp type',for:['acamp','elamp'],opts:[['solid','Solid-state'],['tube','Tube (valve)'],['modeling','Modelling / digital'],['hybrid','Hybrid'],['unknown','Not sure']]},
  power:{label:'Power',for:['acamp','elamp'],opts:[['mains','Mains only'],['battery','Battery or rechargeable'],['unknown','Not sure']]}
@@ -255,10 +256,23 @@ function renderInstForm(){
   if(clean.photo&&!(instAll().find(x=>x.id===clean.id)||{}).photo){clean.photo='';l[l.findIndex(x=>x.id===clean.id)]=clean;instSave(l);$('iPhotoMsg').textContent='This phone’s storage is full, so the photo couldn’t be saved. The rest was saved.';instEdit=null;instOpen=clean.id;setTimeout(renderGear,2200);return}
   instEdit=null;instOpen=clean.id;renderGear();window.scrollTo({top:0})};
 }
+// a smart guitar (Dec 2026, the user's Enya Inspire Pro SD): its own speaker, amp models and effects, a battery and an app. The
+// type's general advice ("needs an amp…") doesn't fit it, so it gets its own. Said in My gear (specs.smart), or known by its model.
+const SMART_RE=/\benya\b.*\b(inspire|nova\s?go|nexg|cyber-?g|sonic|x[34]\s?pro.*smart)/i;
+const gearSmart=it=>!!it&&!/amp$/.test(it.type||'')&&((it.specs||{}).smart==='yes'||((it.specs||{}).smart!=='no'&&SMART_RE.test([it.brand,it.model,it.name].filter(Boolean).join(' '))));
+const SMART={
+ pros:['Plays out loud with no amp: amp models and effects come out of its own speaker.','Practise anywhere: pick it up and play, or plug in headphones for silent practice.','Records straight into a phone or computer over USB, without an audio interface.','A whole practice rig in one guitar: tuner, looper and drum machine built in.'],
+ cons:['Runs on a battery: the speaker and effects stop when it’s flat, so charge it before you play.','Heavier than most guitars: the battery, speaker and electronics add weight.','The small speaker is for practice: for a band or a room, use its line out into an amp or PA.','Much of it lives in the app: keep the app and the guitar’s software up to date.'],
+ use:['Start from a clean preset and add effects one at a time: it’s easy to lose your sound in a stack of effects.','Plugging a cable into the output or headphone jack usually switches off the speaker and changes to the line-out sounds.','Use the onboard tuner, or the tuner here, before every session.'],
+ care:['Charge it after playing and before long breaks; don’t leave the battery flat for weeks.','Keep it out of hot cars and direct sun: heat is bad for the battery and the electronics.','Close the app or switch the guitar off after playing, so the battery lasts.'],
+ repair:['It won’t charge, or the battery runs out much faster than before: contact the maker (smart guitars usually have a long warranty).','The speaker crackles or the touch controls stop responding after a software update: restart it, then check the app for a newer update.']};
 // advice for this guitar: the type's basics, adjusted by its specs and model
 function instAdvice(it){
  const g=GEAR[it.type],sp=it.specs||{},m=matchModel(it.brand,it.model,it.type);
  const pros=[...g.pros],cons=[...g.cons],use=[...g.use],care=[...g.care],repair=[...g.repair];let clean=g.clean.map(x=>[...x]);
+ // a smart guitar: its own strengths and limits, and nothing about needing an amp
+ if(gearSmart(it)){pros.splice(0,pros.length,...(it.type==='electric'?[g.pros[0]]:[]),...SMART.pros);cons.splice(0,cons.length,...SMART.cons);
+  const ampLine=t=>/\bamp\b|standby/i.test(t);for(const L of [use,care])for(let i=L.length-1;i>=0;i--)if(ampLine(L[i]))L.splice(i,1);use.push(...SMART.use);care.push(...SMART.care);repair.push(...SMART.repair)}
  if(g.amp){
   if(sp.ampkind==='tube'){pros.push('Tube warmth: rich, touch-sensitive tone that responds to how hard you play.');use.push('Switch on with standby engaged (if it has one), wait about a minute, then switch standby off.');care.push('Tubes wear out: have them checked about once a year if you play a lot, and replace power tubes as a matched set.');repair.push('One tube glowing much brighter than the others, or a tube that doesn’t glow at all.')}
   if(sp.ampkind==='solid')pros.push('Solid-state: light, reliable and maintenance-free. No tubes to replace.');
