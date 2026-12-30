@@ -1,0 +1,29 @@
+/* ===== Gear set up for you, from your private GitHub repository (Dec 2026): it lands in My gear by itself ===== */
+// The user (Dec 2026): "I have bought a new guitar. Add it to my gear now and not via the UI." My gear lives on the phone only, so a
+// piece of gear prepared outside the app (its details, the controls and care from its manual, its photos) is put in the private
+// repository Guitaring already uses (the GitHub connection of Band breakdown), as inbox/gear/<id>.json on its branch "learn". When
+// Guitaring opens (and when it comes back to the front, at most every 10 minutes) each new file is added to My gear once. One you
+// remove later doesn't come back: the ids added are remembered (gearInbox). Nothing is written to GitHub.
+// The file: {v:1, item:{…an instrument as My gear keeps it, its main photo as a data URL…}, photos:[{id, data}]} (more photos go to
+// the phone's database, as when you add them yourself).
+const GI_DIR='inbox/gear';let giAt=0,giBusy=null;
+async function giAdd(j){const it=j&&j.item;if(!it||!it.id||!it.name||!GEAR[it.type])return false;const l=instAll();if(l.some(x=>x.id===it.id))return false;
+ const photos=[];for(const p of (Array.isArray(j.photos)?j.photos:[]).slice(0,8)){if(!p||!/^g[\w-]{2,40}$/.test(p.id||'')||!/^data:image\/(jpeg|png|webp);base64,/.test(p.data||''))continue;
+  try{await mxPut('gearphoto:'+p.id,p.data);GP.set(p.id,p.data);photos.push({id:p.id,at:p.at||Date.now()})}catch(e){}}
+ const clean={...it,photo:/^data:image\//.test(it.photo||'')?it.photo:'',added:it.added||Date.now(),...(photos.length?{photos}:{})};
+ if(clean.cover&&clean.cover!=='main'&&!photos.some(p=>p.id===clean.cover))delete clean.cover;
+ l.push(clean);instSave(l);if(!instAll().some(x=>x.id===clean.id)){delete clean.photo;instSave(instAll().concat(clean))}// the phone's storage full: without the main photo
+ return instAll().some(x=>x.id===clean.id)}
+async function giFetch(force){const cfg=mxGh();if(!cfg||giBusy)return giBusy||0;if(!force&&Date.now()-giAt<6e5)return 0;giAt=Date.now();
+ giBusy=(async()=>{let list=null;try{list=await gh('/contents/'+GI_DIR+'?ref='+LS_BR,{ok404:true},cfg)}catch(e){return 0}if(!Array.isArray(list))return 0;
+  const done=new Set(store.get('gearInbox',[])||[]),added=[];
+  for(const f of list.filter(x=>x&&x.type==='file'&&/\.json$/i.test(x.name||''))){const id=f.name.replace(/\.json$/i,'');if(done.has(id))continue;
+   try{const r=await gh('/contents/'+GI_DIR+'/'+encodeURIComponent(f.name)+'?ref='+LS_BR,{raw:true},cfg);const j=JSON.parse(await r.text());
+    if(await giAdd(j))added.push(j.item);done.add(id);store.set('gearInbox',[...done])}catch(e){}}
+  if(added.length){try{renderGear()}catch(e){}try{renderHome()}catch(e){}
+   toast(`Added to My gear: ${added.map(x=>`<b dir="auto">${esc(x.name)}</b>`).join(', ')}. <button type="button" class="tlink" id="giOpen">Open it</button>`,'ok');
+   const b=$('giOpen');if(b)b.onclick=()=>{const t=$('toast');if(t)t.hidden=true;instOpen=added[0].id;goSec('gear')}}
+  return added.length})().finally(()=>{giBusy=null});return giBusy}
+setTimeout(()=>giFetch(true),window.__lsMs!=null?window.__lsMs:6000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)giFetch()});
+window.__gi={fetch:()=>giFetch(true),add:j=>giAdd(j)};// test hooks
