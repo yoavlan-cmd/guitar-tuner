@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-29T03:54:47Z",
- "date": "2026-12-29",
+ "at": "2026-12-30T03:54:42Z",
+ "date": "2026-12-30",
  "index": {
   "artists": [
    "Amir dadon",
@@ -68,7 +68,6 @@
     "t": "חלל",
     "ch": [
      "Bmaj7",
-     "E",
      "Abm",
      "Emaj7",
      "F#",
@@ -163,7 +162,8 @@
      "Cm",
      "Gm",
      "Ab",
-     "Dbm"
+     "Dbm",
+     "Am"
     ]
    },
    {
@@ -239,12 +239,9 @@
      "F#m",
      "C#m",
      "G#m",
-     "A",
-     "E",
      "Bm",
      "F#m7",
-     "F#m6",
-     "D"
+     "F#m6"
     ]
    },
    {
@@ -273,7 +270,8 @@
      "E",
      "G",
      "D4",
-     "G/F#"
+     "G/F#",
+     "Em"
     ],
     "capo": 2
    },
@@ -301,6 +299,7 @@
     "a": "RHCP",
     "t": "My friends",
     "ch": [
+     "D",
      "Dsus2",
      "Dm7",
      "Dm7/F",
@@ -309,7 +308,6 @@
      "Asus2",
      "F#add9",
      "A",
-     "D",
      "Asus2/B",
      "A/B",
      "F#add9/B",
@@ -317,225 +315,187 @@
      "C",
      "D/F#",
      "F"
-    ]
+    ],
+    "tuning": "Drop D"
    }
   ]
  },
- "level": "Confident with open and barre chords in many keys, comfortable with capo, slash chords and Drop D; ready for richer voicings and smoother changes.",
+ "level": "Comfortable intermediate: barre chords in flat keys, maj7 and sus colours, slash chords, capo and Drop D are all already in your sheets.",
  "suggestions": [
   {
-   "title": "לב שלם",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock ballad",
+   "title": "רכבת לילה",
+   "artist": "משינה",
+   "style": "Israeli rock",
    "difficulty": 3,
    "chords": [
-    "Dm",
+    "Bb",
+    "A"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A Mashina classic built on a driving rhythm part; great for tight, steady strumming on a barre chord."
+  },
+  {
+   "title": "אדם בתוך עצמו",
+   "artist": "שלום חנוך",
+   "style": "Israeli rock ballad",
+   "difficulty": 4,
+   "chords": [
+    "E",
+    "A",
+    "D",
+    "Dmaj7",
+    "Amaj7",
+    "Bm7",
+    "F#m",
+    "C#m7",
+    "G#m7",
+    "Dm7",
+    "D#m7b5",
+    "F#7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up: rich maj7 and m7 voicings plus a m7b5 chord, close to the colours you already use."
+  },
+  {
+   "title": "גוליית",
+   "artist": "כוורת",
+   "style": "Israeli classic rock",
+   "difficulty": 3,
+   "chords": [
+    "A7",
+    "Em",
+    "Bm",
+    "D",
+    "A",
+    "E",
+    "Bm7",
+    "F#",
+    "Em7",
+    "Bb",
     "Gm",
-    "Eb",
-    "Cm",
+    "G"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A fun sing-along with quick changes and a few surprise key shifts to keep your fretting hand busy."
+  },
+  {
+   "title": "הזיות",
+   "artist": "ברי סחרוף",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "Gm",
     "F",
+    "Cm",
+    "Eb",
+    "Fm",
+    "Bbm7b5",
+    "C#",
     "C"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Another Berry song in a flat key like the ones you play; good practice for Eb and Cm barres."
+   "why": "From an artist you already play; flat-key barre chords like your Amir Dadon sheets, plus one m7b5."
   },
   {
-   "title": "כל יום מחדש",
-   "artist": "התקווה 6",
-   "style": "Israeli pop rock",
-   "difficulty": 2,
+   "title": "האיש שראה הכל",
+   "artist": "רוקפור",
+   "style": "Israeli alt-rock",
+   "difficulty": 3,
    "chords": [
-    "Bb",
-    "C",
+    "A",
     "Dm",
-    "F",
-    "Gm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy sing-along from an artist you already have; works on the Bb–C–Dm change."
-  },
-  {
-   "title": "אקדח",
-   "artist": "אביתר בנאי",
-   "style": "Israeli rock",
-   "difficulty": 4,
-   "chords": [
-    "Gm",
-    "F",
-    "Eb",
-    "Cm",
-    "C#dim",
-    "D",
-    "Bb",
-    "Bb/A",
     "G",
-    "Em"
+    "F",
+    "C",
+    "C7",
+    "Bb",
+    "Ab"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A step up from an artist you like: adds a diminished passing chord and a moving bass line."
+   "why": "More Rockfour after Ha'Kaas: familiar chords with a moody Ab and Bb move."
   },
   {
-   "title": "ניסים",
+   "title": "בתי קפה",
    "artist": "עברי לידר",
    "style": "Israeli pop",
-   "difficulty": 4,
-   "chords": [
-    "Bb9",
-    "Fm",
-    "C7",
-    "Ddim",
-    "C#",
-    "Bbm",
-    "Gm",
-    "B",
-    "Bb",
-    "C"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Richer chord colours (9th, sus and dim) in the flat keys you already handle."
-  },
-  {
-   "title": "גם זה יעבור",
-   "artist": "טונה",
-   "style": "Israeli hip hop",
-   "difficulty": 1,
-   "chords": [
-    "Em",
-    "Am"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy two-chord Tuna song to focus on groove and strumming rhythm."
-  },
-  {
-   "title": "יה",
-   "artist": "מוש בן ארי",
-   "style": "Israeli reggae",
-   "difficulty": 3,
-   "chords": [
-    "Abm",
-    "C#m",
-    "F#"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A new artist close to your taste; three barre chords and an offbeat reggae strum."
-  },
-  {
-   "title": "Minority",
-   "artist": "Green Day",
-   "style": "Punk rock",
-   "difficulty": 2,
-   "chords": [
-    "C",
-    "G",
-    "Fmaj7",
-    "F"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Fast, fun Green Day strummer; good for quick, clean changes at tempo."
-  },
-  {
-   "title": "Everybody Hurts",
-   "artist": "R.E.M.",
-   "style": "Alternative rock ballad",
    "difficulty": 2,
    "chords": [
     "D",
-    "G"
+    "Gmaj7",
+    "F#m7",
+    "Bm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A new band in your style; practises steady arpeggio picking in 6/8."
+   "why": "An easier, relaxed pick from an artist in your folder; four chords and a pretty Gmaj7."
   },
   {
-   "title": "Island in the Sun",
-   "artist": "Weezer",
-   "style": "Alternative rock",
-   "difficulty": 1,
-   "chords": [
-    "Em",
-    "Am",
-    "D",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A relaxed, easy four-chord song in the Jack Johnson mood, great for relaxed strumming."
-  },
-  {
-   "title": "Cast No Shadow",
-   "artist": "Oasis",
-   "style": "Britpop",
+   "title": "Fast Car",
+   "artist": "Tracy Chapman",
+   "style": "Folk",
    "difficulty": 3,
    "chords": [
-    "A7sus4",
+    "Cmaj7",
     "G",
     "Em7",
-    "Dsus4",
-    "Cadd9"
+    "Dadd11",
+    "C",
+    "Em",
+    "D"
+   ],
+   "capo": 2,
+   "tuning": "Standard",
+   "why": "You already have her in your folder; the famous fingerpicked riff is a great new right-hand technique."
+  },
+  {
+   "title": "Lithium",
+   "artist": "Nirvana",
+   "style": "Grunge",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Fills your empty Nirvana folder; practises fast power-chord shifts and quiet-to-loud dynamics."
+  },
+  {
+   "title": "Everlong",
+   "artist": "Foo Fighters",
+   "style": "Alternative rock",
+   "difficulty": 3,
+   "chords": [
+    "Fsus2/E",
+    "Cmaj7",
+    "Asus2",
+    "G",
+    "Am"
+   ],
+   "capo": 2,
+   "tuning": "Standard",
+   "why": "After My Hero, the acoustic Everlong adds open sus2 shapes and a steady eighth-note strum."
+  },
+  {
+   "title": "Upside Down",
+   "artist": "Jack Johnson",
+   "style": "Acoustic pop",
+   "difficulty": 2,
+   "chords": [
+    "E",
+    "F#m",
+    "A",
+    "B",
+    "G#m"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Builds on Wonderwall's shapes with ringing sus chords and a drone feel."
+   "why": "An easy, upbeat one from an artist you play; good for a relaxed muted-strum groove."
   }
  ],
  "history": [
-  {
-   "title": "סרט ערבי",
-   "artist": "טונה",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "כל יום מחדש",
-   "artist": "התקווה 6",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "חבל שאת לא",
-   "artist": "ברי סחרוף",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "תחזור תחזור",
-   "artist": "משינה",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "זרעי קיץ",
-   "artist": "מאיר אריאל",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "עד האהבה",
-   "artist": "אביתר בנאי",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "About a Girl",
-   "artist": "Nirvana",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Fake Plastic Trees",
-   "artist": "Radiohead",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "The Scientist",
-   "artist": "Coldplay",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "These Days",
-   "artist": "Foo Fighters",
-   "date": "2026-12-10"
-  },
   {
    "title": "ואולי",
    "artist": "עברי לידר",
@@ -1485,6 +1445,56 @@
    "title": "Cast No Shadow",
    "artist": "Oasis",
    "date": "2026-12-29"
+  },
+  {
+   "title": "רכבת לילה",
+   "artist": "משינה",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "אדם בתוך עצמו",
+   "artist": "שלום חנוך",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "גוליית",
+   "artist": "כוורת",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "הזיות",
+   "artist": "ברי סחרוף",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "האיש שראה הכל",
+   "artist": "רוקפור",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "בתי קפה",
+   "artist": "עברי לידר",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Fast Car",
+   "artist": "Tracy Chapman",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Lithium",
+   "artist": "Nirvana",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Everlong",
+   "artist": "Foo Fighters",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Upside Down",
+   "artist": "Jack Johnson",
+   "date": "2026-12-30"
   }
  ],
  "sheets": [
