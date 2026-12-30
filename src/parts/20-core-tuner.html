@@ -82,7 +82,7 @@ function renderTunings(){
    that string, tap it again for automatic */
 const SUP={1:'¹',2:'²',3:'³',4:'⁴',5:'⁵',6:'⁶'};
 function renderStrings(){const G=tsGeo(),A=tsArt();
- const peg=i=>{const m=tuning.n[i],sn=6-i,on=i===target,[x,y]=G.label(i),cls=`str peg ${i<3?'l':'r'} up${on?' target':''}${i===locked?' locked':''}${done.has(i)?' tuned':''}`;
+ const peg=i=>{const m=tuning.n[i],sn=6-i,on=i===target,[x,y]=G.label(i),cls=`str peg ${G.inline||i<3?'l':'r'} up${on?' target':''}${i===locked?' locked':''}${done.has(i)?' tuned':''}`;
   return `<button type="button" class="${cls}" data-i="${i}" style="left:${(x/G.W*100).toFixed(2)}%;top:${(y/G.H*100).toFixed(2)}%" aria-pressed="${on}" aria-label="String ${sn}, ${nm(m)}${oc(m)}${i===locked?', locked':''}${done.has(i)?', in tune':''}"><b>${nm(m)}<sup>${SUP[sn]}</sup></b><i class="ok" aria-hidden="true">✓</i><span class="turn" aria-hidden="true"></span></button>`};
  const strLine=i=>{const [px,py]=G.post(i),nx=G.nutX(i);return `<path class="sline${i===target?' on':''}${done.has(i)?' fin':''}" data-s="${i}" d="M${px} ${py} L${nx} ${G.nutY} L${nx} ${G.H}"/>`};
  const I=[0,1,2,3,4,5];

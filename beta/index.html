@@ -1391,6 +1391,10 @@ body.hasbar .mkpill{bottom:calc(var(--bnh) + 96px + env(safe-area-inset-bottom,0
 #paneTune .tskey{fill:url(#tsChrome);stroke:#4A4F55;stroke-width:1}#paneTune .tskeyhi{fill:#fff;opacity:.75}
 #paneTune .hs.lava .tskey{fill:#1E1F21;stroke:#0E0F10}#paneTune .hs.lava .tsshaft{fill:#2A2B2D}#paneTune .hs.lava .tspost{fill:#9A9EA4}
 #paneTune .hs.wood .tskey,#paneTune .hs.gloss .tskey{fill:url(#tsChrome)}
+/* enya: gold keys and posts, carbon board, the brand in small letters; meter in gloss black with a teal ring (its touch-button light) */
+#paneTune .hs.enya .tskey,#paneTune .hs.enya .tspost{fill:url(#tsGold);stroke:#7A5A1E}#paneTune .hs.enya .tswasher{fill:#8E6B25;stroke:#4E3A12}#paneTune .hs.enya .tsshaft{fill:#B08A3C}
+#paneTune .hs.enya .tsboard{fill:#121212}#paneTune .tsbrand.enya{fill:#E9E2CF;font:italic 600 26px var(--display);letter-spacing:.04em}
+#paneTune[data-skin=enya] .screen{background:radial-gradient(120% 80% at 50% 0%,rgba(255,255,255,.08),rgba(255,255,255,0) 55%),radial-gradient(circle at 20% 30%,rgba(233,200,120,.22) 0 1px,transparent 1.5px) 0 0/23px 19px,radial-gradient(circle at 70% 60%,rgba(233,200,120,.16) 0 1px,transparent 1.5px) 0 0/31px 27px,#0D0D0E;border:2px solid #2EE6DE;box-shadow:0 0 0 1px rgba(46,230,222,.35),0 0 18px rgba(46,230,222,.28),inset 0 0 22px rgba(46,230,222,.08)}
 #paneTune .sline{stroke:#C9CDD2;stroke-width:1.5;opacity:.85}
 #paneTune .hs.lava .sline{stroke:#C88E55}#paneTune .hs.wood .sline{stroke:#D0A462}
 #paneTune .sline.on{stroke:var(--ts-ok);stroke-width:3;opacity:1;filter:drop-shadow(0 0 4px var(--ts-ok))}
@@ -2209,7 +2213,7 @@ function renderTunings(){
    that string, tap it again for automatic */
 const SUP={1:'¹',2:'²',3:'³',4:'⁴',5:'⁵',6:'⁶'};
 function renderStrings(){const G=tsGeo(),A=tsArt();
- const peg=i=>{const m=tuning.n[i],sn=6-i,on=i===target,[x,y]=G.label(i),cls=`str peg ${i<3?'l':'r'} up${on?' target':''}${i===locked?' locked':''}${done.has(i)?' tuned':''}`;
+ const peg=i=>{const m=tuning.n[i],sn=6-i,on=i===target,[x,y]=G.label(i),cls=`str peg ${G.inline||i<3?'l':'r'} up${on?' target':''}${i===locked?' locked':''}${done.has(i)?' tuned':''}`;
   return `<button type="button" class="${cls}" data-i="${i}" style="left:${(x/G.W*100).toFixed(2)}%;top:${(y/G.H*100).toFixed(2)}%" aria-pressed="${on}" aria-label="String ${sn}, ${nm(m)}${oc(m)}${i===locked?', locked':''}${done.has(i)?', in tune':''}"><b>${nm(m)}<sup>${SUP[sn]}</sup></b><i class="ok" aria-hidden="true">✓</i><span class="turn" aria-hidden="true"></span></button>`};
  const strLine=i=>{const [px,py]=G.post(i),nx=G.nutX(i);return `<path class="sline${i===target?' on':''}${done.has(i)?' fin':''}" data-s="${i}" d="M${px} ${py} L${nx} ${G.nutY} L${nx} ${G.H}"/>`};
  const I=[0,1,2,3,4,5];
@@ -2477,6 +2481,9 @@ $('listen').onclick=()=>listening?stopListening():startListening();
 //  lava  – a Lava guitar: one-piece matte space-gray headstock, debossed name, slate keys; meter: matte brushed gray, slate dial
 //  wood  – any acoustic / classical: natural mahogany grain, white brand, black truss plate, nickel keys, ivory nut (a Taylor
 //          gets the crown notch); meter: mahogany ring, warm bronze dial, amber markers
+//  enya  – an Enya smart guitar (Dec 2026, the user's Inspire Pro SD): six keys in a line on the bass side (the strings fan out to them),
+//          gloss black with gold flecks, gold keys, a carbon nut, the brand in small letters; meter: gloss black with a teal ring
+//          like the guitar's own touch-button light
 //  gloss – any other electric: gloss black headstock with the brand, nickel keys; meter like lp
 // Brand names are written as plain text from your own entry (no logo artwork). Strings glow #00CC7A when in tune.
 // Functions only (no top-level const): renderStrings in 20-core-tuner can run before this part's statements.
@@ -2486,22 +2493,27 @@ function tsKind(){let g=null;try{g=curGtr()}catch(e){}
  if(/\blava\b/i.test(all))return {id:'lava',text:/lava\s*me/i.test(all)?'LAVA ME':(brand||'LAVA').toUpperCase()};
  if(/les\s?paul|\blp\b/i.test(all)||(/gibson|epiphone/i.test(all)&&t==='electric'&&!/\bsg\b|\bes-?\d/i.test(all))){
   const cover=model.replace(/les\s?paul|\blp\b/ig,'').trim().split(/\s+/)[0]||'';return {id:'lp',brand:/epiphone/i.test(all)?'Epiphone':/gibson/i.test(all)?'Gibson':brand,sig:'Les Paul',cover}}
+ if(/\benya\b/i.test(all))return {id:'enya',brand:(brand||'Enya').toLowerCase().replace(/\s*music$/,'')};
  if(t==='electric')return {id:'gloss',brand};
  return {id:'wood',brand,crown:/taylor/i.test(all)}}
 // the headstock seen from the front, nut at the bottom; i=0 is the low string (string 6): low E bottom-left … high E bottom-right
-function tsGeo(){const L=126,R=234,Y=[222,160,98];
+function tsGeo(){let k=null;try{k=tsKind()}catch(e){}
+ // six in a line (enya): string 6's key nearest the nut, string 1's at the tip; every note label on the bass side
+ if(k&&k.id==='enya'){const P=i=>[146-5*i,266-44*i];return {W:360,H:350,nutY:300,inline:true,post:P,key:i=>[P(i)[0]-40,P(i)[1]],label:i=>[34,P(i)[1]],nutX:i=>152+i*11.2}}
+ const L=126,R=234,Y=[222,160,98];
  return {W:360,H:350,nutY:300,post:i=>i<3?[L,Y[i]]:[R,Y[5-i]],key:i=>i<3?[84,Y[i]]:[276,Y[5-i]],label:i=>i<3?[34,Y[i]]:[326,Y[5-i]],nutX:i=>152+i*11.2}}
 function tsShape(k){
  if(k.id==='lp')return 'M145 300 C138 262 110 228 104 178 C98 128 94 76 100 36 Q102 18 122 20 C142 23 164 26 180 40 C196 26 218 23 238 20 Q258 18 260 36 C266 76 262 128 256 178 C250 228 222 262 215 300 Z';
+ if(k.id==='enya')return 'M146 300 C140 284 112 276 100 256 L86 66 Q84 36 110 28 L236 8 Q262 4 254 30 L226 108 C214 150 212 240 214 300 Z';
  if(k.id==='lava')return 'M148 300 C142 256 112 222 108 168 C104 116 106 66 120 40 C138 10 222 10 240 40 C254 66 256 116 252 168 C248 222 218 256 212 300 Z';
  if(k.id==='wood'&&k.crown)return 'M145 300 C140 262 110 226 106 176 L102 44 Q102 24 122 22 L166 20 L180 38 L194 20 L238 22 Q258 24 258 44 L254 176 C250 226 220 262 215 300 Z';
  return 'M145 300 C140 262 110 226 106 176 L102 50 Q102 22 130 21 L230 21 Q258 22 258 50 L254 176 C250 226 220 262 215 300 Z'}
 function tsArt(){const k=tsKind(),G=tsGeo(),sh=tsShape(k),e=s=>esc(String(s||''));
- const fin={lp:'url(#tsLp)',lava:'url(#tsLava)',wood:'url(#tsWood)',gloss:'url(#tsLp)'}[k.id];
+ const fin={lp:'url(#tsLp)',lava:'url(#tsLava)',wood:'url(#tsWood)',gloss:'url(#tsLp)',enya:'url(#tsLp)'}[k.id];
  const keyShape=(x,y,left)=>k.id==='lava'?`<rect class="tskey" x="${x-13}" y="${y-7}" width="26" height="14" rx="6"/>`
   :k.id==='lp'?`<path class="tskey" d="M${x} ${y-10} L${x+(left?-12:12)} ${y-7} L${x+(left?-12:12)} ${y+7} L${x} ${y+10} Q${x+(left?6:-6)} ${y} ${x} ${y-10} Z"/><ellipse class="tskeyhi" cx="${x+(left?-4:4)}" cy="${y-3}" rx="3" ry="2"/>`
   :`<ellipse class="tskey" cx="${x}" cy="${y}" rx="12" ry="10"/><ellipse class="tskeyhi" cx="${x+(left?-3:3)}" cy="${y-3.5}" rx="4" ry="2.4"/>`;
- let hw='';for(let i=0;i<6;i++){const [px,py]=G.post(i),[kx,ky]=G.key(i),left=i<3;
+ let hw='';for(let i=0;i<6;i++){const [px,py]=G.post(i),[kx,ky]=G.key(i),left=G.inline||i<3;
   hw+=`<rect class="tsshaft" x="${Math.min(px,kx)}" y="${py-2.5}" width="${Math.abs(px-kx)}" height="5" rx="2"/>${keyShape(kx,ky,left)}`+
    (k.id==='lava'?`<circle class="tspost" cx="${px}" cy="${py}" r="5.5"/>`:`<circle class="tswasher" cx="${px}" cy="${py}" r="10"/><circle class="tspost" cx="${px}" cy="${py}" r="6.5"/>`)}
  // branding (plain text from your gear entry) and the truss-rod cover
@@ -2512,6 +2524,7 @@ function tsArt(){const k=tsKind(),G=tsGeo(),sh=tsShape(k),e=s=>esc(String(s||'')
  else if(k.id==='lava')brand=`<text class="tsdeboss hi" x="180" y="${70+1.2}" text-anchor="middle">${e(k.text)}</text><text class="tsdeboss" x="180" y="70" text-anchor="middle">${e(k.text)}</text>`;
  else if(k.id==='wood')brand=`${k.brand?`<text class="tsbrand wood" x="180" y="78" text-anchor="middle">${e(k.brand)}</text>`:''}
   <path class="tsplate" d="M166 296 L166 270 Q166 252 180 248 Q194 252 194 270 L194 296 Z"/><circle class="tsscrew" cx="180" cy="258" r="2.4"/><circle class="tsscrew" cx="180" cy="288" r="2.4"/>`;
+ else if(k.id==='enya')brand=k.brand?`<text class="tsbrand enya" x="200" y="150" text-anchor="middle" transform="rotate(-76 200 150)">${e(k.brand)}</text>`:'';
  else brand=k.brand?`<text class="tsbrand gloss" x="180" y="72" text-anchor="middle">${e(k.brand)}</text>`:'';
  return {k,svg:`<defs>
   <clipPath id="tsClip"><path d="${sh}"/></clipPath>
@@ -2521,13 +2534,13 @@ function tsArt(){const k=tsKind(),G=tsGeo(),sh=tsShape(k),e=s=>esc(String(s||'')
   <linearGradient id="tsChrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAFBFC"/><stop offset=".45" stop-color="#9EA4AC"/><stop offset=".55" stop-color="#6E747C"/><stop offset="1" stop-color="#D9DDE2"/></linearGradient>
   <linearGradient id="tsGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E2A0"/><stop offset=".5" stop-color="#C9A04A"/><stop offset="1" stop-color="#8E6B25"/></linearGradient>
   <linearGradient id="tsSilver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#B9BEC5"/><stop offset="1" stop-color="#E6E9ED"/></linearGradient>
-  <linearGradient id="tsNut" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${k.id==='lava'?'#3A3A3A':'#F1EDE2'}"/><stop offset="1" stop-color="${k.id==='lava'?'#232323':'#C9C2B1'}"/></linearGradient>
+  <linearGradient id="tsNut" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${k.id==='lava'||k.id==='enya'?'#3A3A3A':'#F1EDE2'}"/><stop offset="1" stop-color="${k.id==='lava'||k.id==='enya'?'#232323':'#C9C2B1'}"/></linearGradient>
   <filter id="tsGrain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="${k.id==='wood'?'0.006 0.16':'0.9'}" numOctaves="3" seed="7"/>
-   <feColorMatrix values="${k.id==='wood'?'0 0 0 0 0.16  0 0 0 0 0.07  0 0 0 0 0.03  0 0 0 2.2 -0.7':'0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.52  0 0 0 0.35 0'}"/></filter>
+   <feColorMatrix values="${k.id==='wood'?'0 0 0 0 0.16  0 0 0 0 0.07  0 0 0 0 0.03  0 0 0 2.2 -0.7':k.id==='enya'?'0 0 0 0 0.93  0 0 0 0 0.76  0 0 0 0 0.36  0 0 0 9 -6.6':'0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.52  0 0 0 0.35 0'}"/></filter>
  </defs>
  <path class="tsshadow" d="${sh}" transform="translate(0 6)"/>
- <g clip-path="url(#tsClip)"><rect x="0" y="0" width="360" height="300" fill="${fin}"/>${k.id==='wood'||k.id==='lava'?`<rect x="0" y="0" width="360" height="300" filter="url(#tsGrain)" opacity="${k.id==='wood'?.85:.5}"/>`:''}
-  ${k.id==='lp'||k.id==='gloss'?'<path class="tsgloss" d="M90 0 L170 0 L80 300 L0 300 Z"/>':''}</g>
+ <g clip-path="url(#tsClip)"><rect x="0" y="0" width="360" height="300" fill="${fin}"/>${k.id==='wood'||k.id==='lava'||k.id==='enya'?`<rect x="0" y="0" width="360" height="300" filter="url(#tsGrain)" opacity="${k.id==='wood'?.85:k.id==='enya'?.9:.5}"/>`:''}
+  ${k.id==='lp'||k.id==='gloss'||k.id==='enya'?'<path class="tsgloss" d="M90 0 L170 0 L80 300 L0 300 Z"/>':''}</g>
  <path class="tsedge ${k.id}" d="${sh}"/>
  ${brand}
  <rect class="tsboard" x="143" y="304" width="74" height="46"/><line class="tsfret" x1="143" y1="336" x2="217" y2="336"/>
@@ -6270,6 +6283,7 @@ const SPEC_Q={
  elec:{label:'Pickup system',for:['electroacoustic'],opts:[['active','Preamp with battery'],['passive','Passive pickup (no battery)'],['unknown','Not sure']]},
  bridge:{label:'Bridge',for:['electric'],opts:[['fixed','Fixed bridge'],['vintage','Tremolo / whammy bar (Strat-style)'],['floyd','Locking tremolo (Floyd Rose / Edge)'],['bigsby','Bigsby vibrato'],['unknown','Not sure']]},
  pickups:{label:'Pickups',for:['electric'],opts:[['single','Single-coils'],['humbucker','Humbuckers'],['mixed','Mixed (e.g. H-S-S)'],['active','Active pickups (battery)'],['unknown','Not sure']]},
+ smart:{label:'Built-in speaker and effects (a smart guitar)',for:['acoustic','electroacoustic','electric'],opts:[['yes','Yes'],['no','No'],['unknown','Not sure']]},
  body:{label:'Body',for:['electric'],opts:[['solid','Solid body'],['semi','Semi-hollow / hollow'],['unknown','Not sure']]},
  ampkind:{label:'Amp type',for:['acamp','elamp'],opts:[['solid','Solid-state'],['tube','Tube (valve)'],['modeling','Modelling / digital'],['hybrid','Hybrid'],['unknown','Not sure']]},
  power:{label:'Power',for:['acamp','elamp'],opts:[['mains','Mains only'],['battery','Battery or rechargeable'],['unknown','Not sure']]}
@@ -6474,10 +6488,23 @@ function renderInstForm(){
   if(clean.photo&&!(instAll().find(x=>x.id===clean.id)||{}).photo){clean.photo='';l[l.findIndex(x=>x.id===clean.id)]=clean;instSave(l);$('iPhotoMsg').textContent='This phone’s storage is full, so the photo couldn’t be saved. The rest was saved.';instEdit=null;instOpen=clean.id;setTimeout(renderGear,2200);return}
   instEdit=null;instOpen=clean.id;renderGear();window.scrollTo({top:0})};
 }
+// a smart guitar (Dec 2026, the user's Enya Inspire Pro SD): its own speaker, amp models and effects, a battery and an app. The
+// type's general advice ("needs an amp…") doesn't fit it, so it gets its own. Said in My gear (specs.smart), or known by its model.
+const SMART_RE=/\benya\b.*\b(inspire|nova\s?go|nexg|cyber-?g|sonic|x[34]\s?pro.*smart)/i;
+const gearSmart=it=>!!it&&!/amp$/.test(it.type||'')&&((it.specs||{}).smart==='yes'||((it.specs||{}).smart!=='no'&&SMART_RE.test([it.brand,it.model,it.name].filter(Boolean).join(' '))));
+const SMART={
+ pros:['Plays out loud with no amp: amp models and effects come out of its own speaker.','Practise anywhere: pick it up and play, or plug in headphones for silent practice.','Records straight into a phone or computer over USB, without an audio interface.','A whole practice rig in one guitar: tuner, looper and drum machine built in.'],
+ cons:['Runs on a battery: the speaker and effects stop when it’s flat, so charge it before you play.','Heavier than most guitars: the battery, speaker and electronics add weight.','The small speaker is for practice: for a band or a room, use its line out into an amp or PA.','Much of it lives in the app: keep the app and the guitar’s software up to date.'],
+ use:['Start from a clean preset and add effects one at a time: it’s easy to lose your sound in a stack of effects.','Plugging a cable into the output or headphone jack usually switches off the speaker and changes to the line-out sounds.','Use the onboard tuner, or the tuner here, before every session.'],
+ care:['Charge it after playing and before long breaks; don’t leave the battery flat for weeks.','Keep it out of hot cars and direct sun: heat is bad for the battery and the electronics.','Close the app or switch the guitar off after playing, so the battery lasts.'],
+ repair:['It won’t charge, or the battery runs out much faster than before: contact the maker (smart guitars usually have a long warranty).','The speaker crackles or the touch controls stop responding after a software update: restart it, then check the app for a newer update.']};
 // advice for this guitar: the type's basics, adjusted by its specs and model
 function instAdvice(it){
  const g=GEAR[it.type],sp=it.specs||{},m=matchModel(it.brand,it.model,it.type);
  const pros=[...g.pros],cons=[...g.cons],use=[...g.use],care=[...g.care],repair=[...g.repair];let clean=g.clean.map(x=>[...x]);
+ // a smart guitar: its own strengths and limits, and nothing about needing an amp
+ if(gearSmart(it)){pros.splice(0,pros.length,...(it.type==='electric'?[g.pros[0]]:[]),...SMART.pros);cons.splice(0,cons.length,...SMART.cons);
+  const ampLine=t=>/\bamp\b|standby/i.test(t);for(const L of [use,care])for(let i=L.length-1;i>=0;i--)if(ampLine(L[i]))L.splice(i,1);use.push(...SMART.use);care.push(...SMART.care);repair.push(...SMART.repair)}
  if(g.amp){
   if(sp.ampkind==='tube'){pros.push('Tube warmth: rich, touch-sensitive tone that responds to how hard you play.');use.push('Switch on with standby engaged (if it has one), wait about a minute, then switch standby off.');care.push('Tubes wear out: have them checked about once a year if you play a lot, and replace power tubes as a matched set.');repair.push('One tube glowing much brighter than the others, or a tube that doesn’t glow at all.')}
   if(sp.ampkind==='solid')pros.push('Solid-state: light, reliable and maintenance-free. No tubes to replace.');
