@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-30T03:54:42Z",
- "date": "2026-12-30",
+ "at": "2026-12-31T03:55:27Z",
+ "date": "2026-12-31",
  "index": {
   "artists": [
    "Amir dadon",
@@ -68,6 +68,7 @@
     "t": "חלל",
     "ch": [
      "Bmaj7",
+     "E",
      "Abm",
      "Emaj7",
      "F#",
@@ -239,9 +240,12 @@
      "F#m",
      "C#m",
      "G#m",
+     "A",
+     "E",
      "Bm",
      "F#m7",
-     "F#m6"
+     "F#m6",
+     "D"
     ]
    },
    {
@@ -270,8 +274,7 @@
      "E",
      "G",
      "D4",
-     "G/F#",
-     "Em"
+     "G/F#"
     ],
     "capo": 2
    },
@@ -320,232 +323,193 @@
    }
   ]
  },
- "level": "Comfortable intermediate: barre chords in flat keys, maj7 and sus colours, slash chords, capo and Drop D are all already in your sheets.",
+ "level": "Comfortable with open chords and full barre chords in flat keys (Bbm, Ebm, Cm), with some capo and Drop D experience: a solid intermediate player.",
  "suggestions": [
   {
-   "title": "רכבת לילה",
+   "title": "משהו נעים לנשמה",
+   "artist": "התקווה 6",
+   "style": "Israeli pop-rock",
+   "difficulty": 2,
+   "chords": [
+    "E",
+    "A",
+    "F#m",
+    "C#m"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy four-chord sing-along from a band you already play; good for a smooth, steady strum."
+  },
+  {
+   "title": "גברת שרה השכנה",
    "artist": "משינה",
    "style": "Israeli rock",
-   "difficulty": 3,
+   "difficulty": 1,
    "chords": [
-    "Bb",
-    "A"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A Mashina classic built on a driving rhythm part; great for tight, steady strumming on a barre chord."
-  },
-  {
-   "title": "אדם בתוך עצמו",
-   "artist": "שלום חנוך",
-   "style": "Israeli rock ballad",
-   "difficulty": 4,
-   "chords": [
-    "E",
-    "A",
-    "D",
-    "Dmaj7",
-    "Amaj7",
-    "Bm7",
-    "F#m",
-    "C#m7",
-    "G#m7",
-    "Dm7",
-    "D#m7b5",
-    "F#7"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up: rich maj7 and m7 voicings plus a m7b5 chord, close to the colours you already use."
-  },
-  {
-   "title": "גוליית",
-   "artist": "כוורת",
-   "style": "Israeli classic rock",
-   "difficulty": 3,
-   "chords": [
-    "A7",
-    "Em",
-    "Bm",
-    "D",
-    "A",
-    "E",
-    "Bm7",
-    "F#",
-    "Em7",
-    "Bb",
-    "Gm",
+    "F",
+    "Am",
+    "C",
     "G"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A fun sing-along with quick changes and a few surprise key shifts to keep your fretting hand busy."
+   "why": "A light, fun four-chord song to relax with; the short solo is a nice first step into lead lines."
   },
   {
-   "title": "הזיות",
-   "artist": "ברי סחרוף",
-   "style": "Israeli rock",
+   "title": "שיר המכולת",
+   "artist": "כוורת",
+   "style": "Israeli classic rock",
    "difficulty": 3,
    "chords": [
-    "Gm",
-    "F",
-    "Cm",
-    "Eb",
-    "Fm",
-    "Bbm7b5",
-    "C#",
-    "C"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "From an artist you already play; flat-key barre chords like your Amir Dadon sheets, plus one m7b5."
-  },
-  {
-   "title": "האיש שראה הכל",
-   "artist": "רוקפור",
-   "style": "Israeli alt-rock",
-   "difficulty": 3,
-   "chords": [
-    "A",
-    "Dm",
-    "G",
-    "F",
-    "C",
-    "C7",
-    "Bb",
-    "Ab"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "More Rockfour after Ha'Kaas: familiar chords with a moody Ab and Bb move."
-  },
-  {
-   "title": "בתי קפה",
-   "artist": "עברי לידר",
-   "style": "Israeli pop",
-   "difficulty": 2,
-   "chords": [
+    "Em",
     "D",
-    "Gmaj7",
-    "F#m7",
+    "Am",
+    "Cadd9",
+    "F",
+    "B",
+    "Bb",
+    "Cmaj7",
+    "E4",
     "Bm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easier, relaxed pick from an artist in your folder; four chords and a pretty Gmaj7."
+   "why": "Classic Israeli rock with colourful chords like Cmaj7 and E4 that fit your style well."
   },
   {
-   "title": "Fast Car",
-   "artist": "Tracy Chapman",
-   "style": "Folk",
+   "title": "בלוז כנעני",
+   "artist": "אהוד בנאי",
+   "style": "Israeli blues-rock",
    "difficulty": 3,
    "chords": [
-    "Cmaj7",
+    "Dadd9",
+    "D/C",
+    "D/E",
+    "D/F",
     "G",
-    "Em7",
-    "Dadd11",
-    "C",
+    "Fmaj7",
     "Em",
-    "D"
+    "Am"
    ],
-   "capo": 2,
-   "tuning": "Standard",
-   "why": "You already have her in your folder; the famous fingerpicked riff is a great new right-hand technique."
-  },
-  {
-   "title": "Lithium",
-   "artist": "Nirvana",
-   "style": "Grunge",
-   "difficulty": 3,
-   "chords": [],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Fills your empty Nirvana folder; practises fast power-chord shifts and quiet-to-loud dynamics."
+   "why": "A famous riff built on a moving bass line under a D shape: new technique, familiar chords."
   },
   {
-   "title": "Everlong",
+   "title": "אבות ובנים",
+   "artist": "אביתר בנאי",
+   "style": "Israeli singer-songwriter",
+   "difficulty": 4,
+   "chords": [
+    "C6",
+    "F/F#",
+    "F",
+    "D",
+    "C",
+    "Am/D",
+    "F#dim",
+    "G",
+    "Am",
+    "Em",
+    "Dm",
+    "C#5"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up from an artist you already play, with passing and diminished chords to stretch your harmony."
+  },
+  {
+   "title": "Don't Look Back in Anger",
+   "artist": "Oasis",
+   "style": "Britpop",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "F",
+    "G",
+    "Am",
+    "E",
+    "Fm",
+    "G#/E"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A big sing-along by a band you like; the Fm and the G#/E passing chord are the new bits."
+  },
+  {
+   "title": "Come As You Are",
+   "artist": "Nirvana",
+   "style": "Grunge",
+   "difficulty": 2,
+   "chords": [
+    "F#m",
+    "E",
+    "A",
+    "B",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easier pick with a famous single-note riff, great for picking-hand control."
+  },
+  {
+   "title": "Times Like These",
    "artist": "Foo Fighters",
    "style": "Alternative rock",
    "difficulty": 3,
    "chords": [
-    "Fsus2/E",
-    "Cmaj7",
-    "Asus2",
-    "G",
-    "Am"
-   ],
-   "capo": 2,
-   "tuning": "Standard",
-   "why": "After My Hero, the acoustic Everlong adds open sus2 shapes and a steady eighth-note strum."
-  },
-  {
-   "title": "Upside Down",
-   "artist": "Jack Johnson",
-   "style": "Acoustic pop",
-   "difficulty": 2,
-   "chords": [
-    "E",
-    "F#m",
-    "A",
-    "B",
-    "G#m"
+    "D",
+    "D/C",
+    "D/B",
+    "Am",
+    "C",
+    "Em"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy, upbeat one from an artist you play; good for a relaxed muted-strum groove."
+   "why": "Fits your Foo Fighters taste; practises a descending bass under a D chord and quick changes."
+  },
+  {
+   "title": "Under the Bridge",
+   "artist": "Red Hot Chili Peppers",
+   "style": "Alternative rock",
+   "difficulty": 4,
+   "chords": [
+    "E",
+    "B",
+    "C#m",
+    "G#m",
+    "A",
+    "Emaj7",
+    "F#m",
+    "Am",
+    "G",
+    "Fmaj7",
+    "E7",
+    "Gmaj7"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up from your RHCP songs: chord embellishments and a lyrical intro in a new key area."
+  },
+  {
+   "title": "Talkin' Bout a Revolution",
+   "artist": "Tracy Chapman",
+   "style": "Folk",
+   "difficulty": 2,
+   "chords": [
+    "G",
+    "Cadd9",
+    "Em",
+    "D",
+    "Dsus4"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Another Tracy Chapman song, with open chords and a driving picked pattern to keep your rhythm tight."
   }
  ],
  "history": [
-  {
-   "title": "ואולי",
-   "artist": "עברי לידר",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "כנפיים",
-   "artist": "טונה",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "לבחור נכון",
-   "artist": "אמיר דדון",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "לב שלם",
-   "artist": "ברי סחרוף",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "אבא",
-   "artist": "אביתר בנאי",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Dumb",
-   "artist": "Nirvana",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Minority",
-   "artist": "Green Day",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Do You Remember",
-   "artist": "Jack Johnson",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Next Year",
-   "artist": "Foo Fighters",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Give Me One Reason",
-   "artist": "Tracy Chapman",
-   "date": "2026-12-11"
-  },
   {
    "title": "שיר אהבה ישן",
    "artist": "אמיר דדון",
@@ -1495,6 +1459,56 @@
    "title": "Upside Down",
    "artist": "Jack Johnson",
    "date": "2026-12-30"
+  },
+  {
+   "title": "משהו נעים לנשמה",
+   "artist": "התקווה 6",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "גברת שרה השכנה",
+   "artist": "משינה",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "שיר המכולת",
+   "artist": "כוורת",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "בלוז כנעני",
+   "artist": "אהוד בנאי",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "אבות ובנים",
+   "artist": "אביתר בנאי",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Don't Look Back in Anger",
+   "artist": "Oasis",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Come As You Are",
+   "artist": "Nirvana",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Times Like These",
+   "artist": "Foo Fighters",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Under the Bridge",
+   "artist": "Red Hot Chili Peppers",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Talkin' Bout a Revolution",
+   "artist": "Tracy Chapman",
+   "date": "2026-12-31"
   }
  ],
  "sheets": [
@@ -1885,22 +1899,6 @@
  ],
  "jokes": [
   {
-   "text": "Coldplay wrote a whole hit about a colour. Your chord changes could use some colour too, {n}. Start with a Cmaj7.",
-   "date": "2026-11-21"
-  },
-  {
-   "text": "Your guitar's humidity is fine, its strings are fine, its feelings are slightly hurt. Ten minutes fixes all three, {n}.",
-   "date": "2026-11-21"
-  },
-  {
-   "text": "Shotei Hanevua turned three chords into a party. You know at least three, {n}. The party is waiting for you.",
-   "date": "2026-11-21"
-  },
-  {
-   "text": "Your plectrum has been holding the same pose on the shelf for a week, {n}. It wants to strum, not to model.",
-   "date": "2026-11-21"
-  },
-  {
    "text": "Your guitar has been leaning on the wall so long it now identifies as furniture, {n}. Remind it what it really is.",
    "date": "2026-11-23"
   },
@@ -2203,7 +2201,23 @@
   {
    "text": "Your fretboard has more than twenty frets, {n}. You've visited about five. Go sightseeing a little higher up the neck tonight.",
    "date": "2026-12-29"
+  },
+  {
+   "text": "Tomorrow is a whole new year of practice, {n}. Tonight is the perfect time to get a head start on it.",
+   "date": "2026-12-31"
+  },
+  {
+   "text": "Your guitar's New Year's resolution is to be played more often. Help it keep that promise, {n}.",
+   "date": "2026-12-31"
+  },
+  {
+   "text": "Johnny Marr made a jangly riff sound like a whole band. Tonight, make your G chord ring out clean, {n}.",
+   "date": "2026-12-31"
+  },
+  {
+   "text": "Your E string and your A string made a bet on who gets played first tonight, {n}. Go settle it.",
+   "date": "2026-12-31"
   }
  ],
- "jokesDate": "2026-12-29"
+ "jokesDate": "2026-12-31"
 }
