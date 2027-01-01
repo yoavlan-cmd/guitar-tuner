@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-31T03:55:27Z",
- "date": "2026-12-31",
+ "at": "2027-01-01T03:54:50Z",
+ "date": "2027-01-01",
  "index": {
   "artists": [
    "Amir dadon",
@@ -72,8 +72,7 @@
      "Abm",
      "Emaj7",
      "F#",
-     "Ebm",
-     "F"
+     "Ebm"
     ]
    },
    {
@@ -109,8 +108,7 @@
      "Cmaj7",
      "Bm",
      "D",
-     "Dm",
-     "C"
+     "Dm"
     ]
    },
    {
@@ -135,9 +133,7 @@
      "Am",
      "Em",
      "Em7",
-     "Cadd9",
-     "C",
-     "D"
+     "Cadd9"
     ]
    },
    {
@@ -150,8 +146,7 @@
     "t": "יא",
     "ch": [
      "Cm",
-     "C",
-     "C#"
+     "C"
     ]
    },
    {
@@ -163,8 +158,7 @@
      "Cm",
      "Gm",
      "Ab",
-     "Dbm",
-     "Am"
+     "Dbm"
     ]
    },
    {
@@ -186,8 +180,7 @@
      "F#m",
      "Em",
      "F#",
-     "G",
-     "D"
+     "G"
     ]
    },
    {
@@ -216,9 +209,7 @@
      "Dm",
      "Bb",
      "Bb/A",
-     "Gm",
-     "C",
-     "B"
+     "Gm"
     ]
    },
    {
@@ -244,8 +235,7 @@
      "E",
      "Bm",
      "F#m7",
-     "F#m6",
-     "D"
+     "F#m6"
     ]
    },
    {
@@ -259,9 +249,7 @@
      "Eb",
      "Bb",
      "Cm",
-     "Ddim",
-     "F",
-     "C"
+     "Ddim"
     ],
     "capo": 1
    },
@@ -271,10 +259,7 @@
     "ch": [
      "Cadd9",
      "Em7",
-     "E",
-     "G",
-     "D4",
-     "G/F#"
+     "G"
     ],
     "capo": 2
    },
@@ -286,11 +271,7 @@
      "Bb",
      "Am",
      "Eb",
-     "F#m",
-     "A",
-     "G",
-     "C",
-     "D"
+     "F#m"
     ]
    },
    {
@@ -323,243 +304,179 @@
    }
   ]
  },
- "level": "Comfortable with open chords and full barre chords in flat keys (Bbm, Ebm, Cm), with some capo and Drop D experience: a solid intermediate player.",
+ "level": "Comfortable with open and barre chords, sevenths and sus chords, capo songs and Drop D: a solid intermediate player ready for richer harmony.",
  "suggestions": [
   {
-   "title": "משהו נעים לנשמה",
-   "artist": "התקווה 6",
-   "style": "Israeli pop-rock",
-   "difficulty": 2,
-   "chords": [
-    "E",
-    "A",
-    "F#m",
-    "C#m"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "An easy four-chord sing-along from a band you already play; good for a smooth, steady strum."
-  },
-  {
-   "title": "גברת שרה השכנה",
-   "artist": "משינה",
-   "style": "Israeli rock",
-   "difficulty": 1,
-   "chords": [
-    "F",
-    "Am",
-    "C",
-    "G"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A light, fun four-chord song to relax with; the short solo is a nice first step into lead lines."
-  },
-  {
-   "title": "שיר המכולת",
-   "artist": "כוורת",
-   "style": "Israeli classic rock",
+   "title": "גבר הולך לאיבוד",
+   "artist": "שלמה ארצי",
+   "style": "Israeli rock ballad",
    "difficulty": 3,
    "chords": [
-    "Em",
-    "D",
+    "Dm",
+    "A#maj7",
     "Am",
-    "Cadd9",
+    "F#dim",
+    "Gm",
+    "Gm/E",
+    "E7/Ab",
+    "A",
+    "Dm7/C",
+    "Bb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A classic Israeli ballad in Dm with a descending bass line and a diminished passing chord to learn."
+  },
+  {
+   "title": "יושב על הגדר",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli folk rock",
+   "difficulty": 3,
+   "chords": [
+    "Am",
+    "E",
+    "Gm",
+    "D",
+    "Dm",
+    "C",
     "F",
-    "B",
-    "Bb",
-    "Cmaj7",
     "E4",
+    "G",
     "Bm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Classic Israeli rock with colourful chords like Cmaj7 and E4 that fit your style well."
+   "why": "A sing-along classic in Am that adds an E sus4 resolution and Gm and Bm barres."
   },
   {
-   "title": "בלוז כנעני",
-   "artist": "אהוד בנאי",
-   "style": "Israeli blues-rock",
+   "title": "כשאת בוכה את לא יפה",
+   "artist": "אריק איינשטיין",
+   "style": "Israeli classic",
    "difficulty": 3,
    "chords": [
-    "Dadd9",
-    "D/C",
-    "D/E",
-    "D/F",
-    "G",
-    "Fmaj7",
-    "Em",
-    "Am"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A famous riff built on a moving bass line under a D shape: new technique, familiar chords."
-  },
-  {
-   "title": "אבות ובנים",
-   "artist": "אביתר בנאי",
-   "style": "Israeli singer-songwriter",
-   "difficulty": 4,
-   "chords": [
-    "C6",
-    "F/F#",
-    "F",
     "D",
     "C",
-    "Am/D",
-    "F#dim",
     "G",
-    "Am",
-    "Em",
-    "Dm",
-    "C#5"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up from an artist you already play, with passing and diminished chords to stretch your harmony."
-  },
-  {
-   "title": "Don't Look Back in Anger",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 2,
-   "chords": [
-    "C",
     "F",
-    "G",
-    "Am",
-    "E",
-    "Fm",
-    "G#/E"
+    "C7",
+    "A",
+    "Fm/Ab",
+    "Dm"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A big sing-along by a band you like; the Fm and the G#/E passing chord are the new bits."
+   "why": "Mostly open chords with one surprising borrowed minor chord over a bass note to stretch your ear."
   },
   {
-   "title": "Come As You Are",
-   "artist": "Nirvana",
-   "style": "Grunge",
+   "title": "אנה",
+   "artist": "משינה",
+   "style": "Israeli rock",
    "difficulty": 2,
    "chords": [
-    "F#m",
+    "Em",
+    "Am",
+    "D",
+    "C",
+    "G",
+    "F"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "An easy, fun Mashina song on familiar open chords, good for steady rock strumming."
+  },
+  {
+   "title": "77",
+   "artist": "ברי סחרוף",
+   "style": "Israeli alt rock",
+   "difficulty": 3,
+   "chords": [
     "E",
+    "Cmaj7",
+    "C#m",
+    "F#m",
+    "Bm",
     "A",
-    "B",
+    "A9",
+    "A4"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "By an artist you already play, with colourful A9 and A4 variations over barre chords."
+  },
+  {
+   "title": "לילה לבן",
+   "artist": "התקווה 6",
+   "style": "Israeli pop rock",
+   "difficulty": 2,
+   "chords": [
+    "A",
+    "Bm",
+    "F#m",
     "D"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easier pick with a famous single-note riff, great for picking-hand control."
+   "why": "A four-chord song by a band in your folder: good practice for quick Bm to F#m barre changes."
   },
   {
-   "title": "Times Like These",
-   "artist": "Foo Fighters",
-   "style": "Alternative rock",
+   "title": "Supersonic",
+   "artist": "Oasis",
+   "style": "Britpop",
+   "difficulty": 3,
+   "chords": [],
+   "capo": 2,
+   "tuning": "Standard",
+   "why": "Another Oasis anthem with a capo like Wonderwall, with a driving strum and a riff to pick out."
+  },
+  {
+   "title": "Black",
+   "artist": "Pearl Jam",
+   "style": "Grunge ballad",
    "difficulty": 3,
    "chords": [
-    "D",
-    "D/C",
-    "D/B",
-    "Am",
+    "E",
+    "A",
+    "Asus4",
+    "Em",
     "C",
+    "D"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A step up in dynamics: moving from quiet arpeggios to big strumming on open chords."
+  },
+  {
+   "title": "Man on the Moon",
+   "artist": "R.E.M.",
+   "style": "Alternative rock",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "D",
+    "Am",
+    "G",
+    "Bm",
     "Em"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Fits your Foo Fighters taste; practises a descending bass under a D chord and quick changes."
+   "why": "A relaxed strummer on open chords with one Bm barre, great for singing along."
   },
   {
-   "title": "Under the Bridge",
-   "artist": "Red Hot Chili Peppers",
+   "title": "These Days",
+   "artist": "Foo Fighters",
    "style": "Alternative rock",
-   "difficulty": 4,
+   "difficulty": 3,
    "chords": [
-    "E",
-    "B",
-    "C#m",
-    "G#m",
     "A",
-    "Emaj7",
-    "F#m",
-    "Am",
-    "G",
-    "Fmaj7",
-    "E7",
-    "Gmaj7"
+    "D"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A step up from your RHCP songs: chord embellishments and a lyrical intro in a new key area."
-  },
-  {
-   "title": "Talkin' Bout a Revolution",
-   "artist": "Tracy Chapman",
-   "style": "Folk",
-   "difficulty": 2,
-   "chords": [
-    "G",
-    "Cadd9",
-    "Em",
-    "D",
-    "Dsus4"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Another Tracy Chapman song, with open chords and a driving picked pattern to keep your rhythm tight."
+   "why": "Follows My Hero with a quiet-loud build, practising clean open chords and power strumming."
   }
  ],
  "history": [
-  {
-   "title": "שיר אהבה ישן",
-   "artist": "אמיר דדון",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "ככה זה",
-   "artist": "ברי סחרוף",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "אור הירח",
-   "artist": "אביב גפן",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "פגישה לאין קץ",
-   "artist": "אריק איינשטיין",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "כמה טוב שבאת הביתה",
-   "artist": "שלום חנוך",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Stand By Me",
-   "artist": "Oasis",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Last Kiss",
-   "artist": "Pearl Jam",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Long Road to Ruin",
-   "artist": "Foo Fighters",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Never Know",
-   "artist": "Jack Johnson",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Can't Stop",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-12-12"
-  },
   {
    "title": "גוליית",
    "artist": "כוורת",
@@ -1509,6 +1426,56 @@
    "title": "Talkin' Bout a Revolution",
    "artist": "Tracy Chapman",
    "date": "2026-12-31"
+  },
+  {
+   "title": "גבר הולך לאיבוד",
+   "artist": "שלמה ארצי",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "יושב על הגדר",
+   "artist": "אריק איינשטיין",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "כשאת בוכה את לא יפה",
+   "artist": "אריק איינשטיין",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "אנה",
+   "artist": "משינה",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "77",
+   "artist": "ברי סחרוף",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "לילה לבן",
+   "artist": "התקווה 6",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Supersonic",
+   "artist": "Oasis",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Black",
+   "artist": "Pearl Jam",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Man on the Moon",
+   "artist": "R.E.M.",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "These Days",
+   "artist": "Foo Fighters",
+   "date": "2027-01-01"
   }
  ],
  "sheets": [
