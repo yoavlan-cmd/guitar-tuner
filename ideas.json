@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2027-01-01T03:54:50Z",
- "date": "2027-01-01",
+ "at": "2027-01-02T03:54:45Z",
+ "date": "2027-01-02",
  "index": {
   "artists": [
    "Amir dadon",
@@ -36,7 +36,21 @@
    {
     "a": "Amir dadon",
     "t": "שאריות של החיים",
-    "ch": []
+    "ch": [
+     "Db",
+     "Bbm",
+     "Fm",
+     "Fm/Eb",
+     "Db/C",
+     "Gb",
+     "Ebm",
+     "Ab",
+     "Bbm/Ab",
+     "Eb/G",
+     "Ab/Gb",
+     "Db/F",
+     "Eb"
+    ]
    },
    {
     "a": "Tracy Chapman",
@@ -56,12 +70,22 @@
    {
     "a": "Jimbo J",
     "t": "במקום בו אני גר",
-    "ch": []
+    "ch": [
+     "F#m",
+     "E",
+     "C#m",
+     "A"
+    ]
    },
    {
     "a": "Jimbo J",
     "t": "טסט",
-    "ch": []
+    "ch": [
+     "F#m",
+     "E",
+     "C#m",
+     "A"
+    ]
    },
    {
     "a": "Amir dadon",
@@ -72,7 +96,8 @@
      "Abm",
      "Emaj7",
      "F#",
-     "Ebm"
+     "Ebm",
+     "F"
     ]
    },
    {
@@ -108,7 +133,8 @@
      "Cmaj7",
      "Bm",
      "D",
-     "Dm"
+     "Dm",
+     "C"
     ]
    },
    {
@@ -133,20 +159,30 @@
      "Am",
      "Em",
      "Em7",
-     "Cadd9"
+     "Cadd9",
+     "C",
+     "D"
     ]
    },
    {
     "a": "Green Day",
     "t": "Good Riddance",
-    "ch": []
+    "ch": [
+     "C",
+     "D",
+     "Em",
+     "G",
+     "Cadd9",
+     "A"
+    ]
    },
    {
     "a": "Tuna",
     "t": "יא",
     "ch": [
      "Cm",
-     "C"
+     "C",
+     "C#"
     ]
    },
    {
@@ -158,7 +194,8 @@
      "Cm",
      "Gm",
      "Ab",
-     "Dbm"
+     "Dbm",
+     "Am"
     ]
    },
    {
@@ -180,7 +217,8 @@
      "F#m",
      "Em",
      "F#",
-     "G"
+     "G",
+     "D"
     ]
    },
    {
@@ -209,7 +247,9 @@
      "Dm",
      "Bb",
      "Bb/A",
-     "Gm"
+     "Gm",
+     "C",
+     "B"
     ]
    },
    {
@@ -235,7 +275,8 @@
      "E",
      "Bm",
      "F#m7",
-     "F#m6"
+     "F#m6",
+     "D"
     ]
    },
    {
@@ -249,7 +290,9 @@
      "Eb",
      "Bb",
      "Cm",
-     "Ddim"
+     "Ddim",
+     "F",
+     "C"
     ],
     "capo": 1
    },
@@ -259,7 +302,11 @@
     "ch": [
      "Cadd9",
      "Em7",
-     "G"
+     "E",
+     "G",
+     "D4",
+     "G/F#",
+     "Em"
     ],
     "capo": 2
    },
@@ -271,7 +318,11 @@
      "Bb",
      "Am",
      "Eb",
-     "F#m"
+     "F#m",
+     "A",
+     "G",
+     "C",
+     "D"
     ]
    },
    {
@@ -304,229 +355,202 @@
    }
   ]
  },
- "level": "Comfortable with open and barre chords, sevenths and sus chords, capo songs and Drop D: a solid intermediate player ready for richer harmony.",
+ "level": "Comfortable with open chords and barre chords in flat keys, moving toward richer chord colours and key changes.",
  "suggestions": [
   {
-   "title": "גבר הולך לאיבוד",
+   "title": "ואפילו בהסתרה",
+   "artist": "אביתר בנאי וברי סחרוף",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "Bb",
+    "Dm",
+    "Gm",
+    "Am7",
+    "A4",
+    "F",
+    "C",
+    "A",
+    "Cm",
+    "Fm",
+    "Em",
+    "Am"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Two artists already in your folder together; practises Bb and Gm barres with a suspended A4 to A resolve."
+  },
+  {
+   "title": "יוצא לאור",
+   "artist": "אהוד בנאי",
+   "style": "Israeli rock",
+   "difficulty": 3,
+   "chords": [
+    "Ab",
+    "Fm",
+    "Bbm",
+    "Gb",
+    "Fm/Ab",
+    "Db",
+    "Db/C"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Flat-key barre chords like the Amir Dadon songs you play, plus slash-chord bass walks."
+  },
+  {
+   "title": "מחכים למשיח",
+   "artist": "שלום חנוך",
+   "style": "Israeli rock",
+   "difficulty": 4,
+   "chords": [
+    "Bm",
+    "G",
+    "F#",
+    "A",
+    "D",
+    "Bm7",
+    "Cm",
+    "Ab",
+    "Cm7",
+    "Bb",
+    "Eb"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A classic sing-along that steps up with a key change a semitone higher mid-song."
+  },
+  {
+   "title": "זרעי קיץ",
+   "artist": "מאיר אריאל",
+   "style": "Israeli folk rock",
+   "difficulty": 2,
+   "chords": [
+    "Am7",
+    "C",
+    "G7",
+    "F",
+    "G",
+    "Ab",
+    "Am"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "A relaxed open-chord song for easy days, with one surprising Ab to add colour."
+  },
+  {
+   "title": "שפויים",
    "artist": "שלמה ארצי",
+   "style": "Israeli pop rock",
+   "difficulty": 3,
+   "chords": [
+    "E",
+    "A",
+    "C#m",
+    "Cdim",
+    "F#m",
+    "B7",
+    "Abm",
+    "B"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "Sharp-key barres close to your current songs, and a passing diminished chord to learn."
+  },
+  {
+   "title": "אור הירח",
+   "artist": "אביב גפן",
    "style": "Israeli rock ballad",
    "difficulty": 3,
    "chords": [
-    "Dm",
-    "A#maj7",
-    "Am",
-    "F#dim",
-    "Gm",
-    "Gm/E",
-    "E7/Ab",
-    "A",
-    "Dm7/C",
-    "Bb"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A classic Israeli ballad in Dm with a descending bass line and a diminished passing chord to learn."
-  },
-  {
-   "title": "יושב על הגדר",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli folk rock",
-   "difficulty": 3,
-   "chords": [
-    "Am",
     "E",
-    "Gm",
-    "D",
-    "Dm",
-    "C",
-    "F",
-    "E4",
-    "G",
-    "Bm"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A sing-along classic in Am that adds an E sus4 resolution and Gm and Bm barres."
-  },
-  {
-   "title": "כשאת בוכה את לא יפה",
-   "artist": "אריק איינשטיין",
-   "style": "Israeli classic",
-   "difficulty": 3,
-   "chords": [
-    "D",
-    "C",
-    "G",
-    "F",
-    "C7",
+    "Am",
     "A",
-    "Fm/Ab",
-    "Dm"
+    "F#4",
+    "G#",
+    "G#4",
+    "B",
+    "C",
+    "A7",
+    "E7",
+    "A#dim"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "Mostly open chords with one surprising borrowed minor chord over a bass note to stretch your ear."
+   "why": "A well-loved ballad that practises sus4 chords and a diminished passing chord."
   },
   {
-   "title": "אנה",
-   "artist": "משינה",
-   "style": "Israeli rock",
+   "title": "Whatever",
+   "artist": "Oasis",
+   "style": "Britpop",
    "difficulty": 2,
    "chords": [
-    "Em",
-    "Am",
+    "G",
+    "D4/F#",
+    "Em7",
+    "D4",
+    "C9",
     "D",
+    "A4",
+    "B5",
+    "F#",
+    "E",
+    "A"
+   ],
+   "capo": 0,
+   "tuning": "Standard",
+   "why": "If you like Wonderwall, this uses the same ringing open shapes with a steady strum."
+  },
+  {
+   "title": "Wake Me Up When September Ends",
+   "artist": "Green Day",
+   "style": "Pop punk ballad",
+   "difficulty": 2,
+   "chords": [
     "C",
     "G",
+    "Am",
+    "F",
+    "Em"
+   ],
+   "capo": 7,
+   "tuning": "Standard",
+   "why": "An easier Green Day ballad after Good Riddance; a capo high up the neck is the new trick."
+  },
+  {
+   "title": "All Apologies",
+   "artist": "Nirvana",
+   "style": "Grunge",
+   "difficulty": 2,
+   "chords": [
+    "C",
+    "G",
+    "Em",
+    "Dm",
+    "Am",
     "F"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "An easy, fun Mashina song on familiar open chords, good for steady rock strumming."
+   "why": "A simple, famous Nirvana song to relax with; good practice for smooth F changes."
   },
   {
-   "title": "77",
-   "artist": "ברי סחרוף",
-   "style": "Israeli alt rock",
-   "difficulty": 3,
-   "chords": [
-    "E",
-    "Cmaj7",
-    "C#m",
-    "F#m",
-    "Bm",
-    "A",
-    "A9",
-    "A4"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "By an artist you already play, with colourful A9 and A4 variations over barre chords."
-  },
-  {
-   "title": "לילה לבן",
-   "artist": "התקווה 6",
-   "style": "Israeli pop rock",
-   "difficulty": 2,
-   "chords": [
-    "A",
-    "Bm",
-    "F#m",
-    "D"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A four-chord song by a band in your folder: good practice for quick Bm to F#m barre changes."
-  },
-  {
-   "title": "Supersonic",
-   "artist": "Oasis",
-   "style": "Britpop",
-   "difficulty": 3,
-   "chords": [],
-   "capo": 2,
-   "tuning": "Standard",
-   "why": "Another Oasis anthem with a capo like Wonderwall, with a driving strum and a riff to pick out."
-  },
-  {
-   "title": "Black",
+   "title": "Daughter",
    "artist": "Pearl Jam",
-   "style": "Grunge ballad",
+   "style": "Alternative rock",
    "difficulty": 3,
    "chords": [
-    "E",
-    "A",
-    "Asus4",
-    "Em",
-    "C",
-    "D"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "A step up in dynamics: moving from quiet arpeggios to big strumming on open chords."
-  },
-  {
-   "title": "Man on the Moon",
-   "artist": "R.E.M.",
-   "style": "Alternative rock",
-   "difficulty": 2,
-   "chords": [
-    "C",
-    "D",
-    "Am",
     "G",
-    "Bm",
-    "Em"
+    "G4",
+    "Em7",
+    "Em6"
    ],
    "capo": 0,
    "tuning": "Standard",
-   "why": "A relaxed strummer on open chords with one Bm barre, great for singing along."
-  },
-  {
-   "title": "These Days",
-   "artist": "Foo Fighters",
-   "style": "Alternative rock",
-   "difficulty": 3,
-   "chords": [
-    "A",
-    "D"
-   ],
-   "capo": 0,
-   "tuning": "Standard",
-   "why": "Follows My Hero with a quiet-loud build, practising clean open chords and power strumming."
+   "why": "Few chords but a busy percussive strum, a small step up in rhythm technique."
   }
  ],
  "history": [
-  {
-   "title": "גוליית",
-   "artist": "כוורת",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "מיתר",
-   "artist": "אביתר בנאי",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "הוריקן",
-   "artist": "התקווה 6",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "מונסון",
-   "artist": "ברי סחרוף",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "רוק 30",
-   "artist": "טונה",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "תתארו לכם",
-   "artist": "שלמה ארצי",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Supersonic",
-   "artist": "Oasis",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Black",
-   "artist": "Pearl Jam",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Breaking the Girl",
-   "artist": "Red Hot Chili Peppers",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "American Idiot",
-   "artist": "Green Day",
-   "date": "2026-12-13"
-  },
   {
    "title": "רכבת לילה לקהיר",
    "artist": "משינה",
@@ -1476,6 +1500,56 @@
    "title": "These Days",
    "artist": "Foo Fighters",
    "date": "2027-01-01"
+  },
+  {
+   "title": "ואפילו בהסתרה",
+   "artist": "אביתר בנאי וברי סחרוף",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "יוצא לאור",
+   "artist": "אהוד בנאי",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "מחכים למשיח",
+   "artist": "שלום חנוך",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "זרעי קיץ",
+   "artist": "מאיר אריאל",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "שפויים",
+   "artist": "שלמה ארצי",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "אור הירח",
+   "artist": "אביב גפן",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Whatever",
+   "artist": "Oasis",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Wake Me Up When September Ends",
+   "artist": "Green Day",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "All Apologies",
+   "artist": "Nirvana",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Daughter",
+   "artist": "Pearl Jam",
+   "date": "2027-01-02"
   }
  ],
  "sheets": [
@@ -1866,22 +1940,6 @@
  ],
  "jokes": [
   {
-   "text": "Your guitar has been leaning on the wall so long it now identifies as furniture, {n}. Remind it what it really is.",
-   "date": "2026-11-23"
-  },
-  {
-   "text": "Oasis made three chords sound like a stadium anthem. You have at least three, {n}. The stadium is your living room tonight.",
-   "date": "2026-11-23"
-  },
-  {
-   "text": "Your power chords are all power and no chord, {n}. Two fingers, one fret apart. Try again tonight.",
-   "date": "2026-11-23"
-  },
-  {
-   "text": "Mashina have played “Tachzor Tachzor” thousands of times. Your G to D7 change only needs about fifty more, {n}.",
-   "date": "2026-11-23"
-  },
-  {
    "text": "Brian May built his own guitar from a fireplace. You only need to build a habit of picking yours up, {n}.",
    "date": "2026-11-25"
   },
@@ -2184,7 +2242,23 @@
   {
    "text": "Your E string and your A string made a bet on who gets played first tonight, {n}. Go settle it.",
    "date": "2026-12-31"
+  },
+  {
+   "text": "The first week of January is when gyms get crowded. Your guitar corner is still wide open, {n}. No membership needed.",
+   "date": "2027-01-02"
+  },
+  {
+   "text": "Your diminished chord sounds suspicious, {n}. Don't worry, it's supposed to. Play it right before the next chord and it all makes sense.",
+   "date": "2027-01-02"
+  },
+  {
+   "text": "Ehud Banai once sang about coming out into the light. Your guitar is still waiting in the dark of its case, {n}.",
+   "date": "2027-01-02"
+  },
+  {
+   "text": "Your strumming pattern has been down-down-down for weeks, {n}. The up-strokes would like a word. Let them join in tonight.",
+   "date": "2027-01-02"
   }
  ],
- "jokesDate": "2026-12-31"
+ "jokesDate": "2027-01-02"
 }
